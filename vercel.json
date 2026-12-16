@@ -1,0 +1,8 @@
+{
+  "buildCommand":"node tools/web.mjs",
+  "outputDirectory":"public",
+  "rewrites":[
+    {"source":"/stoke-space","destination":"/stoke/index.html"},
+    {"source":"/:page(fervo-energy|karman-industries|updates|playground)","destination":"/playground.html"}
+  ]
+}

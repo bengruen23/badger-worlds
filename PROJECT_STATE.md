@@ -7,3 +7,5 @@ Next work
 1. Review artwork in the standalone collection, especially edges in 101–132. Regenerate rejected drafts individually. Confirm the brand assets against official sources.
 2. Verify the links and build sourced records for people, facilities and signals. Develop company 001 as the next world pilot.
 3. For expansion, start at 151 Dandelion Energy and retain the master serials. Keep research progress and art approval separate.
+
+The Vercel build uses tools/web.mjs for the searchable gallery at / with /playground for the original trio. The company routes and both serverless endpoints remain available.

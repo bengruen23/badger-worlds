@@ -11,4 +11,4 @@ Install requests and beautifulsoup4 to run python3 tools/discover.py --missing f
 Original art is in art/mascots. The four new transparent source plates start at 101, 117, 133 and 142. ImageMagick 7 and bash tools/split.sh re-extract only the new drafts. Save approved changes under new filenames before re-extracting. Third-party brand assets belong to their owners. Review attribution, rights and identity before public release.
 
 ## Website
-site/ contains the existing three-company Vercel source, including Spaceville and the Stoke news and jobs endpoint. The 150-card standalone collection is separate from that deployment. Keep internal records out of the public directory.
+site/ contains the existing three-company Vercel source, including Spaceville and the Stoke news and jobs endpoint. Run node tools/web.mjs at the repository root to build the browser gallery in public. Vercel serves the original trio at /playground and the 150 cards at /. Keep internal records out of the public directory.
