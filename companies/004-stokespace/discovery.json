@@ -1,0 +1,28 @@
+{
+  "page": "https://stokespace.com",
+  "homepage_available": true,
+  "title": "Stoke Space — Any Orbit. Any Time.",
+  "candidates": {
+    "people": [
+      "https://stokespace.com/about-us",
+      "https://stokespace.com/our-team"
+    ],
+    "facility": [
+      "https://stokespace.com/locations/kent",
+      "https://stokespace.com/locations/moses-lake",
+      "https://stokespace.com/locations/cape-canaveral"
+    ],
+    "careers": [
+      "https://stokespace.com/careers"
+    ],
+    "news": [
+      "https://stokespace.com/news"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/stoke-space",
+      "https://www.youtube.com/@stoketube",
+      "https://x.com/stoke_space"
+    ]
+  },
+  "review": "pending"
+}

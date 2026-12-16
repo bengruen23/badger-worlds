@@ -1,0 +1,20 @@
+{
+  "page": "https://akashsystems.com",
+  "homepage_available": true,
+  "title": "Akash Systems",
+  "candidates": {
+    "product": [
+      "https://akashsystems.com/technology"
+    ],
+    "news": [
+      "https://akashsystems.com/news",
+      "https://www.einpresswire.com/article/918205092/xperf-and-akash-systems-collaborate-to-deliver-auditable-energy-and-thermal-impact-of-diamond-cooling-on-amd-instinct-mi350x-ai-servers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/akash-systems-inc./",
+      "https://x.com/akashsystems",
+      "https://www.youtube.com/@akashsystems"
+    ]
+  },
+  "review": "pending"
+}

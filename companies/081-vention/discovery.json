@@ -1,0 +1,30 @@
+{
+  "page": "https://vention.io",
+  "homepage_available": true,
+  "title": "Manufacturing Automation, Simplified | Vention",
+  "candidates": {
+    "product": [
+      "https://vention.io/software/manufacturing-automation-platform",
+      "https://vention.io/manufacturing-automation-platform",
+      "https://vention.io/blogs/industrial-automation-journey/ai-defined-platforms-speed-up-time-to-value-1121"
+    ],
+    "facility": [
+      "https://vention.io/services/factory-expansion"
+    ],
+    "news": [
+      "https://vention.io/blogs",
+      "https://vention.io/press",
+      "https://vention.io/blogs/industry/what-is-ai-defined-automation-1118",
+      "https://vention.io/blogs/industrial-automation-journey/automation-maturity-assessment-framework-1119",
+      "https://vention.io/blogs/physical-ai/top-10-faqs-about-physical-ai-1120"
+    ],
+    "careers": [
+      "https://vention.io/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/vention",
+      "https://www.youtube.com/channel/UCwCbtvoW8A3KrASjN5X2KrQ"
+    ]
+  },
+  "review": "pending"
+}

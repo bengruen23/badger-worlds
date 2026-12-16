@@ -1,0 +1,23 @@
+{
+  "index": 50,
+  "company": "Eavor Technologies",
+  "sector": "Energy",
+  "focus": "Closed-loop geothermal systems",
+  "website": "https://eavor.com",
+  "mascot": "Loop",
+  "file": "mascots/050-eavortechnologies.png",
+  "logo": "marks/050-eavortechnologies.png",
+  "kind": "Brand mark",
+  "source": "https://eavor.com/wp-content/uploads/2021/07/Header-Logo-300-V2.png",
+  "evidence": "https://eavor.com",
+  "stable_id": "eavortechnologies",
+  "location": "",
+  "sources": [
+    "https://www.third-derivative.org/portfolio/eavor-technologies",
+    "https://creativedestructionlab.com/companies/eavor-technologies-inc/",
+    "https://www.eavor.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/050-eavortechnologies.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 46,
+  "company": "Saildrone",
+  "sector": "Maritime",
+  "focus": "Wind/solar-powered ocean drones (Voyager, Surveyor, Spectre)",
+  "website": "https://saildrone.com",
+  "mascot": "Tack",
+  "file": "mascots/046-saildrone.png",
+  "logo": "marks/046-saildrone.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/6a268da227b7aa2e691442f5/6a26b1d25906cbb3ae9d616d_logo.svg",
+  "evidence": "https://saildrone.com",
+  "stable_id": "saildrone",
+  "location": "Alameda, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Saildrone",
+    "https://www.saildrone.com/media-room/press-releases/saildrone-announces-major-european-expansion-local-production-operations-business-development"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/046-saildrone.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

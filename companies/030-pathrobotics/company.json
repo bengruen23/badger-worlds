@@ -1,0 +1,22 @@
+{
+  "index": 30,
+  "company": "Path Robotics",
+  "sector": "Robotics",
+  "focus": "AI welding robots for fabricators and shipyards",
+  "website": "https://www.path-robotics.com",
+  "mascot": "Arc",
+  "file": "mascots/030-pathrobotics.png",
+  "logo": "marks/030-pathrobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://www.path-robotics.com/logos/path-robotics-white.svg",
+  "evidence": "https://www.path-robotics.com",
+  "stable_id": "pathrobotics",
+  "location": "Columbus, OH",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Path%20Robotics",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7493754521467420672"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/030-pathrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

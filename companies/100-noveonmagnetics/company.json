@@ -1,0 +1,21 @@
+{
+  "index": 100,
+  "company": "Noveon Magnetics",
+  "sector": "Materials",
+  "focus": "Sintered NdFeB magnets from recycled feedstock (EcoFlux)",
+  "website": "https://noveon.co",
+  "mascot": "Eddy",
+  "file": "mascots/100-noveonmagnetics.png",
+  "logo": "marks/100-noveonmagnetics.webp",
+  "kind": "Brand mark",
+  "source": "https://images.squarespace-cdn.com/content/v1/61a65a31bb6d752d60c19547/62d34d25-8f66-4041-acdb-e1d7de629572/Noveon_brand_identifier_horizontal_rgb_sustainable_grey.png?format=1500w",
+  "evidence": "https://noveon.co",
+  "stable_id": "noveonmagnetics",
+  "location": "San Marcos, TX",
+  "sources": [
+    "https://www.prnewswire.com/news-releases/noveon-magnetics-completes-215-million-series-c-to-expand-us-rare-earth-magnet-manufacturing-capacity-302664196.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/100-noveonmagnetics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

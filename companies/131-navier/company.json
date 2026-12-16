@@ -1,0 +1,21 @@
+{
+  "index": 131,
+  "company": "Navier",
+  "file": "mascots/131.png",
+  "mascot": "Spray",
+  "website": "https://navierboat.com",
+  "focus": "Electric hydrofoil boats",
+  "sector": "Maritime",
+  "logo": "marks/131.webp",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/6af94d040378c70e792aafe3/6afd7844a19358095a2afe60_navier-wordmark.webp",
+  "evidence": "https://navierboat.com",
+  "stable_id": "navier",
+  "location": "San Francisco, CA",
+  "sources": [
+    "https://www.prnewswire.com/news-releases/navier-and-jih-global-investment-to-deploy-100-boats-for-sustainable-transportation-in-the-maldives-302790511.html"
+  ],
+  "concept": "marlin helmsman steering hydrofoil",
+  "art_stage": "draft",
+  "world": "queued"
+}

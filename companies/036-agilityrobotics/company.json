@@ -1,0 +1,24 @@
+{
+  "index": 36,
+  "company": "Agility Robotics",
+  "sector": "Robotics",
+  "focus": "Warehouse humanoids",
+  "website": "https://agilityrobotics.com",
+  "mascot": "Stride",
+  "file": "mascots/036-agilityrobotics.png",
+  "logo": "marks/036-agilityrobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://agilityrobotics.com",
+  "evidence": "https://agilityrobotics.com",
+  "stable_id": "agilityrobotics",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Agility",
+    "https://agilityrobotics.com",
+    "https://www.dcvc.com/companies/#:~:text=Agility%20Robotics",
+    "https://www.agilityrobotics.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/036-agilityrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

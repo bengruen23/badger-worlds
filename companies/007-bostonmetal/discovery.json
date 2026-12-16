@@ -1,0 +1,25 @@
+{
+  "page": "https://www.bostonmetal.com",
+  "homepage_available": true,
+  "title": "Innovative metals processing - Boston Metal",
+  "candidates": {
+    "news": [
+      "https://www.bostonmetal.com/news/boston-metal-raises-75-million-to-scale-critical-metals-business/",
+      "https://www.bostonmetal.com/news/",
+      "https://www.bostonmetal.com/news/boston-metal-scaling-the-future-of-critical-metals/"
+    ],
+    "people": [
+      "https://www.bostonmetal.com/team/"
+    ],
+    "careers": [
+      "https://www.bostonmetal.com/careers/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/bostonmetal/"
+    ],
+    "product": [
+      "https://www.technologyreview.com/2026/05/20/1137523/boston-metal-funding-critical-metals/"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,21 @@
+{
+  "index": 95,
+  "company": "FourKites",
+  "sector": "Logistics",
+  "focus": "Shipment visibility",
+  "website": "https://www.fourkites.ai",
+  "mascot": "Beacon",
+  "file": "mascots/095-fourkites.png",
+  "logo": "marks/095-fourkites.svg",
+  "kind": "Brand mark",
+  "source": "https://www.fourkites.ai",
+  "evidence": "https://www.fourkites.ai",
+  "stable_id": "fourkites",
+  "location": "",
+  "sources": [
+    "https://fourkites.ai"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/095-fourkites.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

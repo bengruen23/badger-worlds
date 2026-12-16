@@ -1,0 +1,25 @@
+{
+  "index": 1,
+  "company": "Antora Energy",
+  "sector": "Batteries",
+  "focus": "Carbon-block thermal batteries for industrial heat and power",
+  "website": "https://antora.com",
+  "mascot": "Kiln",
+  "file": "mascots/001-antoraenergy.png",
+  "logo": "marks/001-antoraenergy.svg",
+  "kind": "Brand mark",
+  "source": "https://antora.com",
+  "evidence": "https://antora.com",
+  "stable_id": "antoraenergy",
+  "location": "San Jose, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Antora%20Energy",
+    "https://www.third-derivative.org/portfolio/antora-energy",
+    "https://www.antora.com/insights/series-c",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Antora%20Energy",
+    "https://www.creativedestructionlab.com/companies/#:~:text=Antora%20Energy"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/001-antoraenergy.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

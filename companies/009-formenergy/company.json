@@ -1,0 +1,23 @@
+{
+  "index": 9,
+  "company": "Form Energy",
+  "sector": "Batteries",
+  "focus": "100-hour iron-air batteries made in Weirton, WV",
+  "website": "https://formenergy.com",
+  "mascot": "Relay",
+  "file": "mascots/009-formenergy.png",
+  "logo": "marks/009-formenergy.png",
+  "kind": "Brand mark",
+  "source": "https://formenergy.com/wp-content/uploads/2021/04/Form-logo-white-1-300x245.png",
+  "evidence": "https://formenergy.com",
+  "stable_id": "formenergy",
+  "location": "Somerville, MA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Form%20Energy",
+    "https://greentown.org/members/form-energy",
+    "https://www.technologyreview.com/2026/10/06/1145020/2026-climate-tech-companies-to-watch-form-energy-iron-batteries/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/009-formenergy.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

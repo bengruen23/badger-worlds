@@ -1,0 +1,23 @@
+{
+  "page": "https://skydio.com",
+  "homepage_available": true,
+  "title": "Skydio autonomous drones for DFR, inspection, national security | Skydio",
+  "candidates": {
+    "product": [
+      "https://skydio.com/products",
+      "https://skydio.com/products/paraverse",
+      "https://skydio.com/products/controller-2",
+      "https://skydio.com/products/attachments",
+      "https://skydio.com/platform/reliability-dashboard"
+    ],
+    "careers": [
+      "https://skydio.com/www.skydio.com/careers",
+      "https://skydio.com/careers"
+    ],
+    "news": [
+      "https://skydio.com/blog",
+      "https://skydio.com/press/media-resources"
+    ]
+  },
+  "review": "pending"
+}

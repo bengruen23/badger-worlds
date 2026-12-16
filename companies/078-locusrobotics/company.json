@@ -1,0 +1,22 @@
+{
+  "index": 78,
+  "company": "Locus Robotics",
+  "sector": "Robotics",
+  "focus": "Warehouse picking",
+  "website": "https://locusrobotics.com",
+  "mascot": "Pick",
+  "file": "mascots/078-locusrobotics.png",
+  "logo": "marks/078-locusrobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://locusrobotics.com/wp-content/uploads/2026/09/locus-robotics-logo.svg",
+  "evidence": "https://locusrobotics.com",
+  "stable_id": "locusrobotics",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=Locus%20Robotics",
+    "https://www.locusrobotics.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/078-locusrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

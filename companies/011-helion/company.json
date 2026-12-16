@@ -1,0 +1,24 @@
+{
+  "index": 11,
+  "company": "Helion",
+  "sector": "Nuclear",
+  "focus": "Pulsed FRC fusion generators (Polaris, Orion plant)",
+  "website": "https://helionenergy.com",
+  "mascot": "Pulse",
+  "file": "mascots/011-helion.png",
+  "logo": "marks/011-helion.svg",
+  "kind": "Brand mark",
+  "source": "https://helionenergy.com",
+  "evidence": "https://helionenergy.com",
+  "stable_id": "helion",
+  "location": "Everett, WA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Helion",
+    "https://www.ycombinator.com/companies/helion-energy",
+    "https://www.axios.com/local/seattle/2026/09/28/helion-energy-orion-fusion-microsoft-commercial-power-altman",
+    "https://www.helionenergy.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/011-helion.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

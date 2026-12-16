@@ -1,0 +1,22 @@
+{
+  "index": 29,
+  "company": "Mytra",
+  "sector": "Robotics",
+  "focus": "3D-grid robotic storage and retrieval 'operating system for supply chain'",
+  "website": "https://mytra.ai",
+  "mascot": "Stack",
+  "file": "mascots/029-mytra.png",
+  "logo": "marks/029-mytra.svg",
+  "kind": "Brand mark",
+  "source": "https://mytra.ai/",
+  "evidence": "https://mytra.ai",
+  "stable_id": "mytra",
+  "location": "Brisbane, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Mytra",
+    "https://www.prnewswire.com/news-releases/mytra-raises-120m-series-c-to-scale-operating-system-for-supply-chain-302661685.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/029-mytra.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

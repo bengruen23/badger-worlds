@@ -1,0 +1,22 @@
+{
+  "page": "https://saronic.com",
+  "homepage_available": true,
+  "title": "Home | Saronic Technologies",
+  "candidates": {
+    "careers": [
+      "https://saronic.com/careers",
+      "https://saronic.com/careers/joblistings"
+    ],
+    "news": [
+      "https://saronic.com/newsroom"
+    ],
+    "people": [
+      "https://saronic.com/team"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/saronic-technologies",
+      "https://x.com/Saronic"
+    ]
+  },
+  "review": "pending"
+}

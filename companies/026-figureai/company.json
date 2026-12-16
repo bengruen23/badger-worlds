@@ -1,0 +1,22 @@
+{
+  "index": 26,
+  "company": "Figure AI",
+  "sector": "Robotics",
+  "focus": "General-purpose humanoid robots",
+  "website": "https://figure.ai",
+  "mascot": "Knuckle",
+  "file": "mascots/026-figureai.png",
+  "logo": "marks/026-figureai.svg",
+  "kind": "Brand mark",
+  "source": "https://images.ctfassets.net/qx5k8y1u9drj/3ygvPaiOiIX62OhZ7oNO2h/d50ccd3bc449eab7ae098d87aa0cd040/figure-logo.svg",
+  "evidence": "https://figure.ai",
+  "stable_id": "figureai",
+  "location": "San Jose, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Figure",
+    "https://www.press.bmwgroup.com/global/article/detail/T0458778EN/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg?language=en"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/026-figureai.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

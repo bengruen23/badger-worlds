@@ -1,0 +1,22 @@
+{
+  "index": 42,
+  "company": "K2 Space",
+  "sector": "Space",
+  "focus": "Large, high-power (20 kW) satellites",
+  "website": "https://k2space.com",
+  "mascot": "Summit",
+  "file": "mascots/042-k2space.png",
+  "logo": "marks/042-k2space.webp",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/69333244a7b7aea22b21941a/69376a87228c5776de4ce196_86dfef2612fa9b3421c9a4c49d477f1a_Logo_Alt_White%202.webp",
+  "evidence": "https://k2space.com",
+  "stable_id": "k2space",
+  "location": "Torrance, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=K2%20Space%20Corporation",
+    "https://www.prnewswire.com/news-releases/k2-space-raises-500m-series-d-at-6-8b-valuation-to-scale-large-high-power-satellites-302838793.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/042-k2space.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 147,
+  "company": "Artyc",
+  "file": "mascots/147.png",
+  "mascot": "Rime",
+  "website": "https://www.shipartyc.com",
+  "focus": "Temperature-controlled shipping",
+  "sector": "Logistics",
+  "logo": "marks/147.png",
+  "kind": "Site icon",
+  "source": "https://www.google.com/s2/favicons?domain=shipartyc.com&sz=128",
+  "evidence": "https://shipartyc.com",
+  "stable_id": "artyc",
+  "location": "",
+  "sources": [
+    "https://www.shipartyc.com/company/about",
+    "https://lowercarboncapital.com/companies/#:~:text=Artyc"
+  ],
+  "concept": "snow leopard transporting icy cooler with vapor",
+  "art_stage": "draft",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 126,
+  "company": "ICON",
+  "file": "mascots/126.png",
+  "mascot": "Adobe",
+  "website": "https://iconbuild.com",
+  "focus": "Robotic 3D-printed construction (Titan multi-story system)",
+  "sector": "Construction",
+  "logo": "marks/126.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/696aa403bbe74c1adbd1ed11/699f0ca2d77efb26e8acb8ad_ison%20logo%20white.svg",
+  "evidence": "https://iconbuild.com",
+  "stable_id": "icon",
+  "location": "Austin, TX",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=ICON",
+    "https://www.cnbc.com/2026/10/13/blackrock-baillie-gifford-bet-big-on-icon-3d-printed-homes.html"
+  ],
+  "concept": "armadillo laying wet concrete with trowel",
+  "art_stage": "draft",
+  "world": "queued"
+}

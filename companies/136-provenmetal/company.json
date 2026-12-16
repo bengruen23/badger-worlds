@@ -1,0 +1,22 @@
+{
+  "index": 136,
+  "company": "ProvenMetal",
+  "file": "mascots/136.png",
+  "mascot": "Mask",
+  "website": "https://provenmetal.com",
+  "focus": "AI-native PCB fabrication/assembly for the US industrial base",
+  "sector": "Manufacturing",
+  "logo": "marks/136.png",
+  "kind": "Logo candidate",
+  "source": "https://provenmetal.com/assets/brand/provenmetal-logo-white.png?dpl=dpl_2YGctv4UdEU7CHXZ8raasNZLvrYC",
+  "evidence": "https://provenmetal.com",
+  "stable_id": "provenmetal",
+  "location": "US",
+  "sources": [
+    "https://www.ycombinator.com/companies/provenmetal",
+    "https://www.ycombinator.com/companies/provenmetal"
+  ],
+  "concept": "gecko soldering green circuit board",
+  "art_stage": "draft",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 37,
+  "company": "Anduril Industries",
+  "sector": "Defense",
+  "focus": "Defense industrial base",
+  "website": "https://www.anduril.com",
+  "mascot": "Draft",
+  "file": "mascots/037-andurilindustries.png",
+  "logo": "marks/037-andurilindustries.png",
+  "kind": "Site icon",
+  "source": "https://www.anduril.com/assets/favicon/apple-touch-icon.xxx1TpF2gg.png",
+  "evidence": "https://www.anduril.com/news/anduril-u-s-navy-invest-usd6-6-billion-to-expand-america-s-submarine-industrial-base",
+  "stable_id": "andurilindustries",
+  "location": "Costa Mesa, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Anduril%20Industries",
+    "https://www.jobsohio.com/newsroom/news-press/first-ohio-built-fury-rolls-off-andurils-arsenal-1-production-line"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/037-andurilindustries.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

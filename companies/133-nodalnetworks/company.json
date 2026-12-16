@@ -1,0 +1,22 @@
+{
+  "index": 133,
+  "company": "Nodal Networks",
+  "file": "mascots/133.png",
+  "mascot": "Quay",
+  "website": "https://nodal.io",
+  "focus": "AI yard and berth planning for container terminals",
+  "sector": "Logistics",
+  "logo": "marks/133.png",
+  "kind": "Site icon",
+  "source": "https://nodal.io/apple-touch-icon.png",
+  "evidence": "https://nodal.io",
+  "stable_id": "nodalnetworks",
+  "location": "US",
+  "sources": [
+    "https://nodal.io/company",
+    "https://linkedin.com/company/nodal-networks"
+  ],
+  "concept": "walrus harbor master with handheld radio and miniature container",
+  "art_stage": "draft",
+  "world": "queued"
+}

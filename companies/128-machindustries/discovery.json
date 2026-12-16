@@ -1,0 +1,21 @@
+{
+  "page": "https://machindustries.com",
+  "homepage_available": true,
+  "title": "Mach Industries",
+  "candidates": {
+    "people": [
+      "https://machindustries.com/leadership"
+    ],
+    "news": [
+      "https://machindustries.com/newsroom"
+    ],
+    "careers": [
+      "https://machindustries.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/machindustries/",
+      "https://x.com/Mach_Industries"
+    ]
+  },
+  "review": "pending"
+}

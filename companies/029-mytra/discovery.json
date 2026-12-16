@@ -1,0 +1,14 @@
+{
+  "page": "https://mytra.ai",
+  "homepage_available": true,
+  "title": "Home - Mytra",
+  "candidates": {
+    "careers": [
+      "https://mytra.ai/careers"
+    ],
+    "news": [
+      "https://mytra.ai/news"
+    ]
+  },
+  "review": "pending"
+}

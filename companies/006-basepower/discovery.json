@@ -1,0 +1,19 @@
+{
+  "page": "https://basepowercompany.com",
+  "homepage_available": true,
+  "title": "Save money. Stay powered. | Base Power",
+  "candidates": {
+    "news": [
+      "https://basepowercompany.com/blog",
+      "https://basepowercompany.com/press"
+    ],
+    "careers": [
+      "https://basepowercompany.com/careers"
+    ],
+    "social": [
+      "https://x.com/basepowerco",
+      "https://www.linkedin.com/company/base-power-company"
+    ]
+  },
+  "review": "pending"
+}

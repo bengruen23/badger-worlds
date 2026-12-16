@@ -1,0 +1,26 @@
+{
+  "page": "https://lumafield.com",
+  "homepage_available": true,
+  "title": "Lumafield",
+  "candidates": {
+    "product": [
+      "https://lumafield.com/platform",
+      "https://support.lumafield.com/platform/voyager-release-notes",
+      "https://lumafield.com/products/voyager-ai-powered-cloud-analysis-software",
+      "https://lumafield.com/products/neptune-industrial-x-ray-ct-scanner",
+      "https://lumafield.com/products/saturn"
+    ],
+    "news": [
+      "https://lumafield.com/blog",
+      "https://lumafield.com/press"
+    ],
+    "careers": [
+      "https://lumafield.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/lumafield/",
+      "https://twitter.com/lumafield"
+    ]
+  },
+  "review": "pending"
+}

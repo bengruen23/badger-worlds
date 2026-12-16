@@ -1,0 +1,22 @@
+{
+  "index": 20,
+  "company": "Outrider",
+  "sector": "Mobility",
+  "focus": "Autonomous electric yard trucks",
+  "website": "https://outrider.ai",
+  "mascot": "Hitch",
+  "file": "mascots/020-outrider.png",
+  "logo": "marks/020-outrider.png",
+  "kind": "Site icon",
+  "source": "https://www.outrider.ai/wp-content/uploads/2020/02/outrider-favicon.png",
+  "evidence": "https://outrider.ai",
+  "stable_id": "outrider",
+  "location": "Golden, CO",
+  "sources": [
+    "https://filingflow.app/filings/0001724273-26-000001",
+    "https://www.outrider.ai"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/020-outrider.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

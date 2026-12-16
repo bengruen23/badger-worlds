@@ -1,0 +1,23 @@
+{
+  "index": 66,
+  "company": "Kairos Power",
+  "sector": "Nuclear",
+  "focus": "Molten-salt-cooled pebble-fuel reactors (Hermes)",
+  "website": "https://kairospower.com",
+  "mascot": "Pebble",
+  "file": "mascots/066-kairospower.png",
+  "logo": "marks/066-kairospower.svg",
+  "kind": "Brand mark",
+  "source": "https://kairospower.com",
+  "evidence": "https://kairospower.com",
+  "stable_id": "kairospower",
+  "location": "Alameda, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Kairos%20Power",
+    "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant",
+    "https://www.dcvc.com/companies/#:~:text=Kairos%20Power"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/066-kairospower.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

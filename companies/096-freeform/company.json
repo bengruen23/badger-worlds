@@ -1,0 +1,22 @@
+{
+  "index": 96,
+  "company": "Freeform",
+  "sector": "Manufacturing",
+  "focus": "AI-controlled metal 3D printing at factory scale (Skyfall platform)",
+  "website": "https://www.freeform.co",
+  "mascot": "Melt",
+  "file": "mascots/096-freeform.png",
+  "logo": "marks/096-freeform.png",
+  "kind": "Site icon",
+  "source": "https://www.google.com/s2/favicons?domain=freeform.co&sz=128",
+  "evidence": "https://freeform.co",
+  "stable_id": "freeform",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Freeform",
+    "https://techcrunch.com/2026/02/19/freeform-raises-67m-series-b-to-scale-up-laser-ai-manufacturing/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/096-freeform.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

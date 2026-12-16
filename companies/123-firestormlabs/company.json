@@ -1,0 +1,22 @@
+{
+  "index": 123,
+  "company": "Firestorm Labs",
+  "file": "mascots/123.png",
+  "mascot": "Spool",
+  "website": "https://www.launchfirestorm.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/123.ico",
+  "kind": "Site icon",
+  "source": "https://www.launchfirestorm.com/favicon.ico",
+  "evidence": "https://www.launchfirestorm.com",
+  "stable_id": "firestormlabs",
+  "location": "San Diego, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Firestorm",
+    "https://techcrunch.com/2026/04/29/firestorm-labs-raises-82m-to-take-drone-factories-into-the-field/"
+  ],
+  "concept": "squirrel fabrication tech holding spool of printer filament",
+  "art_stage": "draft",
+  "world": "queued"
+}

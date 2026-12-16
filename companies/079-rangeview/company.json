@@ -1,0 +1,21 @@
+{
+  "index": 79,
+  "company": "Rangeview",
+  "sector": "Manufacturing",
+  "focus": "Automated metal casting",
+  "website": "https://rangeview.com",
+  "mascot": "Crucible",
+  "file": "mascots/079-rangeview.png",
+  "logo": "marks/079-rangeview.svg",
+  "kind": "Brand mark",
+  "source": "https://rangeview.com/_astro/logo.B95EIzOO.svg",
+  "evidence": "https://rangeview.com",
+  "stable_id": "rangeview",
+  "location": "",
+  "sources": [
+    "https://www.rangeview.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/079-rangeview.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

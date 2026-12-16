@@ -1,0 +1,22 @@
+{
+  "index": 65,
+  "company": "Flexport",
+  "sector": "Logistics",
+  "focus": "Freight forwarding and supply chain software",
+  "website": "https://flexport.com",
+  "mascot": "Freight",
+  "file": "mascots/065-flexport.png",
+  "logo": "marks/065-flexport.ico",
+  "kind": "Site icon",
+  "source": "https://flexport.com/favicon.ico",
+  "evidence": "https://flexport.com",
+  "stable_id": "flexport",
+  "location": "San Francisco",
+  "sources": [
+    "https://www.ycombinator.com/companies/flexport",
+    "https://www.flexport.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/065-flexport.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

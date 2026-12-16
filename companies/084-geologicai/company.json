@@ -1,0 +1,22 @@
+{
+  "index": 84,
+  "company": "GeologicAI",
+  "sector": "Mining",
+  "focus": "Core scanning and mineral analysis",
+  "website": "https://www.geologicai.com",
+  "mascot": "Strata",
+  "file": "mascots/084-geologicai.png",
+  "logo": "marks/084-geologicai.svg",
+  "kind": "Brand mark",
+  "source": "https://www.geologicai.com",
+  "evidence": "https://www.geologicai.com/",
+  "stable_id": "geologicai",
+  "location": "",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=GeologicAI",
+    "https://creativedestructionlab.com/companies/geologic-ai/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/084-geologicai.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

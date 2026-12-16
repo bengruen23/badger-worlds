@@ -1,0 +1,22 @@
+{
+  "index": 104,
+  "company": "Senra Systems",
+  "file": "mascots/104.png",
+  "mascot": "Loom",
+  "website": "https://senrasystems.us",
+  "focus": "Wire harnesses: design software plus assembly-as-a-service",
+  "sector": "Manufacturing",
+  "logo": "marks/104.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.sanity.io/images/whfkk8y6/production/55e81dba0acc9f2d36fa7fb47f002a4f7cbb08cc-2000x382.svg",
+  "evidence": "https://senrasystems.us",
+  "stable_id": "senrasystems",
+  "location": "Southern California",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Senra%20Systems",
+    "https://www.senrasystems.us/media/announcing-our-series-a"
+  ],
+  "concept": "spider monkey wrapping a multicolor cable harness",
+  "art_stage": "draft",
+  "world": "queued"
+}

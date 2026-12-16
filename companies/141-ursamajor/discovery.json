@@ -1,0 +1,26 @@
+{
+  "page": "https://ursamajor.com",
+  "homepage_available": true,
+  "title": "Fly Faster | Ursa Major",
+  "candidates": {
+    "news": [
+      "https://ursamajor.com/media/press-release/ursa-major-to-go-public/",
+      "https://ursamajor.com/news/",
+      "https://ursamajor.com/media/press-release/ursa-major-advances-long-range-havoc-missile-system/",
+      "https://ursamajor.com/media/blog/the-avionics-behind-ursa-majors-liquid-engines-and-missile-systems/",
+      "https://ursamajor.com/media/press-release/anduril-selects-ursa-major-for-solid-rocket-motors/"
+    ],
+    "people": [
+      "https://ursamajor.com/leadership/"
+    ],
+    "careers": [
+      "https://ursamajor.com/careers/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/ursa-major-technologies/",
+      "https://www.youtube.com/@ursamajortech",
+      "https://x.com/ursamajortech"
+    ]
+  },
+  "review": "pending"
+}

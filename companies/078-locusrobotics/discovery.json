@@ -1,0 +1,33 @@
+{
+  "page": "https://locusrobotics.com",
+  "homepage_available": true,
+  "title": "Home - Locus Robotics",
+  "candidates": {
+    "news": [
+      "https://locusrobotics.com/solutions/throughput-pressure/",
+      "https://locusrobotics.com/resources/blog/",
+      "https://locusrobotics.com/company/news-press/",
+      "https://locusrobotics.com/resources/blog/goods-to-person-vs-person-to-goods-vs-robots-to-goods/",
+      "https://locusrobotics.com/resources/blog/what-are-autonomous-robots/"
+    ],
+    "product": [
+      "https://locusrobotics.com/platform/locus-array/",
+      "https://locusrobotics.com/platform/",
+      "https://locusrobotics.com/platform/locusone/",
+      "https://locusrobotics.com/platform/locus-intelligence/",
+      "https://locusrobotics.com/platform/how-it-works/"
+    ],
+    "people": [
+      "https://locusrobotics.com/company/about-us/",
+      "https://locusrobotics.com/company/leadership/"
+    ],
+    "careers": [
+      "https://locusrobotics.com/company/careers/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/locus-robotics/",
+      "https://www.youtube.com/@Locus_Robotics"
+    ]
+  },
+  "review": "pending"
+}

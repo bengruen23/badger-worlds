@@ -1,0 +1,22 @@
+{
+  "page": "https://flypyka.com",
+  "homepage_available": true,
+  "title": "Pyka",
+  "candidates": {
+    "product": [
+      "https://flypyka.com/technology"
+    ],
+    "people": [
+      "https://flypyka.com/about-us"
+    ],
+    "careers": [
+      "https://flypyka.com/careers"
+    ],
+    "news": [
+      "https://flypyka.com/press-releases/pyka-awarded-u-s-africa-command-contract-to-demonstrate-autonomous-casualty-evacuation-capabilities",
+      "https://flypyka.com/press-releases/pyka-and-grupo-hame-begin-guatemalas-first-autonomous-electric-aerial-crop-spraying-operation",
+      "https://flypyka.com/press-releases/pyka-executes-autonomous-airdrop-resupply-and-casualty-evacuation-missions-at-u-s-army-reserve-cstx-exercise"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,25 @@
+{
+  "page": "https://helionenergy.com",
+  "homepage_available": true,
+  "title": "Helion | Building the world's first fusion power plant",
+  "candidates": {
+    "product": [
+      "https://helionenergy.com/technology"
+    ],
+    "news": [
+      "https://helionenergy.com/newsroom",
+      "https://helionenergy.com/blog",
+      "https://helionenergy.com/newsroom/helion-signs-letter-of-intent-for-175-million-chips-award-to-advance-semiconductor-fusion-energy",
+      "https://helionenergy.com/newsroom/helion-raises-465-million-series-g-funding-round-to-meet-surging-global-demand-for-power"
+    ],
+    "careers": [
+      "https://helionenergy.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/helion-energy",
+      "https://x.com/helion_energy",
+      "https://www.youtube.com/c/helionenergy"
+    ]
+  },
+  "review": "pending"
+}

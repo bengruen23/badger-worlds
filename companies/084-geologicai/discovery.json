@@ -1,0 +1,26 @@
+{
+  "page": "https://www.geologicai.com",
+  "homepage_available": true,
+  "title": "Home - GeologicAI",
+  "candidates": {
+    "product": [
+      "https://www.geologicai.com/data-products/",
+      "https://www.geologicai.com/platform-terms-of-use/"
+    ],
+    "facility": [
+      "https://www.geologicai.com/about/locations/"
+    ],
+    "careers": [
+      "https://careers.geologicai.com"
+    ],
+    "news": [
+      "https://www.geologicai.com/news/",
+      "https://www.geologicai.com/news-updates/",
+      "https://www.geologicai.com/blog/geologicai-announces-acquisition-of-lumo-analytics/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/geologicai/"
+    ]
+  },
+  "review": "pending"
+}

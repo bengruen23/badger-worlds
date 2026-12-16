@@ -1,0 +1,23 @@
+{
+  "index": 6,
+  "company": "Base Power",
+  "sector": "Batteries",
+  "focus": "US-made home batteries run as a distributed power plant",
+  "website": "https://basepowercompany.com",
+  "mascot": "Breaker",
+  "file": "mascots/006-basepower.png",
+  "logo": "marks/006-basepower.svg",
+  "kind": "Brand mark",
+  "source": "https://basepowercompany.com",
+  "evidence": "https://basepowercompany.com",
+  "stable_id": "basepower",
+  "location": "Austin, TX",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Base%20Power",
+    "https://www.reuters.com/legal/litigation/base-power-raises-1-billion-launches-us-made-home-battery-amid-surging-power-2026-08-03/",
+    "https://lowercarboncapital.com/companies/#:~:text=Base%20Power"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/006-basepower.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

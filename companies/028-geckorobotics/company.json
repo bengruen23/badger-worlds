@@ -1,0 +1,22 @@
+{
+  "index": 28,
+  "company": "Gecko Robotics",
+  "sector": "Robotics",
+  "focus": "Wall-climbing inspection robots plus Cantilever AI for ships, plants and pipelines",
+  "website": "https://geckorobotics.com",
+  "mascot": "Grip",
+  "file": "mascots/028-geckorobotics.png",
+  "logo": "marks/028-geckorobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://geckorobotics.com",
+  "evidence": "https://geckorobotics.com",
+  "stable_id": "geckorobotics",
+  "location": "Pittsburgh, PA",
+  "sources": [
+    "https://www.ycombinator.com/companies/gecko-robotics",
+    "https://www.geckorobotics.com/news/navy-idiq"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/028-geckorobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 13,
+  "company": "KoBold Metals",
+  "sector": "Mining",
+  "focus": "Mineral exploration using geological data",
+  "website": "https://koboldmetals.com",
+  "mascot": "Core",
+  "file": "mascots/013-koboldmetals.png",
+  "logo": "marks/013-koboldmetals.png",
+  "kind": "Site icon",
+  "source": "https://koboldmetals.com/wp-content/uploads/2025/09/koboldmetals-favi-150x150.png",
+  "evidence": "https://koboldmetals.com",
+  "stable_id": "koboldmetals",
+  "location": "Berkeley, CA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=KoBold%20Metals",
+    "https://www.reuters.com/world/africa/kobold-metals-targets-early-2030s-copper-output-zambia-project-2026-03-18/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/013-koboldmetals.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

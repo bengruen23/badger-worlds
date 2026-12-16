@@ -1,0 +1,20 @@
+{
+  "page": "https://xbowsystems.com",
+  "homepage_available": true,
+  "title": "X-Bow Systems",
+  "candidates": {
+    "news": [
+      "https://www.xbowsystems.com/newsroom/",
+      "https://www.prnewswire.com/news-releases/x-bow-achieves-cmmc-level-2-certification-302665228.html",
+      "https://www.prnewswire.com/news-releases/x-bow-systems-achieves-as9100d-certification-302164796.html"
+    ],
+    "careers": [
+      "https://xbowsystems.applicantpro.com/jobs/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/xbowsystems",
+      "https://www.youtube.com/@X-BowSystems"
+    ]
+  },
+  "review": "pending"
+}

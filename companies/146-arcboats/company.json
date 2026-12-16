@@ -1,0 +1,22 @@
+{
+  "index": 146,
+  "company": "Arc",
+  "file": "mascots/146.png",
+  "mascot": "Foam",
+  "website": "https://www.arcboats.com",
+  "focus": "Electric boats",
+  "sector": "Maritime",
+  "logo": "marks/146.png",
+  "kind": "Site icon",
+  "source": "https://www.google.com/s2/favicons?domain=arcboats.com&sz=128",
+  "evidence": "https://arcboats.com",
+  "stable_id": "arcboats",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Arc",
+    "https://lowercarboncapital.com/companies/#:~:text=Arc"
+  ],
+  "concept": "orca speedboat racer gripping chrome steering wheel",
+  "art_stage": "draft",
+  "world": "queued"
+}

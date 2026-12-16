@@ -1,0 +1,22 @@
+{
+  "index": 114,
+  "company": "Pickle Robot Company",
+  "file": "mascots/114.png",
+  "mascot": "Pallet",
+  "website": "https://picklerobot.com",
+  "focus": "Truck unloading",
+  "sector": "Robotics",
+  "logo": "marks/114.png",
+  "kind": "Site icon",
+  "source": "https://cdn.prod.website-files.com/68c45a2873ee1a15a77f7db1/68dd2bb814349660632d078c_Favicon.png",
+  "evidence": "https://picklerobot.com",
+  "stable_id": "picklerobotcompany",
+  "location": "",
+  "sources": [
+    "https://www.picklerobot.com/company",
+    "https://www.dcvc.com/companies/#:~:text=Pickle%20Robot%20Company"
+  ],
+  "concept": "orangutan lifting a cardboard box",
+  "art_stage": "draft",
+  "world": "queued"
+}

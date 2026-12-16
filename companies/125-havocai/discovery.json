@@ -1,0 +1,25 @@
+{
+  "page": "https://www.havocai.com",
+  "homepage_available": true,
+  "title": "HavocAI | All-Domain Collaborative Autonomy",
+  "candidates": {
+    "careers": [
+      "https://www.havocai.com/careers"
+    ],
+    "product": [
+      "https://www.havocai.com/technology"
+    ],
+    "news": [
+      "https://www.havocai.com/news",
+      "https://www.havocai.com/news/havoc-appoints-former-intuitive-machines-and-blue-origin-executive-erik-sallee-as-chief",
+      "https://www.havocai.com/news/havoc-wins-usd23m-u-s-department-of-homeland-security-contract-to-deliver-collaborative-autonomy",
+      "https://www.havocai.com/news/havoc-and-csbc-corporation-taiwan-announce-strategic-partnership-to-field-autonomous-surface",
+      "https://www.havocai.com/news/havoc-raises-100m-series-a-for-all-domain-collaborative-autonomy"
+    ],
+    "social": [
+      "https://x.com/havocai_usv",
+      "https://www.youtube.com/@HavocAI-Solutions"
+    ]
+  },
+  "review": "pending"
+}

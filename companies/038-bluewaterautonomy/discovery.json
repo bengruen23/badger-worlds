@@ -1,0 +1,26 @@
+{
+  "page": "https://blw.ai",
+  "homepage_available": true,
+  "title": "Blue Water Autonomy | Autonomous Ships For the Open Ocean",
+  "candidates": {
+    "product": [
+      "https://blw.ai/technology"
+    ],
+    "people": [
+      "https://blw.ai/about-us"
+    ],
+    "news": [
+      "https://blw.ai/press"
+    ],
+    "careers": [
+      "https://ats.rippling.com/en-GB/blue-water-autonomy/jobs",
+      "https://ats.rippling.com/blue-water-autonomy/jobs"
+    ],
+    "social": [
+      "https://x.com/BlueWaterShips",
+      "https://www.linkedin.com/company/blue-water-autonomy/",
+      "https://www.youtube.com/@bluewaterautonomyofficial"
+    ]
+  },
+  "review": "pending"
+}

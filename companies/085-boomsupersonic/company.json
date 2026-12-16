@@ -1,0 +1,23 @@
+{
+  "index": 85,
+  "company": "Boom Supersonic",
+  "sector": "Aviation",
+  "focus": "Overture supersonic airliner; Symphony engine core reused for data-center turbines",
+  "website": "https://boomsupersonic.com",
+  "mascot": "Sonic",
+  "file": "mascots/085-boomsupersonic.png",
+  "logo": "marks/085-boomsupersonic.svg",
+  "kind": "Brand mark",
+  "source": "https://boomsupersonic.com/assets/svg/logo.svg",
+  "evidence": "https://boomsupersonic.com",
+  "stable_id": "boomsupersonic",
+  "location": "Denver, CO",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Boom%20Supersonic",
+    "https://www.ycombinator.com/companies/boom",
+    "https://aerospaceglobalnews.com/news/boom-supersonic-symphony-engine-assembly/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/085-boomsupersonic.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

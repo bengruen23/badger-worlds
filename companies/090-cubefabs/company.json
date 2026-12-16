@@ -1,0 +1,21 @@
+{
+  "index": 90,
+  "company": "CubeFabs",
+  "sector": "Chips",
+  "focus": "Prefab AI-controlled modular fabs for gallium-oxide power chips",
+  "website": "https://cubefabs.com",
+  "mascot": "Cleanroom",
+  "file": "mascots/090-cubefabs.png",
+  "logo": "marks/090-cubefabs.svg",
+  "kind": "Brand mark",
+  "source": "https://cubefabs.com",
+  "evidence": "https://cubefabs.com",
+  "stable_id": "cubefabs",
+  "location": "Brooklyn, NY",
+  "sources": [
+    "https://dealroom.co/news/147267-cubefabs-raises-6-6m-seed-to-build-modular-ai-driven-chip-fabs/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/090-cubefabs.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

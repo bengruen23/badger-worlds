@@ -1,0 +1,21 @@
+{
+  "index": 43,
+  "company": "Parallel Systems",
+  "sector": "Logistics",
+  "focus": "Battery-electric autonomous railcars",
+  "website": "https://moveparallel.com",
+  "mascot": "Rail",
+  "file": "mascots/043-parallelsystems.png",
+  "logo": "marks/043-parallelsystems.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/683f147ae8bb84d089b506fc/685161ca063606ce76267977_Parallel-logo-dark.svg",
+  "evidence": "https://moveparallel.com",
+  "stable_id": "parallelsystems",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://techcrunch.com/2026/10/07/spacex-alumni-nab-100m-to-rethink-shipping-with-autonomous-freight-trains/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/043-parallelsystems.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

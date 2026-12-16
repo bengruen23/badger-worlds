@@ -1,0 +1,21 @@
+{
+  "index": 49,
+  "company": "Zipline",
+  "sector": "Aviation",
+  "focus": "Autonomous delivery drones and the factory that makes them",
+  "website": "https://www.zipline.com",
+  "mascot": "Dash",
+  "file": "mascots/049-zipline.png",
+  "logo": "marks/049-zipline.svg",
+  "kind": "Brand mark",
+  "source": "https://www.zipline.com/images/ui/logomark-single-outline.svg?dpl=dpl_Gq6n1BPhTwtD9nATP6Ed5fPhqqsk",
+  "evidence": "https://www.zipline.com/",
+  "stable_id": "zipline",
+  "location": "South San Francisco, CA",
+  "sources": [
+    "https://www.reuters.com/business/zipline-soars-76-billion-valuation-us-drone-delivery-bets-2026-01-20/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/049-zipline.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

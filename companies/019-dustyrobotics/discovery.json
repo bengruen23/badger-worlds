@@ -1,0 +1,25 @@
+{
+  "page": "https://dustyrobotics.com",
+  "homepage_available": true,
+  "title": "BIM-Driven Layout for Construction | Dusty Robotics",
+  "candidates": {
+    "social": [
+      "https://www.youtube.com/@dustyrobotics/featured",
+      "https://www.linkedin.com/company/dusty-robotics"
+    ],
+    "facility": [
+      "https://dustyrobotics.com/solutions/mission-critical-facilities"
+    ],
+    "news": [
+      "https://dustyrobotics.com/blog",
+      "https://dustyrobotics.com/press"
+    ],
+    "product": [
+      "https://dustyrobotics.com/fieldprint-platform"
+    ],
+    "careers": [
+      "https://dustyrobotics.com/careers"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,27 @@
+{
+  "page": "https://pacificfusion.com",
+  "homepage_available": true,
+  "title": "Homepage | Pacific Fusion",
+  "candidates": {
+    "product": [
+      "https://pacificfusion.com/technology/pulser-fusion",
+      "https://pacificfusion.com/technology/demonstration-system"
+    ],
+    "news": [
+      "https://pacificfusion.com/resources/news",
+      "https://pacificfusion.com/resources/blog"
+    ],
+    "facility": [
+      "https://pacificfusion.com/locations"
+    ],
+    "careers": [
+      "https://pacificfusion.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/pacificfusion/",
+      "https://x.com/_Pacific_Fusion",
+      "https://www.youtube.com/@PacificFusion/videos"
+    ]
+  },
+  "review": "pending"
+}

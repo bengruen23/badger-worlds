@@ -1,0 +1,22 @@
+{
+  "index": 39,
+  "company": "Gatik",
+  "sector": "Mobility",
+  "focus": "Driverless middle-mile box trucks",
+  "website": "https://gatik.ai",
+  "mascot": "Route",
+  "file": "mascots/039-gatik.png",
+  "logo": "marks/039-gatik.svg",
+  "kind": "Brand mark",
+  "source": "https://gatik.ai",
+  "evidence": "https://gatik.ai",
+  "stable_id": "gatik",
+  "location": "Mountain View, CA",
+  "sources": [
+    "https://www.trucks.vc/portfolio#:~:text=Gatik",
+    "https://techcrunch.com/2026/08/25/self-driving-truck-startup-gatik-raises-200m-following-pepsico-deal/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/039-gatik.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

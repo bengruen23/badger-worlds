@@ -1,0 +1,151 @@
+index,stable_id,company,website,sector,focus,mascot,kind,art_stage,world,homepage,review,candidate_links
+1,antoraenergy,Antora Energy,https://antora.com,Batteries,Carbon-block thermal batteries for industrial heat and power,Kiln,Brand mark,existing,queued,True,pending,6
+2,regent,REGENT,https://regentcraft.com,Maritime,Electric wing-in-ground-effect seagliders,Skim,Brand mark,existing,queued,True,pending,8
+3,relativityspace,Relativity Space,https://relativityspace.com,Space,Terran R reusable medium-lift rocket,Terran,Brand mark,existing,queued,True,pending,7
+4,stokespace,Stoke Space,https://stokespace.com,Space,Fully reusable Nova rocket,Booster,Brand mark,existing,prototype,True,pending,10
+5,vardaspaceindustries,Varda Space Industries,https://varda.com,Space,Manufacturing in orbit and capsule recovery,Orbit,Brand mark,existing,queued,True,pending,6
+6,basepower,Base Power,https://basepowercompany.com,Batteries,US-made home batteries run as a distributed power plant,Breaker,Brand mark,existing,queued,True,pending,5
+7,bostonmetal,Boston Metal,https://www.bostonmetal.com,Materials,Molten oxide electrolysis for steel and critical metals,Slag,Brand mark,existing,queued,True,pending,7
+8,commonwealthfusionsystems,Commonwealth Fusion Systems,https://cfs.energy,Nuclear,SPARC tokamak with HTS magnets,Flux,Brand mark,existing,queued,True,pending,5
+9,formenergy,Form Energy,https://formenergy.com,Batteries,"100-hour iron-air batteries made in Weirton, WV",Relay,Brand mark,existing,queued,True,pending,15
+10,hadrian,Hadrian,https://www.hadrian.co,Manufacturing,Highly automated precision factories for aerospace & defense parts and systems ('Factories-as-a-Service'),Gauge,Brand mark,existing,queued,True,pending,2
+11,helion,Helion,https://helionenergy.com,Nuclear,"Pulsed FRC fusion generators (Polaris, Orion plant)",Pulse,Brand mark,existing,queued,True,pending,9
+12,heronpower,Heron Power,https://heronpower.com,Power grid,"Solid-state transformers (Heron Link) for data centers, solar and storage",Link,Brand mark,existing,queued,True,pending,8
+13,koboldmetals,KoBold Metals,https://koboldmetals.com,Mining,Mineral exploration using geological data,Core,Site icon,existing,queued,True,pending,8
+14,machinalabs,Machina Labs,https://machinalabs.ai,Manufacturing,RoboCraftsman cells that form sheet metal with robots instead of dies,Press,Brand mark,existing,queued,True,pending,4
+15,nthcycle,Nth Cycle,https://nthcycle.com,Materials,Electro-extraction refining of nickel/cobalt from scrap and black mass,Alloy,Brand mark,existing,queued,True,pending,7
+16,solugen,Solugen,https://solugen.com,Materials,Chemical production from renewable feedstocks,Sprout,Brand mark,existing,queued,True,pending,5
+17,apexspace,Apex Space,https://apexspace.com,Space,Mass-produced satellite buses (Factory One),Busbar,Brand mark,existing,queued,True,pending,14
+18,bedrockrobotics,Bedrock Robotics,https://bedrockrobotics.com,Construction,Retrofit autonomy kits for excavators,Trench,Brand mark,existing,queued,True,pending,8
+19,dustyrobotics,Dusty Robotics,https://dustyrobotics.com,Construction,FieldPrinter robots that print BIM layouts onto jobsite floors,Chalk,Brand mark,existing,queued,True,pending,7
+20,outrider,Outrider,https://outrider.ai,Mobility,Autonomous electric yard trucks,Hitch,Site icon,existing,queued,True,pending,7
+21,saronictechnologies,Saronic Technologies,https://saronic.com,Maritime,Autonomous maritime manufacturing,Keel,Brand mark,existing,queued,True,pending,6
+22,terabaseenergy,Terabase Energy,https://www.terabase.energy,Energy,Terafab automated solar construction system,Array,Brand mark,existing,queued,True,pending,8
+23,aaloatomics,Aalo Atomics,https://aalo.com,Nuclear,Factory-built sodium-cooled microreactors for data centers,Sodium,Brand mark,existing,queued,True,pending,12
+24,atomicindustries,Atomic Industries,https://www.atomic.industries,Manufacturing,AI-driven injection-mold making and plastic-part production,Cavity,Site icon,existing,queued,True,pending,0
+25,divergenttechnologies,Divergent Technologies,https://www.divergent.us,Manufacturing,DAPS: AI design + metal additive manufacturing + robotic assembly for structures,Truss,Brand mark,existing,queued,True,pending,6
+26,figureai,Figure AI,https://figure.ai,Robotics,General-purpose humanoid robots,Knuckle,Brand mark,existing,queued,True,pending,5
+27,formic,Formic,https://formic.co,Robotics,Industrial robot leasing,Lease,Brand mark,existing,queued,True,pending,2
+28,geckorobotics,Gecko Robotics,https://geckorobotics.com,Robotics,"Wall-climbing inspection robots plus Cantilever AI for ships, plants and pipelines",Grip,Brand mark,existing,queued,True,pending,9
+29,mytra,Mytra,https://mytra.ai,Robotics,3D-grid robotic storage and retrieval 'operating system for supply chain',Stack,Brand mark,existing,queued,True,pending,2
+30,pathrobotics,Path Robotics,https://www.path-robotics.com,Robotics,AI welding robots for fabricators and shipyards,Arc,Brand mark,existing,queued,True,pending,6
+31,radiantnuclear,Radiant Nuclear,https://www.radiantnuclear.com,Nuclear,Kaleidos transportable 1-MW microreactor,Ranger,Site icon,existing,queued,False,pending,0
+32,sendcutsend,SendCutSend,https://sendcutsend.com,Manufacturing,"Instant-quote online laser cutting, bending and finishing",Shear,Brand mark,existing,queued,True,pending,9
+33,standardbots,Standard Bots,https://standardbots.com,Robotics,AI-native industrial robot arms built in the US,Pivot,Brand mark,existing,queued,True,pending,6
+34,sublimesystems,Sublime Systems,https://sublime-systems.com,Materials,Electrochemical low-carbon cement,Mortar,Site icon,existing,queued,True,pending,6
+35,vulcanelements,Vulcan Elements,https://vulcanelements.com,Materials,Vertically integrated domestic NdFeB rare-earth magnets,Poles,Brand mark,existing,queued,True,pending,4
+36,agilityrobotics,Agility Robotics,https://agilityrobotics.com,Robotics,Warehouse humanoids,Stride,Brand mark,existing,queued,True,pending,6
+37,andurilindustries,Anduril Industries,https://www.anduril.com,Defense,Defense industrial base,Draft,Site icon,existing,queued,True,pending,0
+38,bluewaterautonomy,Blue Water Autonomy,https://blw.ai,Maritime,Long-range autonomous naval ships (Liberty class),Wake,Brand mark,existing,queued,True,pending,8
+39,gatik,Gatik,https://gatik.ai,Mobility,Driverless middle-mile box trucks,Route,Brand mark,existing,queued,True,pending,7
+40,hermeus,Hermeus,https://hermeus.com,Aviation,High-Mach uncrewed aircraft (Quarterhorse),Mach,Brand mark,existing,queued,True,pending,5
+41,intramotev,Intramotev,https://intramotev.com,Logistics,Self-propelled autonomous railcars for industrial and short-line moves,Axle,Brand mark,existing,queued,True,pending,10
+42,k2space,K2 Space,https://k2space.com,Space,"Large, high-power (20 kW) satellites",Summit,Brand mark,existing,queued,True,pending,8
+43,parallelsystems,Parallel Systems,https://moveparallel.com,Logistics,Battery-electric autonomous railcars,Rail,Brand mark,existing,queued,True,pending,6
+44,quaiseenergy,Quaise Energy,https://www.quaise.energy,Energy,Millimeter-wave drilling for superhot geothermal,Bore,Brand mark,existing,queued,True,pending,4
+45,sagegeosystems,Sage Geosystems,https://www.sagegeosystems.com,Energy,Pressure geothermal that also stores energy underground,Seam,Brand mark,existing,queued,True,pending,5
+46,saildrone,Saildrone,https://saildrone.com,Maritime,"Wind/solar-powered ocean drones (Voyager, Surveyor, Spectre)",Tack,Brand mark,existing,queued,True,pending,13
+47,skydio,Skydio,https://skydio.com,Aviation,Autonomous drones made in the US,Scout,Brand mark,existing,queued,True,pending,9
+48,vulcanforms,VulcanForms,https://www.vulcanforms.com,Manufacturing,Integrated digital metal manufacturing (laser AM + machining),Sinter,Brand mark,existing,queued,True,pending,5
+49,zipline,Zipline,https://www.zipline.com,Aviation,Autonomous delivery drones and the factory that makes them,Dash,Brand mark,existing,queued,True,pending,10
+50,eavortechnologies,Eavor Technologies,https://eavor.com,Energy,Closed-loop geothermal systems,Loop,Brand mark,existing,queued,True,pending,6
+51,formlabs,Formlabs,https://formlabs.com,Manufacturing,Industrial 3D printers,Cure,Brand mark,existing,queued,True,pending,16
+52,guild,GUILD,https://www.guildai.co,Manufacturing,Factory automation for defense manufacturing,Jig,Brand mark,existing,queued,True,pending,0
+53,pyka,Pyka,https://flypyka.com,Aviation,Electric aircraft,Rotor,Brand mark,existing,queued,True,pending,6
+54,terrapower,TerraPower,https://terrapower.com,Nuclear,Advanced nuclear power,Natrium,Brand mark,existing,queued,True,pending,4
+55,cloudnc,CloudNC,https://cloudnc.com,Manufacturing,"AI CAM Assist for CNC machining, used by 1,000+ shops",Mill,Brand mark,existing,queued,True,pending,12
+56,isembard,Isembard,https://isembard.com,Manufacturing,Distributed manufacturing,Brunel,Site icon,existing,queued,True,pending,12
+57,radifymetals,Radify Metals,https://radifymetals.com,Manufacturing,Plasma reactors converting rare-earth oxides to metal,Plasma,Site icon,existing,queued,True,pending,0
+58,seurattechnologies,Seurat Technologies,https://www.seurat.com,Manufacturing,Area Printing laser metal AM at production scale,Raster,Brand mark,existing,queued,True,pending,9
+59,appliedintuition,Applied Intuition,https://www.appliedintuition.com,Mobility,Vehicle development software,Apex,Brand mark,existing,queued,True,pending,11
+60,impulsespace,Impulse Space,https://impulsespace.com,Space,"In-space transfer vehicles (Mira, Helios)",Boost,Brand mark,existing,queued,True,pending,4
+61,akashsystems,Akash Systems,https://akashsystems.com,Chips,GaN-on-diamond chips and diamond cooling,Facet,Brand mark,existing,queued,True,pending,6
+62,brightmachines,Bright Machines,https://www.brightmachines.com,Robotics,Software-defined robotic microfactories for electronics and AI servers,Circuit,Site icon,existing,queued,False,pending,0
+63,dgmatrix,DG Matrix,https://dgmatrix.com,Power grid,Solid-state power-conversion skids (Interport),Switch,Brand mark,existing,queued,True,pending,9
+64,electracleaniron,Electra (clean iron),https://electra.earth,Materials,Low-temperature electrochemical iron from ore,Ferrum,Brand mark,existing,queued,True,pending,5
+65,flexport,Flexport,https://flexport.com,Logistics,Freight forwarding and supply chain software,Freight,Site icon,existing,queued,True,pending,15
+66,kairospower,Kairos Power,https://kairospower.com,Nuclear,Molten-salt-cooled pebble-fuel reactors (Hermes),Pebble,Brand mark,existing,queued,True,pending,14
+67,lumafield,Lumafield,https://lumafield.com,Manufacturing,Industrial CT inspection,Scan,Brand mark,existing,queued,True,pending,10
+68,syenta,Syenta,https://www.syenta.com,Chips,Advanced packaging and chip-to-chip interconnect,Via,Brand mark,existing,queued,True,pending,7
+69,terraco2,Terra CO2,https://www.terraco2.com,Materials,Supplementary cementitious material from common rock,Clinker,Site icon,existing,queued,False,pending,0
+70,tractian,Tractian,https://tractian.com,Industrial software,Machine monitoring,Vibe,Brand mark,existing,queued,True,pending,6
+71,vast,Vast,https://vastspace.com,Space,Commercial space stations,Haven,Brand mark,existing,queued,True,pending,0
+72,veir,VEIR,https://veir.com,Power grid,Superconducting power delivery for AI data centers,Frost,Brand mark,existing,queued,True,pending,7
+73,amprobotics,AMP Robotics,https://ampsortation.com,Robotics,Automated recycling plants,Sorter,Site icon,existing,queued,True,pending,7
+74,apptronik,Apptronik,https://apptronik.com,Robotics,Humanoid robotics,Atlas,Brand mark,existing,queued,True,pending,8
+75,chefrobotics,Chef Robotics,https://chefrobotics.ai,Robotics,Automated food assembly,Ladle,Site icon,existing,queued,True,pending,6
+76,exotec,Exotec,https://exotec.com,Robotics,Warehouse robots,Lift,Brand mark,existing,queued,True,pending,3
+77,group14,Group14,https://group14.technology,Batteries,Silicon battery materials,Silica,Brand mark,existing,queued,True,pending,17
+78,locusrobotics,Locus Robotics,https://locusrobotics.com,Robotics,Warehouse picking,Pick,Brand mark,existing,queued,True,pending,15
+79,rangeview,Rangeview,https://rangeview.com,Manufacturing,Automated metal casting,Crucible,Brand mark,existing,queued,True,pending,5
+80,tenstorrent,Tenstorrent,https://www.tenstorrent.com,Chips,Computing hardware,Tensor,Site icon,existing,queued,False,pending,0
+81,vention,Vention,https://vention.io,Robotics,Modular factory automation,Strut,Brand mark,existing,queued,True,pending,12
+82,gridware,Gridware,https://www.gridware.io,Power grid,Distribution line monitoring,Line,Brand mark,existing,queued,True,pending,3
+83,pacificfusion,Pacific Fusion,https://pacificfusion.com,Nuclear,Pulsed fusion,Surge,Brand mark,existing,queued,True,pending,9
+84,geologicai,GeologicAI,https://www.geologicai.com,Mining,Core scanning and mineral analysis,Strata,Brand mark,existing,queued,True,pending,8
+85,boomsupersonic,Boom Supersonic,https://boomsupersonic.com,Aviation,Overture supersonic airliner; Symphony engine core reused for data-center turbines,Sonic,Brand mark,existing,queued,True,pending,6
+86,electraaero,Electra.aero,https://electra.aero,Aviation,EL9 hybrid-electric ultra-short takeoff aircraft,Strip,Brand mark,existing,queued,True,pending,10
+87,athanor,Athanor,https://athanor.inc,Materials,"Onshored specialty nitrogen chemistry (cyanamide platform, creatine)",Catalyst,Site icon,existing,queued,True,pending,0
+88,carbonrobotics,Carbon Robotics,https://carbonrobotics.com,Food & agriculture,Automated weed control,Row,Brand mark,existing,queued,True,pending,10
+89,chargerobotics,Charge Robotics,https://chargerobotics.com,Robotics,Portable robotic factories that assemble utility-scale solar on site,Rack,Brand mark,existing,queued,True,pending,3
+90,cubefabs,CubeFabs,https://cubefabs.com,Chips,Prefab AI-controlled modular fabs for gallium-oxide power chips,Cleanroom,Brand mark,existing,queued,True,pending,5
+91,deepfission,Deep Fission,https://deepfission.com,Nuclear,Reactors placed a mile down in boreholes,Shaft,Site icon,existing,queued,True,pending,16
+92,dexterity,Dexterity,https://dexterity.ai,Robotics,Physical-AI robots (Mech) for truck loading and parcel handling,Gripshift,Brand mark,existing,queued,True,pending,6
+93,dirac,Dirac,https://diracinc.com,Industrial software,Assembly instructions from CAD,Trace,Brand mark,existing,queued,True,pending,4
+94,fab2,Fab2 (formerly Atomic Semi),https://fab2.com,Chips,"Compact, mass-produced chip fabs and the tools inside them",Wafer,Brand mark,existing,queued,True,pending,4
+95,fourkites,FourKites,https://www.fourkites.ai,Logistics,Shipment visibility,Beacon,Brand mark,existing,queued,True,pending,13
+96,freeform,Freeform,https://www.freeform.co,Manufacturing,AI-controlled metal 3D printing at factory scale (Skyfall platform),Melt,Site icon,existing,queued,False,pending,0
+97,generalmatter,General Matter,https://generalmatter.com,Nuclear,Nuclear fuel supply,Ore,Site icon,existing,queued,True,pending,4
+98,nironmagnetics,Niron Magnetics,https://nironmagnetics.com,Materials,Rare-earth-free iron-nitride permanent magnets,Gauss,Brand mark,existing,queued,True,pending,7
+99,nominal,Nominal,https://nominal.io,Industrial software,Hardware test data,Scope,Brand mark,existing,queued,True,pending,9
+100,noveonmagnetics,Noveon Magnetics,https://noveon.co,Materials,Sintered NdFeB magnets from recycled feedstock (EcoFlux),Eddy,Brand mark,existing,queued,True,pending,4
+101,nuro,Nuro,https://nuro.ai,Mobility,Autonomous vehicle technology,Lane,Site icon,draft,queued,True,pending,15
+102,phnxmaterials,PHNX Materials,https://phnxmaterials.com,Materials,Recovers gallium/germanium from already-mined material (a 'solids refinery'),Smelt,Logo candidate,draft,queued,True,pending,1
+103,phoenixtailings,Phoenix Tailings,https://phoenixtailings.com,Materials,Rare-earth metal refining and metallization without China,Dross,Logo candidate,draft,queued,True,pending,8
+104,senrasystems,Senra Systems,https://senrasystems.us,Manufacturing,Wire harnesses: design software plus assembly-as-a-service,Loom,Logo candidate,draft,queued,True,pending,8
+105,substrate,Substrate,https://substrate.com,Chips,Particle-accelerator X-ray lithography and US foundries,Etch,Site icon,draft,queued,True,pending,3
+106,terraformindustries,Terraform Industries,https://terraformindustries.com,Materials,Solar-to-synthetic natural gas and methanol (Terraformer),Sol,Text only,draft,queued,True,pending,6
+107,tulipinterfaces,Tulip Interfaces,https://tulip.co,Industrial software,Factory operations software,Patch,Site icon,draft,queued,True,pending,14
+108,valaratomics,Valar Atomics,https://valaratomics.com,Nuclear,Gas-cooled small reactors (Ward 250) built for mass manufacturing,Boulder,Site icon,draft,queued,True,pending,8
+109,xlight,xLight,https://www.xlight.com,Chips,Free-electron-laser EUV light source,Prism,Site icon,draft,queued,True,pending,5
+110,seabound,Seabound,https://www.seabound.co,Maritime,Maritime carbon capture,Brine,Site icon,draft,queued,True,pending,7
+111,xonaspacesystems,Xona Space Systems,https://www.xonaspace.com,Space,Satellite navigation,Fix,Site icon,draft,queued,True,pending,11
+112,fleetzero,Fleetzero,https://fleetzero.com,Maritime,Battery-electric shipping,Ballast,Logo candidate,draft,queued,True,pending,8
+113,heartaerospace,Heart Aerospace,https://heartaerospace.com,Aviation,Regional aviation,Wing,Logo candidate,draft,queued,True,pending,4
+114,picklerobotcompany,Pickle Robot Company,https://picklerobot.com,Robotics,Truck unloading,Pallet,Site icon,draft,queued,True,pending,12
+115,redwoodmaterials,Redwood Materials,https://www.redwoodmaterials.com,Batteries,Battery recycling and materials,Grove,Site icon,draft,queued,True,pending,3
+116,rondoenergy,Rondo Energy,https://rondo.com,Batteries,Energy storage,Ember,Site icon,draft,queued,True,pending,8
+117,antropirobotics,Antropi Robotics,https://www.antropi.world,Robotics,Autonomous 'dark' CNC microfactories,Collet,Site icon,draft,queued,True,pending,2
+118,armada,Armada,https://armada.ai,Construction,"Modular, factory-built AI data centers",Cache,Logo candidate,draft,queued,True,pending,2
+119,castelion,Castelion,https://www.castelion.com,Defense,Defense industrial base,Cast,Site icon,draft,queued,True,pending,14
+120,cubytechnologies,Cuby Technologies,https://cubytechnologies.com,Construction,Containerized mobile micro-factories producing home kits near demand,Gable,Site icon,draft,queued,True,pending,3
+121,epirus,Epirus,https://www.epirusinc.com,Defense,Defense industrial base,Hertz,Logo candidate,draft,queued,True,pending,13
+122,firehawkaerospace,Firehawk Aerospace,https://firehawkdefense.com,Defense,Defense industrial base,Cinder,Logo candidate,draft,queued,True,pending,2
+123,firestormlabs,Firestorm Labs,https://www.launchfirestorm.com,Defense,Defense industrial base,Spool,Site icon,draft,queued,True,pending,0
+124,gldtechnologies,Glīd Technologies,https://glidtech.us,Logistics,Autonomous road-to-rail freight vehicles,Siding,Logo candidate,draft,queued,True,pending,6
+125,havocai,HavocAI,https://www.havocai.com,Maritime,Autonomy software and autonomous boats across partner hulls,Helm,Site icon,draft,queued,True,pending,9
+126,icon,ICON,https://iconbuild.com,Construction,Robotic 3D-printed construction (Titan multi-story system),Adobe,Logo candidate,draft,queued,True,pending,6
+127,jetzero,JetZero,https://www.jetzero.aero,Aviation,Blended-wing-body airliner (Z4),Sweep,Logo candidate,draft,queued,True,pending,5
+128,machindustries,Mach Industries,https://machindustries.com,Defense,Defense industrial base,Torque,Logo candidate,draft,queued,True,pending,5
+129,marianaminerals,Mariana Minerals,https://marianaminerals.com,Mining,"Software-first mining/refining (copper, lithium)",Vein,Site icon,draft,queued,True,pending,4
+130,massmagnetics,Mass Magnetics,https://massmagnetics.com,Manufacturing,DFARS-compliant recycled rare-earth magnets,Pole,Logo candidate,draft,queued,True,pending,2
+131,navier,Navier,https://navierboat.com,Maritime,Electric hydrofoil boats,Spray,Logo candidate,draft,queued,True,pending,2
+132,nerostechnologies,Neros Technologies,https://neros.tech,Defense,Defense industrial base,Wick,Site icon,draft,queued,True,pending,5
+133,nodalnetworks,Nodal Networks,https://nodal.io,Logistics,AI yard and berth planning for container terminals,Quay,Site icon,draft,queued,True,pending,1
+134,northwoodspace,Northwood Space,https://www.northwoodspace.io,Space,Mass-produced phased-array ground stations (Portal),Dish,Logo candidate,draft,queued,True,pending,5
+135,pipedreamlabs,Pipedream Labs,https://www.pipedreamlabs.co/home,Logistics,Underground autonomous delivery tubes,Tunnel,Logo candidate,draft,queued,True,pending,6
+136,provenmetal,ProvenMetal,https://provenmetal.com,Manufacturing,AI-native PCB fabrication/assembly for the US industrial base,Mask,Logo candidate,draft,queued,True,pending,4
+137,reframesystems,Reframe Systems,https://reframe.systems,Construction,Robotic microfactories for homes and multifamily,Rafter,Logo candidate,draft,queued,True,pending,3
+138,rmfg,RMFG,https://www.rmfg.com,Manufacturing,"Software-defined contract manufacturing (sheet metal, assemblies)",Bend,Site icon,draft,queued,True,pending,8
+139,tensr,Tensr,https://tensr.com,Robotics,Robotic factories that build robots,Axis,Logo candidate,draft,queued,True,pending,8
+140,ultrasonium,Ultrasonium,https://ultrasonium.com,Manufacturing,New metals manufacturing process for complex parts,Forge,Logo candidate,draft,queued,True,pending,5
+141,ursamajor,Ursa Major,https://ursamajor.com,Defense,Defense industrial base,Ursus,Logo candidate,draft,queued,True,pending,10
+142,valstad,Valstad,https://valstad.com,Defense,American shipbuilding,Vise,Logo candidate,draft,queued,True,pending,3
+143,westmag,Westmag,https://westmag.com,Aviation,American-made drone motors and actuators,Stator,Logo candidate,draft,queued,True,pending,8
+144,xbowsystems,X-Bow Systems,https://xbowsystems.com,Defense,Defense industrial base,Bow,Site icon,draft,queued,True,pending,6
+145,xgsenergy,XGS Energy,https://www.xgsenergy.com,Energy,"Closed-loop, water-independent geothermal",Mantle,Logo candidate,draft,queued,True,pending,8
+146,arcboats,Arc,https://www.arcboats.com,Maritime,Electric boats,Foam,Site icon,draft,queued,False,pending,0
+147,artyc,Artyc,https://www.shipartyc.com,Logistics,Temperature-controlled shipping,Rime,Site icon,draft,queued,False,pending,0
+148,astromechanica,Astro Mechanica,https://astromecha.co,Aviation,Aircraft propulsion,Jet,Logo candidate,draft,queued,True,pending,7
+149,crusoe,Crusoe,https://crusoe.ai,Energy,AI infrastructure,Watt,Site icon,draft,queued,True,pending,14
+150,bucketrobotics,Bucket Robotics,https://bucket.bot,Robotics,Machine vision,Loupe,Site icon,draft,queued,True,pending,0

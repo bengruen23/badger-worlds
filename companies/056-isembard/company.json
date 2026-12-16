@@ -1,0 +1,21 @@
+{
+  "index": 56,
+  "company": "Isembard",
+  "sector": "Manufacturing",
+  "focus": "Distributed manufacturing",
+  "website": "https://isembard.com",
+  "mascot": "Brunel",
+  "file": "mascots/056-isembard.png",
+  "logo": "marks/056-isembard.svg",
+  "kind": "Site icon",
+  "source": "https://isembard.com/favicon.svg",
+  "evidence": "https://isembard.com",
+  "stable_id": "isembard",
+  "location": "London, UK",
+  "sources": [
+    "https://techfundingnews.com/british-isembard-grabs-9m-with-a-bold-mission-reindustrialise-the-west/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/056-isembard.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

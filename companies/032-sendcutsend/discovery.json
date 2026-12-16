@@ -1,0 +1,27 @@
+{
+  "page": "https://sendcutsend.com",
+  "homepage_available": true,
+  "title": "SendCutSend: Custom Sheet Metal Fabrication",
+  "candidates": {
+    "news": [
+      "https://sendcutsend.com/blog/recommended-software/",
+      "https://sendcutsend.com/blog/category/cad-tutorials/",
+      "https://sendcutsend.com/blog/",
+      "https://sendcutsend.com/newsroom/"
+    ],
+    "people": [
+      "https://sendcutsend.com/about-us/"
+    ],
+    "careers": [
+      "https://sendcutsend.com/careers/"
+    ],
+    "product": [
+      "https://store.sendcutsend.com/products/gift-certificate"
+    ],
+    "social": [
+      "https://www.youtube.com/channel/UCQ0t_nKCvuqsHhWYYd1HbNw",
+      "https://x.com/sendcutsend"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 72,
+  "company": "VEIR",
+  "sector": "Power grid",
+  "focus": "Superconducting power delivery for AI data centers",
+  "website": "https://veir.com",
+  "mascot": "Frost",
+  "file": "mascots/072-veir.png",
+  "logo": "marks/072-veir.svg",
+  "kind": "Brand mark",
+  "source": "https://veir.com",
+  "evidence": "https://veir.com",
+  "stable_id": "veir",
+  "location": "Woburn, MA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=VEIR",
+    "https://veir.com/news/fundraising-announcement-series-c"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/072-veir.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

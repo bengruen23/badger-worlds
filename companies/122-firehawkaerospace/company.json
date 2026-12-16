@@ -1,0 +1,22 @@
+{
+  "index": 122,
+  "company": "Firehawk Aerospace",
+  "file": "mascots/122.png",
+  "mascot": "Cinder",
+  "website": "https://firehawkdefense.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/122.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/6adebfc5cdb4f6a07e40bee5/6adef02817dc6bcaf1e33427_Firehawk%20Logo.svg",
+  "evidence": "https://firehawkdefense.com",
+  "stable_id": "firehawkaerospace",
+  "location": "Dallas, TX",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Firehawk",
+    "https://www.okcommerce.gov/firehawk-aerospace-gov-stitt-announce-22-million-investment-in-lawton/"
+  ],
+  "concept": "red-tailed hawk foundry worker with heavy tongs",
+  "art_stage": "draft",
+  "world": "queued"
+}

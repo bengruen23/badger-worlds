@@ -1,0 +1,22 @@
+{
+  "index": 113,
+  "company": "Heart Aerospace",
+  "file": "mascots/113.png",
+  "mascot": "Wing",
+  "website": "https://heartaerospace.com",
+  "focus": "Regional aviation",
+  "sector": "Aviation",
+  "logo": "marks/113.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.heartaerospace.com/api/media/file/heart-aerospace-logo.svg",
+  "evidence": "https://heartaerospace.com",
+  "stable_id": "heartaerospace",
+  "location": "Los Angeles",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Heart%20Aerospace",
+    "https://www.ycombinator.com/companies/heart-aerospace"
+  ],
+  "concept": "Swedish elk pilot holding wing model",
+  "art_stage": "draft",
+  "world": "queued"
+}

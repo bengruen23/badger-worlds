@@ -1,0 +1,22 @@
+{
+  "page": "https://www.divergent.us",
+  "homepage_available": true,
+  "title": "Divergent",
+  "candidates": {
+    "product": [
+      "https://www.latimes.com/b2b/ai-technology/story/2026-02-22/divergent-technologies-factory-as-a-service"
+    ],
+    "facility": [
+      "https://www.latimes.com/b2b/ai-technology/story/2026-02-22/divergent-technologies-factory-as-a-service",
+      "https://www.tectonicdefense.com/divergent-builds-new-mega-printers-and-mega-factory/"
+    ],
+    "news": [
+      "https://www.bloomberg.com/news/videos/2026-10-02/divergent-targets-faster-cheaper-defense-production-video",
+      "https://www.msn.com/en-us/news/other/l3harris-divergent-partner-to-expand-production-of-wolf-munitions/ar-AA2eawMO"
+    ],
+    "careers": [
+      "https://job-boards.greenhouse.io/divergent"
+    ]
+  },
+  "review": "pending"
+}

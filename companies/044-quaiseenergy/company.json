@@ -1,0 +1,22 @@
+{
+  "index": 44,
+  "company": "Quaise Energy",
+  "sector": "Energy",
+  "focus": "Millimeter-wave drilling for superhot geothermal",
+  "website": "https://www.quaise.energy",
+  "mascot": "Bore",
+  "file": "mascots/044-quaiseenergy.png",
+  "logo": "marks/044-quaiseenergy.svg",
+  "kind": "Brand mark",
+  "source": "https://www.quaise.com/dist/images/quaise-logo.svg",
+  "evidence": "https://www.quaise.energy",
+  "stable_id": "quaiseenergy",
+  "location": "Houston, TX",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=Quaise%20Energy",
+    "https://investor.nabors.com/2026-08-27-Nabors-Expands-Geothermal-Growth-Platform-with-35-Million-Strategic-Investment-in-Quaise-Energy"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/044-quaiseenergy.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 106,
+  "company": "Terraform Industries",
+  "file": "mascots/106.png",
+  "mascot": "Sol",
+  "website": "https://terraformindustries.com",
+  "focus": "Solar-to-synthetic natural gas and methanol (Terraformer)",
+  "sector": "Materials",
+  "logo": "",
+  "kind": "Text only",
+  "source": "https://terraformindustries.com",
+  "evidence": "https://terraformindustries.com/",
+  "stable_id": "terraformindustries",
+  "location": "Burbank, CA",
+  "sources": [
+    "https://r14now.com/companies?page=4#:~:text=Terraform%20Industries",
+    "https://westairgases.com/news/terraform-industries-and-westair-partner-to-deliver-pure-methane-across-california/"
+  ],
+  "concept": "desert tortoise with tiny solar panel pack",
+  "art_stage": "draft",
+  "world": "queued"
+}

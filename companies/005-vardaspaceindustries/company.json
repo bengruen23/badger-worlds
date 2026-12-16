@@ -1,0 +1,24 @@
+{
+  "index": 5,
+  "company": "Varda Space Industries",
+  "sector": "Space",
+  "focus": "Manufacturing in orbit and capsule recovery",
+  "website": "https://varda.com",
+  "mascot": "Orbit",
+  "file": "mascots/005-vardaspaceindustries.png",
+  "logo": "marks/005-vardaspaceindustries.svg",
+  "kind": "Brand mark",
+  "source": "https://www.varda.com/",
+  "evidence": "https://varda.com",
+  "stable_id": "vardaspaceindustries",
+  "location": "El Segundo, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Varda%20Space%20Industries",
+    "https://www.prnewswire.com/news-releases/varda-announces-251-million-series-d-to-scale-space-based-pharmaceutical-processing-302893651.html",
+    "https://www.spacecapital.com/portfolio#:~:text=Varda",
+    "https://www.varda.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/005-vardaspaceindustries.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

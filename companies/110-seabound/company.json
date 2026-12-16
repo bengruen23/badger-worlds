@@ -1,0 +1,23 @@
+{
+  "index": 110,
+  "company": "Seabound",
+  "file": "mascots/110.png",
+  "mascot": "Brine",
+  "website": "https://www.seabound.co",
+  "focus": "Maritime carbon capture",
+  "sector": "Maritime",
+  "logo": "marks/110.png",
+  "kind": "Site icon",
+  "source": "https://www.seabound.co/config/apple-touch-icon-180.png",
+  "evidence": "https://www.seabound.co",
+  "stable_id": "seabound",
+  "location": "London",
+  "sources": [
+    "https://www.ycombinator.com/companies/seabound",
+    "https://greentown.org/members/seabound",
+    "https://lowercarboncapital.com/companies/#:~:text=Seabound"
+  ],
+  "concept": "puffin sailor carrying a limestone basket",
+  "art_stage": "draft",
+  "world": "queued"
+}

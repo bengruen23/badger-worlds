@@ -1,0 +1,19 @@
+{
+  "page": "https://figure.ai",
+  "homepage_available": true,
+  "title": "Figure",
+  "candidates": {
+    "news": [
+      "https://figure.ai/news"
+    ],
+    "careers": [
+      "https://figure.ai/careers"
+    ],
+    "social": [
+      "https://twitter.com/figure_robot",
+      "https://www.linkedin.com/company/figure-ai/",
+      "https://www.youtube.com/@figureai"
+    ]
+  },
+  "review": "pending"
+}

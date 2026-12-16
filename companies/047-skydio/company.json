@@ -1,0 +1,22 @@
+{
+  "index": 47,
+  "company": "Skydio",
+  "sector": "Aviation",
+  "focus": "Autonomous drones made in the US",
+  "website": "https://skydio.com",
+  "mascot": "Scout",
+  "file": "mascots/047-skydio.png",
+  "logo": "marks/047-skydio.svg",
+  "kind": "Brand mark",
+  "source": "https://skydio.com",
+  "evidence": "https://skydio.com",
+  "stable_id": "skydio",
+  "location": "San Mateo, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Skydio",
+    "https://www.skydio.com/blog/skydio-commits-usd3-5-billion-to-expand-u-s-manufacturing-and-secure-american-drone-leadership"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/047-skydio.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

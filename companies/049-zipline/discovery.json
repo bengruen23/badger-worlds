@@ -1,0 +1,26 @@
+{
+  "page": "https://www.zipline.com",
+  "homepage_available": true,
+  "title": "Drone Delivery for Food, Groceries, and Medicine | Zipline",
+  "candidates": {
+    "product": [
+      "https://www.zipline.com/technology"
+    ],
+    "news": [
+      "https://www.zipline.com/newsroom",
+      "https://www.zipline.com/newsroom/delivering-trust-how-zipline-and-ghana-are-restoring-faith-in-the-health-system",
+      "https://www.zipline.com/newsroom/celebrating-dr-sabin-nsanzimana-a-2025-time100-next-leader-transforming-rwanda-s-health-system",
+      "https://www.zipline.com/newsroom/bold-ideas-local-solutions-zipline-s-investment-in-community-led-research",
+      "https://www.zipline.com/newsroom/a-new-era-of-hiv-prevention-delivering-hiv-care-on-demand-to-kenya-s-youth"
+    ],
+    "careers": [
+      "https://www.zipline.com/careers"
+    ],
+    "social": [
+      "https://x.com/zipline",
+      "https://www.linkedin.com/company/flyzipline",
+      "https://www.youtube.com/@FlyZipline"
+    ]
+  },
+  "review": "pending"
+}

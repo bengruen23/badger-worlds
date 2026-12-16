@@ -1,0 +1,18 @@
+{
+  "page": "https://heartaerospace.com",
+  "homepage_available": true,
+  "title": "Heart Aerospace",
+  "candidates": {
+    "news": [
+      "https://heartaerospace.com/newsroom"
+    ],
+    "careers": [
+      "https://heartaerospace.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/heart-aerospace/",
+      "https://twitter.com/heartaerospace"
+    ]
+  },
+  "review": "pending"
+}

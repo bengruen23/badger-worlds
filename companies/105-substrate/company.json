@@ -1,0 +1,22 @@
+{
+  "index": 105,
+  "company": "Substrate",
+  "file": "mascots/105.png",
+  "mascot": "Etch",
+  "website": "https://substrate.com",
+  "focus": "Particle-accelerator X-ray lithography and US foundries",
+  "sector": "Chips",
+  "logo": "marks/105.png",
+  "kind": "Site icon",
+  "source": "https://assets.substratecdn.com/cec3422baf2c76cb5b9d14aa4a5c644390d6b9b0b5c137757fa2910d7f6a3950.png",
+  "evidence": "https://substrate.com",
+  "stable_id": "substrate",
+  "location": "San Francisco, CA",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=Substrate",
+    "https://www.reuters.com/world/asia-pacific/us-startup-substrate-announces-chipmaking-tool-that-it-says-will-rival-asml-2025-10-28/"
+  ],
+  "concept": "mantis technician inspecting a rainbow wafer",
+  "art_stage": "draft",
+  "world": "queued"
+}

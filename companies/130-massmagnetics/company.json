@@ -1,0 +1,23 @@
+{
+  "index": 130,
+  "company": "Mass Magnetics",
+  "file": "mascots/130.png",
+  "mascot": "Pole",
+  "website": "https://massmagnetics.com",
+  "focus": "DFARS-compliant recycled rare-earth magnets",
+  "sector": "Manufacturing",
+  "logo": "marks/130.webp",
+  "kind": "Logo candidate",
+  "source": "https://massmagnetics.com/assets/img/brand-monogram.webp",
+  "evidence": "https://massmagnetics.com",
+  "stable_id": "massmagnetics",
+  "location": "US",
+  "sources": [
+    "https://www.ycombinator.com/companies/mass-magnetics",
+    "https://greentown.org/members/mass-magnetics",
+    "https://www.ycombinator.com/companies/mass-magnetics"
+  ],
+  "concept": "wolverine pulling pile of scrap with horseshoe magnet",
+  "art_stage": "draft",
+  "world": "queued"
+}

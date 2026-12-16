@@ -1,0 +1,22 @@
+{
+  "index": 102,
+  "company": "PHNX Materials",
+  "file": "mascots/102.png",
+  "mascot": "Smelt",
+  "website": "https://phnxmaterials.com",
+  "focus": "Recovers gallium/germanium from already-mined material (a 'solids refinery')",
+  "sector": "Materials",
+  "logo": "marks/102.webp",
+  "kind": "Logo candidate",
+  "source": "https://images.squarespace-cdn.com/content/v1/66b268cae2e35505df838871/9895f524-cb7d-4030-ab78-7656ba81e44b/PHNX_Logo_Header.png?format=1500w",
+  "evidence": "https://phnxmaterials.com",
+  "stable_id": "phnxmaterials",
+  "location": "US",
+  "sources": [
+    "https://www.phnxmaterials.com/?src=polymer.co",
+    "https://www.linkedin.com/posts/overturevc_he-managed-finances-on-teslas-model-3-now-activity-7458535987338465280-lACl"
+  ],
+  "concept": "ibis furnace worker carrying a tin of reclaimed gray dust",
+  "art_stage": "draft",
+  "world": "queued"
+}

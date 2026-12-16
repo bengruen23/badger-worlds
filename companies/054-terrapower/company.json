@@ -1,0 +1,23 @@
+{
+  "index": 54,
+  "company": "TerraPower",
+  "sector": "Nuclear",
+  "focus": "Advanced nuclear power",
+  "website": "https://terrapower.com",
+  "mascot": "Natrium",
+  "file": "mascots/054-terrapower.png",
+  "logo": "marks/054-terrapower.svg",
+  "kind": "Brand mark",
+  "source": "https://terrapower.com",
+  "evidence": "https://terrapower.com",
+  "stable_id": "terrapower",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=TerraPower",
+    "https://www.terrapower.com",
+    "https://www.terrapower.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/054-terrapower.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

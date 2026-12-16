@@ -1,0 +1,21 @@
+{
+  "index": 107,
+  "company": "Tulip Interfaces",
+  "file": "mascots/107.png",
+  "mascot": "Patch",
+  "website": "https://tulip.co",
+  "focus": "Factory operations software",
+  "sector": "Industrial software",
+  "logo": "marks/107.png",
+  "kind": "Site icon",
+  "source": "https://tulip.co/favicon.png",
+  "evidence": "https://tulip.co",
+  "stable_id": "tulipinterfaces",
+  "location": "",
+  "sources": [
+    "https://www.tulip.co"
+  ],
+  "concept": "tabby factory operator using a rugged touch console",
+  "art_stage": "draft",
+  "world": "queued"
+}

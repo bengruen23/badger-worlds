@@ -1,0 +1,27 @@
+{
+  "page": "https://www.xonaspace.com",
+  "homepage_available": true,
+  "title": "Next Era Navigational Intelligence | Xona",
+  "candidates": {
+    "product": [
+      "https://www.furuno.com/en/products/gnss-module",
+      "https://locuslock.com/products/",
+      "https://www.xonaspace.com/technology"
+    ],
+    "news": [
+      "https://investor.trimble.com/news/news-details/2025/Xona-Space-Systems-Announces-Collaboration-with-Trimble-to-Deliver-Next-Gen-Navigation-Services/default.aspx",
+      "https://www.xonaspace.com/news",
+      "https://www.xonaspace.com/news/series-d",
+      "https://www.xonaspace.com/news/pulsars-first-deployment",
+      "https://www.xonaspace.com/news/building-for-constellation-scale"
+    ],
+    "careers": [
+      "https://www.xonaspace.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/xona-space-systems/",
+      "https://x.com/xonaspace"
+    ]
+  },
+  "review": "pending"
+}

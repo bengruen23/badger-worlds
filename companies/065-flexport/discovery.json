@@ -1,0 +1,33 @@
+{
+  "page": "https://flexport.com",
+  "homepage_available": true,
+  "title": "Freight Forwarding & Supply Chain Platform | Flexport",
+  "candidates": {
+    "product": [
+      "https://flexport.com/products/flexport-platform/",
+      "https://flexport.com/technology/flexport-ai/",
+      "https://flexport.com/technology/flexport-mcp/",
+      "https://flexport.com/technology/control-tower/",
+      "https://flexport.com/technology/customs-suite/"
+    ],
+    "news": [
+      "https://flexport.com/blog/flexport-names-nathan-phillips-general-manager-vietnam-cambodia/",
+      "https://flexport.com/blog/",
+      "https://flexport.com/blog/who-benefits-the-most-in-the-post-ieepa-tariff-landscape/",
+      "https://flexport.com/company/newsroom/",
+      "https://flexport.com/blog/cbp-new-requirements-foreign-importers-of-record/"
+    ],
+    "people": [
+      "https://flexport.com/company/about-us/"
+    ],
+    "careers": [
+      "https://flexport.com/careers/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/flexport/",
+      "https://x.com/flexport",
+      "https://www.youtube.com/@Flexport"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,31 @@
+{
+  "page": "https://www.epirusinc.com",
+  "homepage_available": true,
+  "title": "Epirus - Built to Stop Autonomous Attacks",
+  "candidates": {
+    "product": [
+      "https://www.epirusinc.com/platforms/hpm-leonidas",
+      "https://www.epirusinc.com/platforms/ai-enabled-sense",
+      "https://www.epirusinc.com/platforms/simulation-mission-planning"
+    ],
+    "news": [
+      "https://www.epirusinc.com/newsroom",
+      "https://www.epirusinc.com/press-releases/leonidas-validates-operational-maturity-in-successful-counter-uas-demonstration",
+      "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems",
+      "https://www.epirusinc.com/press-releases/epirus-and-u-s-army-devcom-gvsc-announce-crada-to-enable-mobile-hpm-system-development",
+      "https://www.epirusinc.com/press-releases/epirus-leonidas-selected-for-department-of-war-directed-energy-pilot-program"
+    ],
+    "careers": [
+      "https://www.epirusinc.com/careers"
+    ],
+    "people": [
+      "https://www.epirusinc.com/leadership"
+    ],
+    "social": [
+      "https://x.com/Epirus",
+      "https://www.linkedin.com/company/epirus/",
+      "https://www.youtube.com/channel/UCbN5WM_Smgm5AmscysS-e4g"
+    ]
+  },
+  "review": "pending"
+}

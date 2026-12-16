@@ -1,0 +1,18 @@
+{
+  "page": "https://vulcanelements.com",
+  "homepage_available": true,
+  "title": "Vulcan Elements",
+  "candidates": {
+    "news": [
+      "https://vulcanelements.com/company/updates"
+    ],
+    "careers": [
+      "https://vulcanelements.com/company/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/vulcan-elements",
+      "https://x.com/VulcanElements"
+    ]
+  },
+  "review": "pending"
+}

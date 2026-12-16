@@ -1,0 +1,22 @@
+{
+  "page": "https://moveparallel.com",
+  "homepage_available": true,
+  "title": "Parallel",
+  "candidates": {
+    "news": [
+      "https://moveparallel.com/newsroom",
+      "https://www.prnewswire.com/news-releases/parallel-systems-closes-100m-in-new-funding-to-fully-commercialize-autonomous-freight-rail-system-302900326.html"
+    ],
+    "people": [
+      "https://moveparallel.com/team"
+    ],
+    "careers": [
+      "https://moveparallel.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/parallelsystems/",
+      "https://www.youtube.com/@parallelsys"
+    ]
+  },
+  "review": "pending"
+}

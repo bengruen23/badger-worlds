@@ -1,0 +1,32 @@
+{
+  "page": "https://kairospower.com",
+  "homepage_available": true,
+  "title": "Kairos Power | Advanced Nuclear Reactor Technology",
+  "candidates": {
+    "news": [
+      "https://kairospower.com/updates",
+      "https://kairospower.com/updates/kairos-power-names-jaelyn-young-as-vice-president-of-people",
+      "https://kairospower.com/updates/kairos-power-completes-molten-salt-production-for-worlds-largest-flibe-test",
+      "https://kairospower.com/updates/the-path-to-deployment",
+      "https://kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment"
+    ],
+    "careers": [
+      "https://kairospower.com/careers"
+    ],
+    "product": [
+      "https://kairospower.com/technology"
+    ],
+    "facility": [
+      "https://kairospower.com/locations",
+      "https://kairospower.com/locations/california",
+      "https://kairospower.com/locations/new-mexico",
+      "https://kairospower.com/locations/tennessee"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/kairospower",
+      "https://x.com/kairospower",
+      "https://www.youtube.com/@kairospower"
+    ]
+  },
+  "review": "pending"
+}

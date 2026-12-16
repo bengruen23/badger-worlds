@@ -1,0 +1,22 @@
+{
+  "index": 27,
+  "company": "Formic",
+  "sector": "Robotics",
+  "focus": "Industrial robot leasing",
+  "website": "https://formic.co",
+  "mascot": "Lease",
+  "file": "mascots/027-formic.png",
+  "logo": "marks/027-formic.svg",
+  "kind": "Brand mark",
+  "source": "https://formic.co",
+  "evidence": "https://formic.co",
+  "stable_id": "formic",
+  "location": "Chicago, IL",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Formic",
+    "https://www.humanoidglobal.ai/blog/humanoid-global-announces-commitment-to-a-strategic-investment-in-formic-to-accelerate-the-adoption-of-autonomous-robotics-in-manufacturing"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/027-formic.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

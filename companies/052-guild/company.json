@@ -1,0 +1,22 @@
+{
+  "index": 52,
+  "company": "GUILD",
+  "sector": "Manufacturing",
+  "focus": "Factory automation for defense manufacturing",
+  "website": "https://www.guildai.co",
+  "mascot": "Jig",
+  "file": "mascots/052-guild.png",
+  "logo": "marks/052-guild.png",
+  "kind": "Brand mark",
+  "source": "https://www.guildai.co/assets/guild-logo-dark-transparent.png",
+  "evidence": "https://www.guildai.co",
+  "stable_id": "guild",
+  "location": "New York City",
+  "sources": [
+    "https://www.ycombinator.com/companies/guild",
+    "https://guildai.co"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/052-guild.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

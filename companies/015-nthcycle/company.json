@@ -1,0 +1,23 @@
+{
+  "index": 15,
+  "company": "Nth Cycle",
+  "sector": "Materials",
+  "focus": "Electro-extraction refining of nickel/cobalt from scrap and black mass",
+  "website": "https://nthcycle.com",
+  "mascot": "Alloy",
+  "file": "mascots/015-nthcycle.png",
+  "logo": "marks/015-nthcycle.svg",
+  "kind": "Brand mark",
+  "source": "https://nthcycle.com",
+  "evidence": "https://nthcycle.com",
+  "stable_id": "nthcycle",
+  "location": "Fairfield, OH",
+  "sources": [
+    "https://creativedestructionlab.com/companies/nth-cycle/",
+    "https://greentown.org/members/nth-cycle",
+    "https://nthcycle.com/newsroom/u.s.-department-of-energy-selects-nth-cycle-to-enter-award-negotiations-for-up-to-100-million-to-build-new-critical-mineral-refining-facility"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/015-nthcycle.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

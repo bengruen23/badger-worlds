@@ -1,0 +1,23 @@
+{
+  "index": 118,
+  "company": "Armada",
+  "file": "mascots/118.png",
+  "mascot": "Cache",
+  "website": "https://armada.ai",
+  "focus": "Modular, factory-built AI data centers",
+  "sector": "Construction",
+  "logo": "marks/118.webp",
+  "kind": "Logo candidate",
+  "source": "https://www.armada.ai/assets/images/logos/logo-white-shadow.webp",
+  "evidence": "https://armada.ai",
+  "stable_id": "armada",
+  "location": "San Francisco, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Armada",
+    "https://greentown.org/members/armada-ai",
+    "https://www.cnbc.com/2026/05/19/modular-data-center-builder-armada-raises-230-million.html"
+  ],
+  "concept": "musk ox wiring server rack",
+  "art_stage": "draft",
+  "world": "queued"
+}

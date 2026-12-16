@@ -1,0 +1,19 @@
+{
+  "page": "https://neros.tech",
+  "homepage_available": true,
+  "title": "Home - Neros",
+  "candidates": {
+    "product": [
+      "https://neros.tech/products/archer-5"
+    ],
+    "careers": [
+      "https://neros.tech/careers"
+    ],
+    "social": [
+      "https://www.youtube.com/@Neros_Tech",
+      "https://www.linkedin.com/company/neros-tech/",
+      "https://x.com/neros_tech"
+    ]
+  },
+  "review": "pending"
+}

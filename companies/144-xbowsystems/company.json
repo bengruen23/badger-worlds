@@ -1,0 +1,21 @@
+{
+  "index": 144,
+  "company": "X-Bow Systems",
+  "file": "mascots/144.png",
+  "mascot": "Bow",
+  "website": "https://xbowsystems.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/144.png",
+  "kind": "Site icon",
+  "source": "https://www.xbowsystems.com/wp-content/uploads/2021/06/cropped-xbowlogo-32x32.png",
+  "evidence": "https://xbowsystems.com",
+  "stable_id": "xbowsystems",
+  "location": "Luling, TX",
+  "sources": [
+    "https://www.prnewswire.com/news-releases/x-bow-awarded-nearly-70m-to-develop-advanced-booster-for-future-navy-missiles-302901101.html"
+  ],
+  "concept": "longhorn steer in work apron holding metal calipers",
+  "art_stage": "draft",
+  "world": "queued"
+}

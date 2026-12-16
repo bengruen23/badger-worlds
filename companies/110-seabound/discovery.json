@@ -1,0 +1,21 @@
+{
+  "page": "https://www.seabound.co",
+  "homepage_available": true,
+  "title": "Seabound",
+  "candidates": {
+    "news": [
+      "https://www.seabound.co/news",
+      "https://www.seabound.co/news/seabound-celebrates-completion-of-first-full-scale-maritime-carbon-capture",
+      "https://thenextweb.com/news/cargo-ship-turning-co2-into-cement",
+      "https://www.seabound.co/news/stax-engineering-and-seabound-successfully-demonstrate-first-of-its-kind-integrated-emissions",
+      "https://www.tradewindsnews.com/technology/-funding-concerns-don-t-keep-me-up-at-night-says-seabound-co-founder-as-she-eyes-new-carbon-markets/2-1-1598022"
+    ],
+    "product": [
+      "https://www.tradewindsnews.com/technology/-funding-concerns-don-t-keep-me-up-at-night-says-seabound-co-founder-as-she-eyes-new-carbon-markets/2-1-1598022"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/seabound/"
+    ]
+  },
+  "review": "pending"
+}

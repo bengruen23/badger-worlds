@@ -1,0 +1,22 @@
+{
+  "index": 57,
+  "company": "Radify Metals",
+  "sector": "Manufacturing",
+  "focus": "Plasma reactors converting rare-earth oxides to metal",
+  "website": "https://radifymetals.com",
+  "mascot": "Plasma",
+  "file": "mascots/057-radifymetals.png",
+  "logo": "marks/057-radifymetals.png",
+  "kind": "Site icon",
+  "source": "https://radifymetals.com/image.png",
+  "evidence": "https://radifymetals.com",
+  "stable_id": "radifymetals",
+  "location": "Campbell, CA",
+  "sources": [
+    "https://radifymetals.com",
+    "https://techcrunch.com/2026/04/09/radifys-sci-fi-plasma-reactors-could-break-chinas-dominance-of-rare-earth-elements/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/057-radifymetals.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,23 @@
+{
+  "index": 103,
+  "company": "Phoenix Tailings",
+  "file": "mascots/103.png",
+  "mascot": "Dross",
+  "website": "https://phoenixtailings.com",
+  "focus": "Rare-earth metal refining and metallization without China",
+  "sector": "Materials",
+  "logo": "marks/103.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/68e69b0318822afeebff5fa7/68f7b32d6149488e7f2b811f_logo.svg",
+  "evidence": "https://phoenixtailings.com",
+  "stable_id": "phoenixtailings",
+  "location": "Exeter, NH",
+  "sources": [
+    "https://r14now.com/companies?page=4#:~:text=Phoenix%20Tailings",
+    "https://greentown.org/members/phoenix-tailings",
+    "https://www.reuters.com/business/pentagon-commits-500-million-loan-phoenix-tailings-rare-earth-plant-2026-06-16/"
+  ],
+  "concept": "lynx in welder visor tipping a bright crucible",
+  "art_stage": "draft",
+  "world": "queued"
+}

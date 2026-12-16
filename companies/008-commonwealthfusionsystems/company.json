@@ -1,0 +1,23 @@
+{
+  "index": 8,
+  "company": "Commonwealth Fusion Systems",
+  "sector": "Nuclear",
+  "focus": "SPARC tokamak with HTS magnets",
+  "website": "https://cfs.energy",
+  "mascot": "Flux",
+  "file": "mascots/008-commonwealthfusionsystems.png",
+  "logo": "marks/008-commonwealthfusionsystems.svg",
+  "kind": "Brand mark",
+  "source": "https://cfs.energy/",
+  "evidence": "https://cfs.energy",
+  "stable_id": "commonwealthfusionsystems",
+  "location": "Devens, MA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Commonwealth%20Fusion%20Systems",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Commonwealth%20Fusion%20Systems",
+    "https://blog.cfs.energy/our-sparc-fusion-facility-is-now-about-75-done-take-a-virtual-tour-of-the-progress/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/008-commonwealthfusionsystems.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

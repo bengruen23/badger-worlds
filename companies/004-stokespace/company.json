@@ -1,0 +1,24 @@
+{
+  "index": 4,
+  "company": "Stoke Space",
+  "sector": "Space",
+  "focus": "Fully reusable Nova rocket",
+  "website": "https://stokespace.com",
+  "mascot": "Booster",
+  "file": "mascots/004-stokespace.png",
+  "logo": "marks/004-stokespace.svg",
+  "kind": "Brand mark",
+  "source": "https://www.stokespace.com/",
+  "evidence": "https://stokespace.com",
+  "stable_id": "stokespace",
+  "location": "Kent, WA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Stoke%20Space",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Stoke%20Space%20Technologies",
+    "https://www.ycombinator.com/companies/stoke-space",
+    "https://www.stokespace.com/news/stoke-space-series-e"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/004-stokespace.png",
+  "art_stage": "existing",
+  "world": "prototype"
+}

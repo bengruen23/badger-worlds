@@ -1,0 +1,25 @@
+{
+  "page": "https://geckorobotics.com",
+  "homepage_available": true,
+  "title": "Gecko Robotics",
+  "candidates": {
+    "people": [
+      "https://geckorobotics.com/about-us"
+    ],
+    "careers": [
+      "https://geckorobotics.com/careers"
+    ],
+    "news": [
+      "https://geckorobotics.com/news/navy-idiq-expansion",
+      "https://geckorobotics.com/news/anduril-maritime-industrial-base",
+      "https://geckorobotics.com/news/nvidia-openshell",
+      "https://geckorobotics.com/news/washington-post-2026",
+      "https://geckorobotics.com/news/navy-idiq"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/geckorobotics/",
+      "https://x.com/geckorobotics/"
+    ]
+  },
+  "review": "pending"
+}

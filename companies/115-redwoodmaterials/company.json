@@ -1,0 +1,22 @@
+{
+  "index": 115,
+  "company": "Redwood Materials",
+  "file": "mascots/115.png",
+  "mascot": "Grove",
+  "website": "https://www.redwoodmaterials.com",
+  "focus": "Battery recycling and materials",
+  "sector": "Batteries",
+  "logo": "marks/115.ico",
+  "kind": "Site icon",
+  "source": "https://www.redwoodmaterials.com/favicon.ico",
+  "evidence": "https://www.redwoodmaterials.com",
+  "stable_id": "redwoodmaterials",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Redwood%20Materials",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Redwood%20Materials"
+  ],
+  "concept": "red panda dismantling spent battery pack",
+  "art_stage": "draft",
+  "world": "queued"
+}

@@ -1,0 +1,23 @@
+{
+  "index": 21,
+  "company": "Saronic Technologies",
+  "sector": "Maritime",
+  "focus": "Autonomous maritime manufacturing",
+  "website": "https://saronic.com",
+  "mascot": "Keel",
+  "file": "mascots/021-saronictechnologies.png",
+  "logo": "marks/021-saronictechnologies.svg",
+  "kind": "Brand mark",
+  "source": "https://www.saronic.com/",
+  "evidence": "https://saronic.com",
+  "stable_id": "saronictechnologies",
+  "location": "Austin, TX",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Saronic",
+    "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729298.html",
+    "https://www.saronic.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/021-saronictechnologies.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

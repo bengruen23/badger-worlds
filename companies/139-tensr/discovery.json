@@ -1,0 +1,24 @@
+{
+  "page": "https://tensr.com",
+  "homepage_available": true,
+  "title": "Tensr · Manufacture Robots.",
+  "candidates": {
+    "news": [
+      "https://tensr.com/news",
+      "https://tensr.com/news/orbital-edge",
+      "https://tensr.com/news/asimov-1",
+      "https://tensr.com/news/actuate-2026"
+    ],
+    "people": [
+      "https://tensr.com/team"
+    ],
+    "careers": [
+      "https://tensr.com/careers"
+    ],
+    "social": [
+      "https://x.com/tensrinc",
+      "https://www.linkedin.com/company/tensr-industries/"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,25 @@
+{
+  "index": 60,
+  "company": "Impulse Space",
+  "sector": "Space",
+  "focus": "In-space transfer vehicles (Mira, Helios)",
+  "website": "https://impulsespace.com",
+  "mascot": "Boost",
+  "file": "mascots/060-impulsespace.png",
+  "logo": "marks/060-impulsespace.svg",
+  "kind": "Brand mark",
+  "source": "https://www.impulsespace.com/",
+  "evidence": "https://impulsespace.com",
+  "stable_id": "impulsespace",
+  "location": "Redondo Beach, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Impulse%20Space",
+    "https://www.impulsespace.com/updates/impulse-space-announces-308-million-series-d-extension-to-meet-increasing-demand-for-in-space-mobility",
+    "https://www.dcvc.com/companies/#:~:text=Impulse%20Space",
+    "https://www.spacecapital.com/portfolio#:~:text=Impulse%20Space",
+    "https://www.impulsespace.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/060-impulsespace.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

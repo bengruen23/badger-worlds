@@ -1,0 +1,22 @@
+{
+  "index": 23,
+  "company": "Aalo Atomics",
+  "sector": "Nuclear",
+  "focus": "Factory-built sodium-cooled microreactors for data centers",
+  "website": "https://aalo.com",
+  "mascot": "Sodium",
+  "file": "mascots/023-aaloatomics.png",
+  "logo": "marks/023-aaloatomics.svg",
+  "kind": "Brand mark",
+  "source": "https://aalo.com",
+  "evidence": "https://aalo.com",
+  "stable_id": "aaloatomics",
+  "location": "Austin, TX",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Aalo%20Atomics",
+    "https://www.aalo.com/post/aalo-achieves-first-criticality"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/023-aaloatomics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

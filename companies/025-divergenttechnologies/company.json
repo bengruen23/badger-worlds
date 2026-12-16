@@ -1,0 +1,22 @@
+{
+  "index": 25,
+  "company": "Divergent Technologies",
+  "sector": "Manufacturing",
+  "focus": "DAPS: AI design + metal additive manufacturing + robotic assembly for structures",
+  "website": "https://www.divergent.us",
+  "mascot": "Truss",
+  "file": "mascots/025-divergenttechnologies.png",
+  "logo": "marks/025-divergenttechnologies.svg",
+  "kind": "Brand mark",
+  "source": "https://ihglvckx7z2732pf.public.blob.vercel-storage.com/lockup-0xz1GuRtpI9AoiOAovorhfpyA0qnlz.svg",
+  "evidence": "https://www.divergent.us",
+  "stable_id": "divergenttechnologies",
+  "location": "Torrance, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Divergent",
+    "https://www.prnewswire.com/news-releases/divergent-announces-290-million-series-e-to-scale-digital-manufacturing-platform-and-meet-growing-us-defense-production-demand-302555989.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/025-divergenttechnologies.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

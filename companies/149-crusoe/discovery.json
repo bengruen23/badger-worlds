@@ -1,0 +1,34 @@
+{
+  "page": "https://crusoe.ai",
+  "homepage_available": true,
+  "title": "Crusoe | The AI factory company",
+  "candidates": {
+    "people": [
+      "https://crusoe.ai/about/leadership"
+    ],
+    "careers": [
+      "https://crusoe.ai/about/careers",
+      "https://crusoe.ai/about/careers/culture",
+      "https://crusoe.ai/about/careers/early-careers"
+    ],
+    "news": [
+      "https://crusoe.ai/resources/blog",
+      "https://crusoe.ai/resources/newsroom",
+      "https://crusoe.ai/resources/newsroom/united-way-abilene-housing-assistance",
+      "https://crusoe.ai/resources/newsroom/crusoe-waabi-autonomous-trucking-partnership",
+      "https://crusoe.ai/resources/newsroom/crusoe-stem-skilled-trades-scholarships-abilene-wylie-isd"
+    ],
+    "facility": [
+      "https://crusoe.ai/resources/newsroom/crusoe-opens-second-tulsa-factory-ai-infrastructure",
+      "https://crusoe.ai/resources/newsroom/crusoe-and-aalo-atomics-form-strategic-partnership-with-goal-of-deploying-first-nuclear-powered-ai-factory"
+    ],
+    "product": [
+      "https://crusoe.ai/resources/newsroom/crusoe-launches-command-center-a-unified-operations-platform-for-high-performance-ai-workloads"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/crusoe",
+      "https://www.youtube.com/channel/UCFKvMIkL20rlt9-u6evBA5g"
+    ]
+  },
+  "review": "pending"
+}

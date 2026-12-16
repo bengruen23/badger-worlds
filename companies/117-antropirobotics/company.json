@@ -1,0 +1,22 @@
+{
+  "index": 117,
+  "company": "Antropi Robotics",
+  "file": "mascots/117.png",
+  "mascot": "Collet",
+  "website": "https://www.antropi.world",
+  "focus": "Autonomous 'dark' CNC microfactories",
+  "sector": "Robotics",
+  "logo": "marks/117.ico",
+  "kind": "Site icon",
+  "source": "https://www.antropi.world/favicon.ico?favicon.3hiwysrrvylul.ico",
+  "evidence": "https://www.antropi.world",
+  "stable_id": "antropirobotics",
+  "location": "US",
+  "sources": [
+    "https://www.ycombinator.com/companies/antropi-robotics",
+    "https://www.ycombinator.com/companies/antropi-robotics"
+  ],
+  "concept": "black panther machinist holding steel billet",
+  "art_stage": "draft",
+  "world": "queued"
+}

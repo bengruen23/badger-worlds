@@ -1,0 +1,21 @@
+{
+  "page": "https://astromecha.co",
+  "homepage_available": true,
+  "title": "Astro Mechanica | Building the next generation of flight",
+  "candidates": {
+    "careers": [
+      "https://astromecha.co/careers"
+    ],
+    "news": [
+      "https://astromecha.co/news",
+      "https://astromecha.co/press/baaja-makes-data-centers-pay-for-their-own-power---heres-the-case-for-bringing-your-own",
+      "https://astromecha.co/press/this-jet-engine-could-change-how-we-travel",
+      "https://astromecha.co/press/astro-mechanica-named-to-the-generalists-inaugural-generational-25"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/astro-mechanica/",
+      "https://twitter.com/astromechanica"
+    ]
+  },
+  "review": "pending"
+}

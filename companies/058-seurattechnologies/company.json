@@ -1,0 +1,22 @@
+{
+  "index": 58,
+  "company": "Seurat Technologies",
+  "sector": "Manufacturing",
+  "focus": "Area Printing laser metal AM at production scale",
+  "website": "https://www.seurat.com",
+  "mascot": "Raster",
+  "file": "mascots/058-seurattechnologies.png",
+  "logo": "marks/058-seurattechnologies.png",
+  "kind": "Brand mark",
+  "source": "https://static.wixstatic.com/media/ad9b21_332608b3ffb64048b6e881cf0c63341c~mv2.png/v1/fill/w_245,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%5Bseurat%5D%20logo%20source_2024_white_rgb.png",
+  "evidence": "https://www.seurat.com",
+  "stable_id": "seurattechnologies",
+  "location": "Wilmington, MA",
+  "sources": [
+    "https://r14now.com/companies?page=7#:~:text=Seurat%20Technologies",
+    "https://www.additivemanufacturing.media/articles/seurat-in-production-latest-milestones-and-whats-next"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/058-seurattechnologies.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

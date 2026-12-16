@@ -1,0 +1,20 @@
+{
+  "page": "https://standardbots.com",
+  "homepage_available": true,
+  "title": "Standard Bots | America's AI-Native Industrial Robots",
+  "candidates": {
+    "product": [
+      "https://standardbots.com/products/spark",
+      "https://standardbots.com/products/core",
+      "https://standardbots.com/products/thor",
+      "https://standardbots.com/products/bolt"
+    ],
+    "careers": [
+      "https://standardbots.com/careers"
+    ],
+    "social": [
+      "https://twitter.com/standardbots"
+    ]
+  },
+  "review": "pending"
+}

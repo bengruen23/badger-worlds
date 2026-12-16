@@ -1,0 +1,21 @@
+{
+  "page": "https://hermeus.com",
+  "homepage_available": true,
+  "title": "Hermeus | Fast Planes, Fast.",
+  "candidates": {
+    "news": [
+      "https://hermeus.com/newsroom"
+    ],
+    "careers": [
+      "https://hermeus.com/careers"
+    ],
+    "people": [
+      "https://hermeus.com/article/ngms-teaming"
+    ],
+    "social": [
+      "https://x.com/hermeuscorp",
+      "https://www.linkedin.com/company/hermeus"
+    ]
+  },
+  "review": "pending"
+}

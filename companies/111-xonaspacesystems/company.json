@@ -1,0 +1,24 @@
+{
+  "index": 111,
+  "company": "Xona Space Systems",
+  "file": "mascots/111.png",
+  "mascot": "Fix",
+  "website": "https://www.xonaspace.com",
+  "focus": "Satellite navigation",
+  "sector": "Space",
+  "logo": "marks/111.png",
+  "kind": "Site icon",
+  "source": "https://framerusercontent.com/images/jbCmaGz8rXEwqt62et5s6v5os.png",
+  "evidence": "https://www.xonaspace.com",
+  "stable_id": "xonaspacesystems",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Xona",
+    "https://www.trucks.vc/portfolio#:~:text=Xona%20Space%20Systems",
+    "https://creativedestructionlab.com/companies/xona-space-systems/",
+    "https://www.spacecapital.com/portfolio#:~:text=Xona%20Space%20Systems"
+  ],
+  "concept": "arctic fox navigator lifting brass sextant",
+  "art_stage": "draft",
+  "world": "queued"
+}

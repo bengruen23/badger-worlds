@@ -1,0 +1,32 @@
+{
+  "page": "https://apexspace.com",
+  "homepage_available": true,
+  "title": "Apex - Productized Satellite Platforms",
+  "candidates": {
+    "product": [
+      "https://apexspace.com/platforms/leo-aries",
+      "https://apexspace.com/platforms/geo-aries",
+      "https://apexspace.com/platforms/nova",
+      "https://apexspace.com/platforms/comet-mini",
+      "https://apexspace.com/platforms"
+    ],
+    "facility": [
+      "https://apexspace.com/factory-1",
+      "https://apexspace.com/factory-2",
+      "https://apexspace.com/factory-x"
+    ],
+    "news": [
+      "https://apexspace.com/mission-updates",
+      "https://apexspace.com/news"
+    ],
+    "careers": [
+      "https://apexspace.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/apexspacetech",
+      "https://www.linkedin.com/company/apex-spacecraft/",
+      "https://x.com/Apex_Spacecraft"
+    ]
+  },
+  "review": "pending"
+}

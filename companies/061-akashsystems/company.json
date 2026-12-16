@@ -1,0 +1,22 @@
+{
+  "index": 61,
+  "company": "Akash Systems",
+  "sector": "Chips",
+  "focus": "GaN-on-diamond chips and diamond cooling",
+  "website": "https://akashsystems.com",
+  "mascot": "Facet",
+  "file": "mascots/061-akashsystems.png",
+  "logo": "marks/061-akashsystems.svg",
+  "kind": "Brand mark",
+  "source": "https://akashsystems.com",
+  "evidence": "https://akashsystems.com",
+  "stable_id": "akashsystems",
+  "location": "Oakland, CA",
+  "sources": [
+    "https://www.akashsystems.com/post/akash-systems-signs-non-binding-preliminary-agreement-for-68-million-in-chips-act-funding-to-advance-ai-and-space-with-diamond-cooling-tech",
+    "https://www.dcvc.com/companies/#:~:text=Akash%20Systems"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/061-akashsystems.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

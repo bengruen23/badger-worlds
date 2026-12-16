@@ -1,0 +1,21 @@
+{
+  "page": "https://cfs.energy",
+  "homepage_available": true,
+  "title": "Home | Commonwealth Fusion Systems",
+  "candidates": {
+    "product": [
+      "https://cfs.energy/technology/"
+    ],
+    "news": [
+      "https://blog.cfs.energy/",
+      "https://cfs.energy/news-and-media/"
+    ],
+    "careers": [
+      "https://cfs.energy/careers/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/11076301/"
+    ]
+  },
+  "review": "pending"
+}

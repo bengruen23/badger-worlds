@@ -1,0 +1,4 @@
+# Continue Badger
+Read PROJECT_STATE.md, README.md and ART_BIBLE.md. Check git status and data/queue.csv. Work by stable_id and permanent serial. Avoid overwriting reviewed work. Follow company.json corrections over raw master data. Keep research separate from fiction. Record claim, public source URL, publication date, observation date, and confidence before promoting a discovery link to a fact. Never infer customers from home page logos. Store public professional information only.
+
+For the next batch, create individual company folders following the 101 example. Start discovery with homepage_available false and empty candidates. Add unique character concepts and image assets before rebuilding. Run python3 tools/build.py, inspect cards at both ends of the batch, test a download and check git diff. Update PROJECT_STATE.md and commit. Only deploy on request.

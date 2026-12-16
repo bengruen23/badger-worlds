@@ -1,0 +1,24 @@
+{
+  "index": 3,
+  "company": "Relativity Space",
+  "sector": "Space",
+  "focus": "Terran R reusable medium-lift rocket",
+  "website": "https://relativityspace.com",
+  "mascot": "Terran",
+  "file": "mascots/003-relativityspace.png",
+  "logo": "marks/003-relativityspace.webp",
+  "kind": "Brand mark",
+  "source": "https://images.squarespace-cdn.com/content/v1/59a8fb50d2b8575fad311abb/1505499304234-STDBEYPYD2DPUUIHRAL4/Relativity_White_RGB_900px.png",
+  "evidence": "https://relativityspace.com",
+  "stable_id": "relativityspace",
+  "location": "Long Beach, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Relativity%20Space",
+    "https://www.ycombinator.com/companies/relativity-space",
+    "https://www.relativityspace.com/press-release/2026/10/6/september-2026-company-update",
+    "https://www.relativityspace.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/003-relativityspace.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

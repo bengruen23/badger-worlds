@@ -1,0 +1,22 @@
+{
+  "index": 145,
+  "company": "XGS Energy",
+  "file": "mascots/145.png",
+  "mascot": "Mantle",
+  "website": "https://www.xgsenergy.com",
+  "focus": "Closed-loop, water-independent geothermal",
+  "sector": "Energy",
+  "logo": "marks/145.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.xgsenergy.com/wp-content/uploads/2024/08/xgs_logo.svg",
+  "evidence": "https://www.xgsenergy.com",
+  "stable_id": "xgsenergy",
+  "location": "Houston, TX",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=XGS%20Energy%20%28Formerly%20Geothermic%20Solution%29",
+    "https://www.axios.com/pro/climate-deals/2026/08/18/xgs-energy-fundraise-geothermal-vc"
+  ],
+  "concept": "pangolin in hardhat wrapping geothermal pipe",
+  "art_stage": "draft",
+  "world": "queued"
+}

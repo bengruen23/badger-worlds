@@ -1,0 +1,22 @@
+{
+  "page": "https://www.pipedreamlabs.co/home",
+  "homepage_available": true,
+  "title": "Pipedream - Autonomous Underground Delivery",
+  "candidates": {
+    "careers": [
+      "https://www.pipedreamlabs.co/careers",
+      "https://pipedreamlabs.co/careers"
+    ],
+    "news": [
+      "https://get.doordash.com/en-us/blog/food-delivery-statistics",
+      "https://www.pipedreamlabs.co/newsroom"
+    ],
+    "product": [
+      "https://www.ers.usda.gov/data-products/food-access-research-atlas/documentation/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/pipedream-labs"
+    ]
+  },
+  "review": "pending"
+}

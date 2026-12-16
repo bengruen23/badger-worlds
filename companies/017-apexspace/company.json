@@ -1,0 +1,23 @@
+{
+  "index": 17,
+  "company": "Apex Space",
+  "sector": "Space",
+  "focus": "Mass-produced satellite buses (Factory One)",
+  "website": "https://apexspace.com",
+  "mascot": "Busbar",
+  "file": "mascots/017-apexspace.png",
+  "logo": "marks/017-apexspace.svg",
+  "kind": "Brand mark",
+  "source": "https://apexspace.com",
+  "evidence": "https://apexspace.com",
+  "stable_id": "apexspace",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Apex%20-%20Satellite%20Platforms%20%F0%9F%9B%B0",
+    "https://www.apexspace.com/news/apex-announces-additional-fundraising-at-2b-valuation-to-scale-high-rate-satellite-production-for-proliferated-constellations",
+    "https://www.apexspace.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/017-apexspace.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

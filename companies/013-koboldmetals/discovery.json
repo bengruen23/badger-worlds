@@ -1,0 +1,24 @@
+{
+  "page": "https://koboldmetals.com",
+  "homepage_available": true,
+  "title": "KoBold Metals | Predict Everything",
+  "candidates": {
+    "people": [
+      "https://koboldmetals.com/about-us/",
+      "https://koboldmetals.com/team/",
+      "https://koboldmetals.com/team"
+    ],
+    "careers": [
+      "https://koboldmetals.com/careers/"
+    ],
+    "news": [
+      "https://koboldmetals.com/news/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/koboldmetals/",
+      "https://x.com/kobold_metals",
+      "https://www.youtube.com/@koboldmetals"
+    ]
+  },
+  "review": "pending"
+}

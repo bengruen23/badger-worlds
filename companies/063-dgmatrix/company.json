@@ -1,0 +1,22 @@
+{
+  "index": 63,
+  "company": "DG Matrix",
+  "sector": "Power grid",
+  "focus": "Solid-state power-conversion skids (Interport)",
+  "website": "https://dgmatrix.com",
+  "mascot": "Switch",
+  "file": "mascots/063-dgmatrix.png",
+  "logo": "marks/063-dgmatrix.svg",
+  "kind": "Brand mark",
+  "source": "https://pub-603db131244d4898a25e35ad020f3bf9.r2.dev/dgmv4/assets/dg-matrix-logo.svg",
+  "evidence": "https://dgmatrix.com",
+  "stable_id": "dgmatrix",
+  "location": "Cary, NC",
+  "sources": [
+    "https://techcrunch.com/2026/02/18/dg-matrix-raises-60m-to-make-data-center-power-smarter/",
+    "https://www.third-derivative.org/portfolio#:~:text=DG%20Matrix"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/063-dgmatrix.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

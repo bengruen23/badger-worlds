@@ -1,0 +1,29 @@
+{
+  "page": "https://saildrone.com",
+  "homepage_available": true,
+  "title": "Saildrone | Autonomous Maritime Defense & Ocean Intelligence",
+  "candidates": {
+    "careers": [
+      "https://saildrone.com/careers"
+    ],
+    "product": [
+      "https://saildrone.com/platform/spectre",
+      "https://saildrone.com/platform/surveyor",
+      "https://saildrone.com/platform/voyager",
+      "https://saildrone.com/platform/explorer"
+    ],
+    "news": [
+      "https://saildrone.com/news",
+      "https://saildrone.com/press",
+      "https://saildrone.com/news/saildrone-extends-operational-reach-arctic",
+      "https://saildrone.com/news/saildrone-continues-mapping-florida-seafloor-new-big-bend-survey",
+      "https://saildrone.com/news/saildrone-expands-ocean-mapping-work-us-navy-operations"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/saildrone-inc/",
+      "https://twitter.com/@saildrone",
+      "https://www.youtube.com/saildrone"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,23 @@
+{
+  "index": 14,
+  "company": "Machina Labs",
+  "sector": "Manufacturing",
+  "focus": "RoboCraftsman cells that form sheet metal with robots instead of dies",
+  "website": "https://machinalabs.ai",
+  "mascot": "Press",
+  "file": "mascots/014-machinalabs.png",
+  "logo": "marks/014-machinalabs.png",
+  "kind": "Brand mark",
+  "source": "https://machinalabs.ai/hs-fs/hubfs/Machina%20Labs%20Media%20Kit/Machina_horizontal-logo_color-white.png?width=2651&height=461&name=Machina_horizontal-logo_color-white.png",
+  "evidence": "https://machinalabs.ai",
+  "stable_id": "machinalabs",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Machina%20Labs",
+    "https://machinalabs.ai/resources/machina-labs-raises-124-million-to-scale-manufacturing-infrastructure-for-defense-and-advanced-mobility",
+    "https://www.machinalabs.ai"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/014-machinalabs.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

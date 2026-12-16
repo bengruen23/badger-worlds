@@ -1,0 +1,23 @@
+{
+  "index": 10,
+  "company": "Hadrian",
+  "sector": "Manufacturing",
+  "focus": "Highly automated precision factories for aerospace & defense parts and systems ('Factories-as-a-Service')",
+  "website": "https://www.hadrian.co",
+  "mascot": "Gauge",
+  "file": "mascots/010-hadrian.png",
+  "logo": "marks/010-hadrian.svg",
+  "kind": "Brand mark",
+  "source": "https://www.hadrian.co/",
+  "evidence": "https://www.hadrian.co",
+  "stable_id": "hadrian",
+  "location": "Torrance, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Hadrian",
+    "https://www.prnewswire.com/news-releases/hadrian-raises-1-37b-series-d-to-build-highly-automated-factories-to-accelerate-americas-industrial-renewal-302844408.html",
+    "https://www.hadrian.co"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/010-hadrian.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

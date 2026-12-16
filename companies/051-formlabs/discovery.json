@@ -1,0 +1,36 @@
+{
+  "page": "https://formlabs.com",
+  "homepage_available": true,
+  "title": "Professional 3D Printers by Formlabs | Formlabs",
+  "candidates": {
+    "product": [
+      "https://formlabs.com/products/3d-printers/",
+      "https://formlabs.com/products/materials/",
+      "https://formlabs.com/products/",
+      "https://dental.formlabs.com/products/",
+      "https://formlabs.com/products/form-wash/"
+    ],
+    "facility": [
+      "https://formlabs.com/factory-solutions/"
+    ],
+    "people": [
+      "https://formlabs.com/products/form-studio-1-basic-founders-edition/"
+    ],
+    "news": [
+      "https://formlabs.com/blog/",
+      "https://formlabs.com/blog/form-studio-1-pcmag-editors-choice/",
+      "https://formlabs.com/blog/fuse-x1-shipping/",
+      "https://formlabs.com/blog/announcing-form-studio-1/",
+      "https://formlabs.com/blog/nylon-11-pro-powder-sls/"
+    ],
+    "social": [
+      "https://twitter.com/formlabs",
+      "https://www.youtube.com/@Formlabs",
+      "https://www.linkedin.com/company/formlabs"
+    ],
+    "careers": [
+      "https://careers.formlabs.com/"
+    ]
+  },
+  "review": "pending"
+}

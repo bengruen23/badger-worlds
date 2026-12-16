@@ -1,0 +1,21 @@
+{
+  "index": 41,
+  "company": "Intramotev",
+  "sector": "Logistics",
+  "focus": "Self-propelled autonomous railcars for industrial and short-line moves",
+  "website": "https://intramotev.com",
+  "mascot": "Axle",
+  "file": "mascots/041-intramotev.png",
+  "logo": "marks/041-intramotev.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/6a5e6f873cf14fa6553942b3/6a5e7232f855139b3864f779_Navbar%20Logo.svg",
+  "evidence": "https://intramotev.com",
+  "stable_id": "intramotev",
+  "location": "St. Louis, MO",
+  "sources": [
+    "https://www.ibjonline.com/2026/06/10/reimagining-rail-on-track-innovation-with-intramotev/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/041-intramotev.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

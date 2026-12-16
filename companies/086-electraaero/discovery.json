@@ -1,0 +1,28 @@
+{
+  "page": "https://electra.aero",
+  "homepage_available": true,
+  "title": "Home | Electra",
+  "candidates": {
+    "careers": [
+      "https://electra.aero/careers/ohio-jobs",
+      "https://electra.aero/careers"
+    ],
+    "product": [
+      "https://electra.aero/technology"
+    ],
+    "people": [
+      "https://electra.aero/team"
+    ],
+    "news": [
+      "https://electra.aero/news",
+      "https://electra.aero/news/electra-selects-bold-to-supply-advanced-batteries-for-its-hybrid-electric-el9-ultra-short-aircraft",
+      "https://electra.aero/news/electra-and-vertiports-by-atlantic-partner-to-advance-ultra-short-operations-in-new-york-city"
+    ],
+    "social": [
+      "https://x.com/ElectraAero",
+      "https://www.linkedin.com/company/electra-aero/",
+      "https://www.youtube.com/@Electraaero"
+    ]
+  },
+  "review": "pending"
+}

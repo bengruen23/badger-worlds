@@ -1,0 +1,23 @@
+{
+  "index": 18,
+  "company": "Bedrock Robotics",
+  "sector": "Construction",
+  "focus": "Retrofit autonomy kits for excavators",
+  "website": "https://bedrockrobotics.com",
+  "mascot": "Trench",
+  "file": "mascots/018-bedrockrobotics.png",
+  "logo": "marks/018-bedrockrobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://bedrockrobotics.com/",
+  "evidence": "https://bedrockrobotics.com",
+  "stable_id": "bedrockrobotics",
+  "location": "San Francisco, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Bedrock%20Robotics",
+    "https://www.globenewswire.com/news-release/2026/08/17/3346247/0/en/bedrock-robotics-launches-first-fully-autonomous-excavator-deployments-on-critical-u-s-infrastructure-projects.html",
+    "https://www.bedrockrobotics.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/018-bedrockrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

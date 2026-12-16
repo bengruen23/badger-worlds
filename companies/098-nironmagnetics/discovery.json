@@ -1,0 +1,23 @@
+{
+  "page": "https://nironmagnetics.com",
+  "homepage_available": true,
+  "title": "Home - Niron Magnetics",
+  "candidates": {
+    "people": [
+      "https://nironmagnetics.com/leadership/"
+    ],
+    "news": [
+      "https://nironmagnetics.com/news-press/",
+      "https://nironmagnetics.com/press-coverage/"
+    ],
+    "careers": [
+      "https://nironmagnetics.com/careers/"
+    ],
+    "social": [
+      "https://x.com/NironMagnetics",
+      "https://www.linkedin.com/company/niron-magnetics-inc./",
+      "https://www.youtube.com/@nironmagnetics1012/videos/"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,21 @@
+{
+  "page": "https://cubefabs.com",
+  "homepage_available": true,
+  "title": "CubeFabs | AI Factories",
+  "candidates": {
+    "people": [
+      "https://cubefabs.com/team"
+    ],
+    "careers": [
+      "https://cubefabs.com/careers"
+    ],
+    "news": [
+      "https://cubefabs.com/press"
+    ],
+    "social": [
+      "https://twitter.com/nanotronics",
+      "https://www.linkedin.com/company/nanotronics-imaging/"
+    ]
+  },
+  "review": "pending"
+}

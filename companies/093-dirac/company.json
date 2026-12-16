@@ -1,0 +1,21 @@
+{
+  "index": 93,
+  "company": "Dirac",
+  "sector": "Industrial software",
+  "focus": "Assembly instructions from CAD",
+  "website": "https://diracinc.com",
+  "mascot": "Trace",
+  "file": "mascots/093-dirac.png",
+  "logo": "marks/093-dirac.svg",
+  "kind": "Brand mark",
+  "source": "https://www.diracinc.com",
+  "evidence": "https://diracinc.com",
+  "stable_id": "dirac",
+  "location": "",
+  "sources": [
+    "https://www.diracinc.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/093-dirac.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

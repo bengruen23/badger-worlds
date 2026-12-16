@@ -1,0 +1,23 @@
+{
+  "index": 129,
+  "company": "Mariana Minerals",
+  "file": "mascots/129.png",
+  "mascot": "Vein",
+  "website": "https://marianaminerals.com",
+  "focus": "Software-first mining/refining (copper, lithium)",
+  "sector": "Mining",
+  "logo": "marks/129.png",
+  "kind": "Site icon",
+  "source": "https://framerusercontent.com/images/CEv70Ucnu5OXCMODAwycSPVFNWM.png",
+  "evidence": "https://marianaminerals.com",
+  "stable_id": "marianaminerals",
+  "location": "US",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Mariana%20Minerals%20Co",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Mariana%20Minerals",
+    "https://www.cnbc.com/video/2026/08/04/mariana-minerals-ceo-on-310-million-funding-round-autonomous-mining-and-the-critical-minerals-race.html"
+  ],
+  "concept": "mountain goat inspecting copper ore",
+  "art_stage": "draft",
+  "world": "queued"
+}

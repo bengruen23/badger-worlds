@@ -1,0 +1,21 @@
+{
+  "index": 80,
+  "company": "Tenstorrent",
+  "sector": "Chips",
+  "focus": "Computing hardware",
+  "website": "https://www.tenstorrent.com",
+  "mascot": "Tensor",
+  "file": "mascots/080-tenstorrent.png",
+  "logo": "marks/080-tenstorrent.png",
+  "kind": "Site icon",
+  "source": "https://www.google.com/s2/favicons?domain=tenstorrent.com&sz=128",
+  "evidence": "https://tenstorrent.com",
+  "stable_id": "tenstorrent",
+  "location": "",
+  "sources": [
+    "https://www.tenstorrent.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/080-tenstorrent.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

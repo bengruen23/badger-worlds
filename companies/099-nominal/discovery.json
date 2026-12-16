@@ -1,0 +1,25 @@
+{
+  "page": "https://nominal.io",
+  "homepage_available": true,
+  "title": "Nominal | The hardware intelligence platform",
+  "candidates": {
+    "product": [
+      "https://nominal.io/platform/overview",
+      "https://nominal.io/platform/analyst",
+      "https://nominal.io/platform/developers",
+      "https://nominal.io/platform/mission"
+    ],
+    "news": [
+      "https://nominal.io/blog"
+    ],
+    "careers": [
+      "https://nominal.io/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/nominal-inc/home/",
+      "https://x.com/Nominal_io",
+      "https://www.youtube.com/@nominal-io"
+    ]
+  },
+  "review": "pending"
+}

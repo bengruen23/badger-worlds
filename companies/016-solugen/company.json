@@ -1,0 +1,22 @@
+{
+  "index": 16,
+  "company": "Solugen",
+  "sector": "Materials",
+  "focus": "Chemical production from renewable feedstocks",
+  "website": "https://solugen.com",
+  "mascot": "Sprout",
+  "file": "mascots/016-solugen.png",
+  "logo": "marks/016-solugen.svg",
+  "kind": "Brand mark",
+  "source": "https://solugen.com/assets/logo/solugen-lockup-flat-white-r.svg",
+  "evidence": "https://solugen.com",
+  "stable_id": "solugen",
+  "location": "Houston, TX",
+  "sources": [
+    "https://www.ycombinator.com/companies/solugen",
+    "https://www.startribune.com/bioeconomy-amyris-precision-fermentation-kathy-fortmann-ceo-cargill-biomade-solugen/601540377"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/016-solugen.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

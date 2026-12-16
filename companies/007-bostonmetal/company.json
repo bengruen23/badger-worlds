@@ -1,0 +1,22 @@
+{
+  "index": 7,
+  "company": "Boston Metal",
+  "sector": "Materials",
+  "focus": "Molten oxide electrolysis for steel and critical metals",
+  "website": "https://www.bostonmetal.com",
+  "mascot": "Slag",
+  "file": "mascots/007-bostonmetal.png",
+  "logo": "marks/007-bostonmetal.svg",
+  "kind": "Brand mark",
+  "source": "https://www.bostonmetal.com/",
+  "evidence": "https://www.bostonmetal.com/",
+  "stable_id": "bostonmetal",
+  "location": "Woburn, MA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Boston%20Metal",
+    "https://www.technologyreview.com/2026/05/20/1137523/boston-metal-funding-critical-metals/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/007-bostonmetal.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

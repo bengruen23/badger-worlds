@@ -1,0 +1,17 @@
+{
+  "page": "https://solugen.com",
+  "homepage_available": true,
+  "title": "Solugen",
+  "candidates": {
+    "news": [
+      "https://solugen.com/blog/2026/12/14/solugen-brings-critical-chemical-manufacturing-back-to-american-soil/",
+      "https://solugen.com/blog/2025/10/13/solugen-and-american-rheinmetall-munitions-partner-to-make-american-energetics-more-affordable/",
+      "https://solugen.com/blog/2024/11/14/solugen-awarded-dod-contract-to-advance-bioindustrial-manufacturing-capabilities/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/solugen/",
+      "https://www.youtube.com/@solugen"
+    ]
+  },
+  "review": "pending"
+}

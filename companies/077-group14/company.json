@@ -1,0 +1,21 @@
+{
+  "index": 77,
+  "company": "Group14",
+  "sector": "Batteries",
+  "focus": "Silicon battery materials",
+  "website": "https://group14.technology",
+  "mascot": "Silica",
+  "file": "mascots/077-group14.png",
+  "logo": "marks/077-group14.svg",
+  "kind": "Brand mark",
+  "source": "https://group14.technology/wp-content/uploads/2025/01/logo-group14.svg",
+  "evidence": "https://group14.technology",
+  "stable_id": "group14",
+  "location": "",
+  "sources": [
+    "https://www.group14.technology"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/077-group14.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

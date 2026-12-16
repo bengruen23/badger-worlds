@@ -1,0 +1,22 @@
+{
+  "index": 82,
+  "company": "Gridware",
+  "sector": "Power grid",
+  "focus": "Distribution line monitoring",
+  "website": "https://www.gridware.io",
+  "mascot": "Line",
+  "file": "mascots/082-gridware.png",
+  "logo": "marks/082-gridware.svg",
+  "kind": "Brand mark",
+  "source": "https://www.gridware.io",
+  "evidence": "https://www.gridware.io",
+  "stable_id": "gridware",
+  "location": "San Francisco",
+  "sources": [
+    "https://www.ycombinator.com/companies/gridware",
+    "https://lowercarboncapital.com/companies/#:~:text=Gridware"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/082-gridware.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

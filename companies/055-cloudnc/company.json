@@ -1,0 +1,21 @@
+{
+  "index": 55,
+  "company": "CloudNC",
+  "sector": "Manufacturing",
+  "focus": "AI CAM Assist for CNC machining, used by 1,000+ shops",
+  "website": "https://cloudnc.com",
+  "mascot": "Mill",
+  "file": "mascots/055-cloudnc.png",
+  "logo": "marks/055-cloudnc.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/64246cfb160f6643a8080605/65f9b2c29e499746a6b9c97e_CloudNC_greyscale.svg",
+  "evidence": "https://cloudnc.com",
+  "stable_id": "cloudnc",
+  "location": "London, UK",
+  "sources": [
+    "https://techcrunch.com/2026/09/08/cloudnc-raises-20m-to-automate-manufacturings-most-pressing-bottlenecks/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/055-cloudnc.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

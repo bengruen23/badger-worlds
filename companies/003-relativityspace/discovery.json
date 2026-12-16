@@ -1,0 +1,25 @@
+{
+  "page": "https://relativityspace.com",
+  "homepage_available": true,
+  "title": "Relativity Space",
+  "candidates": {
+    "facility": [
+      "https://relativityspace.com/locations"
+    ],
+    "news": [
+      "https://relativityspace.com/updates"
+    ],
+    "careers": [
+      "https://relativityspace.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/relativity",
+      "https://www.youtube.com/relativityspace",
+      "https://twitter.com/relativityspace"
+    ],
+    "people": [
+      "https://relativityspace.com/leadership"
+    ]
+  },
+  "review": "pending"
+}

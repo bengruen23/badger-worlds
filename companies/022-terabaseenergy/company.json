@@ -1,0 +1,22 @@
+{
+  "index": 22,
+  "company": "Terabase Energy",
+  "sector": "Energy",
+  "focus": "Terafab automated solar construction system",
+  "website": "https://www.terabase.energy",
+  "mascot": "Array",
+  "file": "mascots/022-terabaseenergy.png",
+  "logo": "marks/022-terabaseenergy.svg",
+  "kind": "Brand mark",
+  "source": "https://www.terabase.energy/wp-content/themes/terabase/assets/images/terabase-logo-color.svg",
+  "evidence": "https://www.terabase.energy/",
+  "stable_id": "terabaseenergy",
+  "location": "Berkeley, CA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Terabase",
+    "https://www.terabase.energy/resources/terabase-energys-next-generation-terafab-completes-field-testing-ready-for-deployment"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/022-terabaseenergy.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

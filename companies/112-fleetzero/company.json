@@ -1,0 +1,22 @@
+{
+  "index": 112,
+  "company": "Fleetzero",
+  "file": "mascots/112.png",
+  "mascot": "Ballast",
+  "website": "https://fleetzero.com",
+  "focus": "Battery-electric shipping",
+  "sector": "Maritime",
+  "logo": "marks/112.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/6af54a938287ab0596d981a6/6af5f0e996e6463c5318afdf_Fleetzero%20Black%20Color%20H.svg",
+  "evidence": "https://fleetzero.com",
+  "stable_id": "fleetzero",
+  "location": "Houston, TX, USA",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Fleetzero",
+    "https://www.ycombinator.com/companies/fleetzero"
+  ],
+  "concept": "sea otter deckhand hauling a battery",
+  "art_stage": "draft",
+  "world": "queued"
+}

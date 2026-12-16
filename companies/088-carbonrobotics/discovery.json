@@ -1,0 +1,28 @@
+{
+  "page": "https://carbonrobotics.com",
+  "homepage_available": true,
+  "title": "Carbon Robotics: Leader in Physical AI for Agriculture",
+  "candidates": {
+    "news": [
+      "https://carbonrobotics.com/news",
+      "https://carbonrobotics.com/news-media-2",
+      "https://www.foxnews.com/tech/robot-uses-lasers-make-chemical-free-farming-reality"
+    ],
+    "careers": [
+      "https://carbonrobotics.com/careers"
+    ],
+    "people": [
+      "https://carbonrobotics.com/leadership"
+    ],
+    "product": [
+      "https://carbonrobotics.com/products",
+      "https://www.cnn.com/2025/01/03/business/video/weed-control-laser-robot-farming-agriculture-technology-innovation-digvid"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/carbonrobotics/",
+      "https://www.youtube.com/@CarbonRoboticsLaserWeeding",
+      "https://x.com/carbon_robotics"
+    ]
+  },
+  "review": "pending"
+}

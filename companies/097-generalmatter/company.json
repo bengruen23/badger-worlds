@@ -1,0 +1,22 @@
+{
+  "index": 97,
+  "company": "General Matter",
+  "sector": "Nuclear",
+  "focus": "Nuclear fuel supply",
+  "website": "https://generalmatter.com",
+  "mascot": "Ore",
+  "file": "mascots/097-generalmatter.png",
+  "logo": "marks/097-generalmatter.png",
+  "kind": "Site icon",
+  "source": "https://generalmatter.com/apple-touch-icon.png",
+  "evidence": "https://generalmatter.com",
+  "stable_id": "generalmatter",
+  "location": "San Francisco, CA / Paducah, KY",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=General%20Matter",
+    "https://www.prnewswire.com/news-releases/us-department-of-energy-awards-900-million-contract-to-general-matter-to-supply-domestic-high-assay-low-enriched-uranium-302655690.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/097-generalmatter.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

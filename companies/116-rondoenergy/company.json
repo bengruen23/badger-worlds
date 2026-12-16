@@ -1,0 +1,22 @@
+{
+  "index": 116,
+  "company": "Rondo Energy",
+  "file": "mascots/116.png",
+  "mascot": "Ember",
+  "website": "https://rondo.com",
+  "focus": "Energy storage",
+  "sector": "Batteries",
+  "logo": "marks/116.png",
+  "kind": "Site icon",
+  "source": "https://rondo.com/favicon.ico",
+  "evidence": "https://rondo.com",
+  "stable_id": "rondoenergy",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=5#:~:text=Rondo%20Energy",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Rondo%20Energy"
+  ],
+  "concept": "wild boar stacking glowing heat bricks",
+  "art_stage": "draft",
+  "world": "queued"
+}

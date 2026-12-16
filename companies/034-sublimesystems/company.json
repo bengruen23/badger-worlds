@@ -1,0 +1,22 @@
+{
+  "index": 34,
+  "company": "Sublime Systems",
+  "sector": "Materials",
+  "focus": "Electrochemical low-carbon cement",
+  "website": "https://sublime-systems.com",
+  "mascot": "Mortar",
+  "file": "mascots/034-sublimesystems.png",
+  "logo": "marks/034-sublimesystems.png",
+  "kind": "Site icon",
+  "source": "https://sublime-systems.com/wp-content/uploads/2024/02/SublimeSystems_icon_color.png",
+  "evidence": "https://sublime-systems.com",
+  "stable_id": "sublimesystems",
+  "location": "Somerville, MA",
+  "sources": [
+    "https://greentown.org/members/sublime-systems",
+    "https://www.canarymedia.com/articles/clean-industry/clean-cement-startup-sublime-cuts-jobs"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/034-sublimesystems.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

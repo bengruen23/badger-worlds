@@ -1,0 +1,22 @@
+{
+  "index": 120,
+  "company": "Cuby Technologies",
+  "file": "mascots/120.png",
+  "mascot": "Gable",
+  "website": "https://cubytechnologies.com",
+  "focus": "Containerized mobile micro-factories producing home kits near demand",
+  "sector": "Construction",
+  "logo": "marks/120.png",
+  "kind": "Site icon",
+  "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/691d125cc2afd268599683b0/5d7d33c51_Cuby_LogoMark_Black.png",
+  "evidence": "https://cubytechnologies.com",
+  "stable_id": "cubytechnologies",
+  "location": "Brooklyn, NY / Nevada",
+  "sources": [
+    "https://cubytechnologies.com",
+    "https://www.resiclubanalytics.com/p/cuby-technologies-shift-in-how-homes-get-built-homebuilding"
+  ],
+  "concept": "prairie dog carpenter using framing square",
+  "art_stage": "draft",
+  "world": "queued"
+}

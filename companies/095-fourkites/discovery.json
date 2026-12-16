@@ -1,0 +1,31 @@
+{
+  "page": "https://www.fourkites.ai",
+  "homepage_available": true,
+  "title": "FourKites: AI-Powered Supply Chain Orchestration",
+  "candidates": {
+    "product": [
+      "https://www.fourkites.ai/platform",
+      "https://www.fourkites.ai/platform/network",
+      "https://www.fourkites.ai/platform/digital-twins/order-twin",
+      "https://www.fourkites.ai/platform/digital-twins/shipment-twin",
+      "https://www.fourkites.ai/platform/digital-twins/inventory-twin"
+    ],
+    "people": [
+      "https://www.fourkites.ai/company/leadership"
+    ],
+    "news": [
+      "https://www.fourkites.ai/newsroom",
+      "https://www.fourkites.ai/press/fourkites-and-chorus-launch-store-marketing-intelligence-for-consumer-brands",
+      "https://www.fourkites.ai/press/fourkites-launches-outcome-as-a-service-for-supply-chain",
+      "https://www.fourkites.ai/press/golden-kite-award-winners-2026"
+    ],
+    "careers": [
+      "https://www.fourkites.ai/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/fourkites-inc/",
+      "https://www.youtube.com/channel/UCa4TqhcFRi8HZLiItrlOU4A"
+    ]
+  },
+  "review": "pending"
+}

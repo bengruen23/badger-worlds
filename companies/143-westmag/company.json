@@ -1,0 +1,22 @@
+{
+  "index": 143,
+  "company": "Westmag",
+  "file": "mascots/143.png",
+  "mascot": "Stator",
+  "website": "https://westmag.com",
+  "focus": "American-made drone motors and actuators",
+  "sector": "Aviation",
+  "logo": "marks/143.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.westmag.com/westmag/logos/westmag-logo.svg",
+  "evidence": "https://westmag.com",
+  "stable_id": "westmag",
+  "location": "US",
+  "sources": [
+    "https://www.westmag.com/",
+    "https://dronexl.co/2026/06/03/westmag-11m-american-drone-motors-fcc-ban/"
+  ],
+  "concept": "roadrunner carrying copper motor winding",
+  "art_stage": "draft",
+  "world": "queued"
+}

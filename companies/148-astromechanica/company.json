@@ -1,0 +1,23 @@
+{
+  "index": 148,
+  "company": "Astro Mechanica",
+  "file": "mascots/148.png",
+  "mascot": "Jet",
+  "website": "https://astromecha.co",
+  "focus": "Aircraft propulsion",
+  "sector": "Aviation",
+  "logo": "marks/148.svg",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/668ebb99f10b691ef26d2d27/66a2a9fa94023ec836c72df6_AstroLogo.svg",
+  "evidence": "https://astromecha.co",
+  "stable_id": "astromechanica",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Astro%20Mechanica",
+    "https://www.ycombinator.com/companies/astro-mechanica",
+    "https://lowercarboncapital.com/companies/#:~:text=Astro%20Mechanica"
+  ],
+  "concept": "peregrine in leather flight cap with turbine fan",
+  "art_stage": "draft",
+  "world": "queued"
+}

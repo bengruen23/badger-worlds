@@ -1,0 +1,22 @@
+{
+  "index": 38,
+  "company": "Blue Water Autonomy",
+  "sector": "Maritime",
+  "focus": "Long-range autonomous naval ships (Liberty class)",
+  "website": "https://blw.ai",
+  "mascot": "Wake",
+  "file": "mascots/038-bluewaterautonomy.png",
+  "logo": "marks/038-bluewaterautonomy.png",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/67c2ffc71963d6645fabba41/67c740c9a83f3759f066c569_Blue%20Water%20Autonomous%20Logo.png",
+  "evidence": "https://blw.ai",
+  "stable_id": "bluewaterautonomy",
+  "location": "Boston, MA",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=Blue%20Water%20Autonomy",
+    "https://www.prnewswire.com/news-releases/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-us-maritime-power-with-autonomous-unmanned-ships-302538277.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/038-bluewaterautonomy.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

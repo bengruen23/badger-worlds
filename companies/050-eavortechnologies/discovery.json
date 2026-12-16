@@ -1,0 +1,22 @@
+{
+  "page": "https://eavor.com",
+  "homepage_available": true,
+  "title": "Eavor - The World's First Scalable Form of Clean Baseload Power",
+  "candidates": {
+    "product": [
+      "https://eavor.com/technology/"
+    ],
+    "news": [
+      "https://eavor.com/press-releases/"
+    ],
+    "careers": [
+      "https://eavor.com/careers/"
+    ],
+    "social": [
+      "https://twitter.com/Eavor",
+      "https://www.linkedin.com/company/eavor/",
+      "https://www.youtube.com/c/Eavor"
+    ]
+  },
+  "review": "pending"
+}

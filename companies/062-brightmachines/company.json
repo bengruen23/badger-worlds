@@ -1,0 +1,22 @@
+{
+  "index": 62,
+  "company": "Bright Machines",
+  "sector": "Robotics",
+  "focus": "Software-defined robotic microfactories for electronics and AI servers",
+  "website": "https://www.brightmachines.com",
+  "mascot": "Circuit",
+  "file": "mascots/062-brightmachines.png",
+  "logo": "marks/062-brightmachines.ico",
+  "kind": "Site icon",
+  "source": "https://brightmachines.com/favicon.ico",
+  "evidence": "https://brightmachines.com",
+  "stable_id": "brightmachines",
+  "location": "San Francisco, CA",
+  "sources": [
+    "https://www.globenewswire.com/news-release/2026/10/05/3374581/0/en/teradyne-makes-strategic-investment-in-bright-machines-to-advance-ai-infrastructure-manufacturing.html",
+    "https://www.brightmachines.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/062-brightmachines.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

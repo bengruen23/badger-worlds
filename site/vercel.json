@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/stoke-space","destination":"/stoke/index.html"},{"source":"/:company(fervo-energy|karman-industries|updates)","destination":"/index.html"}]}

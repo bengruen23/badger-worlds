@@ -1,0 +1,22 @@
+{
+  "index": 125,
+  "company": "HavocAI",
+  "file": "mascots/125.png",
+  "mascot": "Helm",
+  "website": "https://www.havocai.com",
+  "focus": "Autonomy software and autonomous boats across partner hulls",
+  "sector": "Maritime",
+  "logo": "marks/125.png",
+  "kind": "Site icon",
+  "source": "https://www.havocai.com/static/apple-touch-icon.png",
+  "evidence": "https://www.havocai.com/terms-of-service",
+  "stable_id": "havocai",
+  "location": "Providence, RI",
+  "sources": [
+    "https://r14now.com/companies?page=5#:~:text=HavocAI",
+    "https://www.havocai.com/news/havoc-raises-100m-series-a-for-all-domain-collaborative-autonomy"
+  ],
+  "concept": "pelican in storm jacket gripping helm",
+  "art_stage": "draft",
+  "world": "queued"
+}

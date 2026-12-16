@@ -1,0 +1,19 @@
+{
+  "page": "https://www.sagegeosystems.com",
+  "homepage_available": true,
+  "title": "Sage Geosystems",
+  "candidates": {
+    "product": [
+      "https://www.sagegeosystems.com/technology"
+    ],
+    "news": [
+      "https://www.sagegeosystems.com/newsroom",
+      "https://www.businesswire.com/news/home/20261203689145/en/Sage-Geosystems-Selected-for-ARPA-E-Project-to-Advance-Superhot-Geothermal-Energy"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/sage-geosystems",
+      "https://www.youtube.com/@sagegeosystems"
+    ]
+  },
+  "review": "pending"
+}

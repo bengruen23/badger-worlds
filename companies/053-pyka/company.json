@@ -1,0 +1,23 @@
+{
+  "index": 53,
+  "company": "Pyka",
+  "sector": "Aviation",
+  "focus": "Electric aircraft",
+  "website": "https://flypyka.com",
+  "mascot": "Rotor",
+  "file": "mascots/053-pyka.png",
+  "logo": "marks/053-pyka.png",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/633e340e066c9116003e2ad3/673e038d176806c0a1682b20_Pyka_Emblem.png",
+  "evidence": "https://flypyka.com",
+  "stable_id": "pyka",
+  "location": "San Francisco",
+  "sources": [
+    "https://www.ycombinator.com/companies/pyka",
+    "https://www.dcvc.com/companies/#:~:text=Pyka",
+    "https://www.flypyka.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/053-pyka.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

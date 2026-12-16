@@ -1,0 +1,22 @@
+{
+  "index": 32,
+  "company": "SendCutSend",
+  "sector": "Manufacturing",
+  "focus": "Instant-quote online laser cutting, bending and finishing",
+  "website": "https://sendcutsend.com",
+  "mascot": "Shear",
+  "file": "mascots/032-sendcutsend.png",
+  "logo": "marks/032-sendcutsend.svg",
+  "kind": "Brand mark",
+  "source": "https://sendcutsend.com/logos/brand-logo-black.svg",
+  "evidence": "https://sendcutsend.com",
+  "stable_id": "sendcutsend",
+  "location": "Reno, NV",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=SendCutSend",
+    "https://sendcutsend.com/blog/sendcutsend-is-building-americas-anything-factory-with-1b-commitment-to-u-s-manufacturing/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/032-sendcutsend.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

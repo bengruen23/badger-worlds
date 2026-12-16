@@ -1,0 +1,22 @@
+{
+  "index": 98,
+  "company": "Niron Magnetics",
+  "sector": "Materials",
+  "focus": "Rare-earth-free iron-nitride permanent magnets",
+  "website": "https://nironmagnetics.com",
+  "mascot": "Gauss",
+  "file": "mascots/098-nironmagnetics.png",
+  "logo": "marks/098-nironmagnetics.svg",
+  "kind": "Brand mark",
+  "source": "https://nironmagnetics.com/wp-content/uploads/2026/04/NironHrzGrnLogoWhtType-1.svg",
+  "evidence": "https://nironmagnetics.com",
+  "stable_id": "nironmagnetics",
+  "location": "Minneapolis, MN",
+  "sources": [
+    "https://r14now.com/companies?page=5#:~:text=Niron%20Magnetics",
+    "https://www.mprnews.org/story/2026/08/18/niron-magnetics-150-million-tribal-loan-advances-plan"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/098-nironmagnetics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

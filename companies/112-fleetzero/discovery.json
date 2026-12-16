@@ -1,0 +1,22 @@
+{
+  "page": "https://fleetzero.com",
+  "homepage_available": true,
+  "title": "Fleetzero | Autonomous, Factory-Built Ships Made in America",
+  "candidates": {
+    "product": [
+      "https://fleetzero.com/technology"
+    ],
+    "news": [
+      "https://fleetzero.com/news",
+      "https://fleetzero.com/news/fleetzero-aet-plug-in-hybrid-electric-offshore-support-vessel",
+      "https://fleetzero.com/news/fleetzero-announces-marine-autonomy-stack",
+      "https://fleetzero.com/news/fleetzero-thoma-sea-glosten-autonomous-vessels"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/fleetzero/",
+      "https://x.com/FleetzeroHQ",
+      "https://www.youtube.com/@Fleetzero"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,28 @@
+{
+  "page": "https://isembard.com",
+  "homepage_available": true,
+  "title": "Isembard",
+  "candidates": {
+    "news": [
+      "https://isembard.com/us/newsroom/",
+      "https://isembard.com/us/newsroom/babcock-mou/",
+      "https://isembard.com/us/newsroom/southwark-launch/",
+      "https://isembard.com/us/newsroom/dexory/"
+    ],
+    "careers": [
+      "https://isembard.com/us/mission/careers/"
+    ],
+    "social": [
+      "https://www.youtube.com/@IsembardManufacturing",
+      "https://www.linkedin.com/company/isembard/",
+      "https://x.com/IsembardGroup"
+    ],
+    "facility": [
+      "https://isembard.com/us/work/factory-advisor-dallas/",
+      "https://isembard.com/us/work/factory-advisor/",
+      "https://isembard.com/us/work/shipping-receiving-and-facilities/",
+      "https://sifted.eu/articles/london-startup-vcs-veterans-amazon-alumni-factory-owners"
+    ]
+  },
+  "review": "pending"
+}

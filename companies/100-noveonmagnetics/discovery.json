@@ -1,0 +1,18 @@
+{
+  "page": "https://noveon.co",
+  "homepage_available": true,
+  "title": "Noveon Magnetics",
+  "candidates": {
+    "product": [
+      "https://noveon.co/our-products"
+    ],
+    "news": [
+      "https://noveon.co/news",
+      "https://noveon.co/blog"
+    ],
+    "careers": [
+      "https://noveon.co/careers"
+    ]
+  },
+  "review": "pending"
+}

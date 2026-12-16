@@ -1,0 +1,22 @@
+{
+  "index": 108,
+  "company": "Valar Atomics",
+  "file": "mascots/108.png",
+  "mascot": "Boulder",
+  "website": "https://valaratomics.com",
+  "focus": "Gas-cooled small reactors (Ward 250) built for mass manufacturing",
+  "sector": "Nuclear",
+  "logo": "marks/108.ico",
+  "kind": "Site icon",
+  "source": "https://valaratomics.com/favicon.ico",
+  "evidence": "https://valaratomics.com",
+  "stable_id": "valaratomics",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Valar%20Atomics",
+    "https://www.ans.org/news/2026-06-22/article-8136/valars-ward-250-reaches-criticality-in-utah/"
+  ],
+  "concept": "ram in blue boiler suit holding industrial pressure gauge",
+  "art_stage": "draft",
+  "world": "queued"
+}

@@ -1,0 +1,21 @@
+{
+  "index": 81,
+  "company": "Vention",
+  "sector": "Robotics",
+  "focus": "Modular factory automation",
+  "website": "https://vention.io",
+  "mascot": "Strut",
+  "file": "mascots/081-vention.png",
+  "logo": "marks/081-vention.svg",
+  "kind": "Brand mark",
+  "source": "https://assets.vention.io/marketing/page-assets/MegaMenu/Vention_MegaMenu_Logo_Desk.svg",
+  "evidence": "https://vention.io",
+  "stable_id": "vention",
+  "location": "",
+  "sources": [
+    "https://www.vention.io"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/081-vention.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

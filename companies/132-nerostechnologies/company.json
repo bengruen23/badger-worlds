@@ -1,0 +1,22 @@
+{
+  "index": 132,
+  "company": "Neros Technologies",
+  "file": "mascots/132.png",
+  "mascot": "Wick",
+  "website": "https://neros.tech",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/132.png",
+  "kind": "Site icon",
+  "source": "https://cdn.prod.website-files.com/6a7dba4345e62074a8b5ad52/6a8c426bb3042bf364dd3cb9_Neros%20webclip.png",
+  "evidence": "https://neros.tech",
+  "stable_id": "nerostechnologies",
+  "location": "El Segundo, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Neros%20Technologies",
+    "https://www.neros.tech/articles/neros-raises-250m-series-c-at-2-5b-valuation-to-scale-autonomous-and-interceptor-drone-programs"
+  ],
+  "concept": "stoat factory technician wearing magnifier with tiny parts tray",
+  "art_stage": "draft",
+  "world": "queued"
+}

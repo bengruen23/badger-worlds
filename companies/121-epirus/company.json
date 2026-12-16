@@ -1,0 +1,22 @@
+{
+  "index": 121,
+  "company": "Epirus",
+  "file": "mascots/121.png",
+  "mascot": "Hertz",
+  "website": "https://www.epirusinc.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/121.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.epirusinc.com/images/EpirusWhite.svg",
+  "evidence": "https://www.epirusinc.com",
+  "stable_id": "epirus",
+  "location": "Torrance, CA",
+  "sources": [
+    "https://r14now.com/companies?page=3#:~:text=Epirus",
+    "https://www.tectonicdefense.com/exclusive-epirus-snags-18m-army-contract-to-take-leonidas-mobile/"
+  ],
+  "concept": "desert hare testing an oscilloscope",
+  "art_stage": "draft",
+  "world": "queued"
+}

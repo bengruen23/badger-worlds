@@ -1,0 +1,22 @@
+{
+  "index": 141,
+  "company": "Ursa Major",
+  "file": "mascots/141.png",
+  "mascot": "Ursus",
+  "website": "https://ursamajor.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/141.png",
+  "kind": "Logo candidate",
+  "source": "https://ursamajor.com/wp-content/uploads/2026/11/PrimaryLogo_OrangeWhte3.png",
+  "evidence": "https://ursamajor.com",
+  "stable_id": "ursamajor",
+  "location": "Berthoud, CO",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Ursa%20Major",
+    "https://ursamajor.com/media/press-release/us-navy-awards-ursa-major-137m-for-srm-caam-nmm/"
+  ],
+  "concept": "grizzly shop worker holding glowing foundry ladle",
+  "art_stage": "draft",
+  "world": "queued"
+}

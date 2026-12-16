@@ -1,0 +1,21 @@
+{
+  "index": 109,
+  "company": "xLight",
+  "file": "mascots/109.png",
+  "mascot": "Prism",
+  "website": "https://www.xlight.com",
+  "focus": "Free-electron-laser EUV light source",
+  "sector": "Chips",
+  "logo": "marks/109.png",
+  "kind": "Site icon",
+  "source": "https://cdn.prod.website-files.com/69a5a14e796da3a2f501c8cc/69a6f6feeb74bffa7c01d2d5_xlight%20webclip.png",
+  "evidence": "https://www.xlight.com/",
+  "stable_id": "xlight",
+  "location": "Palo Alto, CA",
+  "sources": [
+    "https://www.nist.gov/news-events/news/2026/06/department-commerce-announces-finalization-chips-incentives-xlight-support"
+  ],
+  "concept": "kingfisher wearing protective laser goggles adjusting a prism",
+  "art_stage": "draft",
+  "world": "queued"
+}

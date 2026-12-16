@@ -1,0 +1,30 @@
+{
+  "page": "https://www.castelion.com",
+  "homepage_available": true,
+  "title": "Home - Castelion",
+  "candidates": {
+    "people": [
+      "https://www.castelion.com/about-us/"
+    ],
+    "news": [
+      "https://www.castelion.com/news/",
+      "https://www.castelion.com/news-category/contract-awards/",
+      "https://www.castelion.com/news/blackbeard-200-million-production-order-us-navy/",
+      "https://www.castelion.com/news/castelion-awarded-two-u-s-air-force-prototype-contracts-under-counter-air-missile-program/",
+      "https://www.castelion.com/news/u-s-navy-awards-castelion-90m/"
+    ],
+    "careers": [
+      "https://www.castelion.com/careers/",
+      "https://www.castelion.com/careers/job/4385562009/",
+      "https://www.castelion.com/careers/job/4554832009/",
+      "https://www.castelion.com/careers/job/4554828009/",
+      "https://www.castelion.com/careers/job/4471030009/"
+    ],
+    "social": [
+      "https://x.com/Castelion",
+      "https://www.youtube.com/@CastelionCorp",
+      "https://www.linkedin.com/company/castelion/"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 33,
+  "company": "Standard Bots",
+  "sector": "Robotics",
+  "focus": "AI-native industrial robot arms built in the US",
+  "website": "https://standardbots.com",
+  "mascot": "Pivot",
+  "file": "mascots/033-standardbots.png",
+  "logo": "marks/033-standardbots.svg",
+  "kind": "Brand mark",
+  "source": "https://standardbots.com",
+  "evidence": "https://standardbots.com",
+  "stable_id": "standardbots",
+  "location": "Glen Cove, NY",
+  "sources": [
+    "https://r14now.com/companies?page=4#:~:text=Standard%20Bots",
+    "https://www.prnewswire.com/news-releases/standard-bots-raises-200-million-series-c-at-1-billion-valuation-to-scale-american-made-ai-native-industrial-robots-302795268.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/033-standardbots.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 140,
+  "company": "Ultrasonium",
+  "file": "mascots/140.png",
+  "mascot": "Forge",
+  "website": "https://ultrasonium.com",
+  "focus": "New metals manufacturing process for complex parts",
+  "sector": "Manufacturing",
+  "logo": "marks/140.png",
+  "kind": "Logo candidate",
+  "source": "https://ultrasonium.com/_next/image?url=%2Fbluelogo_with_text.png&w=640&q=75",
+  "evidence": "https://ultrasonium.com",
+  "stable_id": "ultrasonium",
+  "location": "US",
+  "sources": [
+    "https://www.ycombinator.com/companies/ultrasonium",
+    "https://www.ycombinator.com/companies/ultrasonium"
+  ],
+  "concept": "cape buffalo lifting intricate metal casting",
+  "art_stage": "draft",
+  "world": "queued"
+}

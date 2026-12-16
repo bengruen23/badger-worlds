@@ -1,0 +1,22 @@
+{
+  "index": 99,
+  "company": "Nominal",
+  "sector": "Industrial software",
+  "focus": "Hardware test data",
+  "website": "https://nominal.io",
+  "mascot": "Scope",
+  "file": "mascots/099-nominal.png",
+  "logo": "marks/099-nominal.svg",
+  "kind": "Brand mark",
+  "source": "https://nominal.io/",
+  "evidence": "https://nominal.io",
+  "stable_id": "nominal",
+  "location": "",
+  "sources": [
+    "https://greentown.org/members/nominal",
+    "https://www.nominal.io"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/099-nominal.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

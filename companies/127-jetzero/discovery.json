@@ -1,0 +1,21 @@
+{
+  "page": "https://www.jetzero.aero",
+  "homepage_available": true,
+  "title": "JetZero",
+  "candidates": {
+    "people": [
+      "https://www.jetzero.aero/team"
+    ],
+    "news": [
+      "https://www.jetzero.aero/newsroom"
+    ],
+    "careers": [
+      "https://jobs.gem.com/jetzero"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/jetzero/",
+      "https://x.com/JetZeroAero"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,22 @@
+{
+  "index": 89,
+  "company": "Charge Robotics",
+  "sector": "Robotics",
+  "focus": "Portable robotic factories that assemble utility-scale solar on site",
+  "website": "https://chargerobotics.com",
+  "mascot": "Rack",
+  "file": "mascots/089-chargerobotics.png",
+  "logo": "marks/089-chargerobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://chargerobotics.com/brand/charge-logo.svg",
+  "evidence": "https://chargerobotics.com",
+  "stable_id": "chargerobotics",
+  "location": "Oakland, CA",
+  "sources": [
+    "https://www.ycombinator.com/companies/charge-robotics",
+    "https://energiesmedia.com/charge-robotics-solar-factory-funding-energy/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/089-chargerobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

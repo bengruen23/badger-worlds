@@ -1,0 +1,22 @@
+{
+  "index": 91,
+  "company": "Deep Fission",
+  "sector": "Nuclear",
+  "focus": "Reactors placed a mile down in boreholes",
+  "website": "https://deepfission.com",
+  "mascot": "Shaft",
+  "file": "mascots/091-deepfission.png",
+  "logo": "marks/091-deepfission.png",
+  "kind": "Site icon",
+  "source": "https://www.deepfission.com/_assets/_32501e4ffa1df5db6ea411dfbf89b6a5/deepfission/files/theme/images/favicons/apple-touch-icon.png",
+  "evidence": "https://deepfission.com",
+  "stable_id": "deepfission",
+  "location": "Berkeley, CA",
+  "sources": [
+    "https://r14now.com/companies?page=8#:~:text=DeepFission",
+    "https://www.deepfission.com/newsroom/press-releases/detail/118/deep-fission-installs-and-retrieves-full-scale-reactor-canister-using-off-the-shelf-drilling-equipment"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/091-deepfission.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

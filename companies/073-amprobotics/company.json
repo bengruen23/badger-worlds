@@ -1,0 +1,22 @@
+{
+  "index": 73,
+  "company": "AMP Robotics",
+  "sector": "Robotics",
+  "focus": "Automated recycling plants",
+  "website": "https://ampsortation.com",
+  "mascot": "Sorter",
+  "file": "mascots/073-amprobotics.png",
+  "logo": "marks/073-amprobotics.png",
+  "kind": "Site icon",
+  "source": "https://ampsortation.com/apple-icon.png?apple-icon.0wr3xwumpl43z.png",
+  "evidence": "https://ampsortation.com",
+  "stable_id": "amprobotics",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=7#:~:text=AMP",
+    "https://www.amprobotics.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/073-amprobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

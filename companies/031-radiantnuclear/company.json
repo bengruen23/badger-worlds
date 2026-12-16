@@ -1,0 +1,22 @@
+{
+  "index": 31,
+  "company": "Radiant Nuclear",
+  "sector": "Nuclear",
+  "focus": "Kaleidos transportable 1-MW microreactor",
+  "website": "https://www.radiantnuclear.com",
+  "mascot": "Ranger",
+  "file": "mascots/031-radiantnuclear.png",
+  "logo": "marks/031-radiantnuclear.ico",
+  "kind": "Site icon",
+  "source": "https://radiantnuclear.com/favicon.ico",
+  "evidence": "https://radiantnuclear.com",
+  "stable_id": "radiantnuclear",
+  "location": "El Segundo, CA",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Radiant",
+    "https://www.radiantnuclear.com/news/triso-fuel-inl"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/031-radiantnuclear.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

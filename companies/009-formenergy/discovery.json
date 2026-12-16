@@ -1,0 +1,33 @@
+{
+  "page": "https://formenergy.com",
+  "homepage_available": true,
+  "title": "Form Energy: Energy Storage For a Better World",
+  "candidates": {
+    "product": [
+      "https://formenergy.com/technology/",
+      "https://formenergy.com/technology/battery-technology/",
+      "https://formenergy.com/technology/grid-modeling-software/",
+      "https://formenergy.com/technology"
+    ],
+    "facility": [
+      "https://formenergy.com/form-factory-1/",
+      "https://formenergy.com/form-factory-1"
+    ],
+    "careers": [
+      "https://formenergy.com/careers/",
+      "https://formenergy.com/open-jobs/",
+      "https://formenergy.com/careers"
+    ],
+    "news": [
+      "https://formenergy.com/newsroom/",
+      "https://formenergy.com/category/press-release",
+      "https://formenergy.com/newsroom"
+    ],
+    "social": [
+      "https://twitter.com/FormEnergyInc",
+      "https://www.linkedin.com/company/form-energy/about/",
+      "https://www.youtube.com/channel/UCPl-u8RIqIFTwp0Ot4bITyQ"
+    ]
+  },
+  "review": "pending"
+}

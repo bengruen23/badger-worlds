@@ -1,0 +1,24 @@
+{
+  "page": "https://www.terabase.energy",
+  "homepage_available": true,
+  "title": "Accelerating deployment of utility-scale solar | Terabase Energy",
+  "candidates": {
+    "product": [
+      "https://www.terabase.energy/products-services",
+      "https://www.terabase.energy/products-services/engineering",
+      "https://www.terabase.energy/products-services/construction",
+      "https://www.terabase.energy/products-services/construction/terafab",
+      "https://www.terabase.energy/products-services/construction/construct"
+    ],
+    "people": [
+      "https://www.terabase.energy/company/meet-the-team"
+    ],
+    "careers": [
+      "https://www.terabase.energy/company/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/terabase"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,21 @@
+{
+  "index": 128,
+  "company": "Mach Industries",
+  "file": "mascots/128.png",
+  "mascot": "Torque",
+  "website": "https://machindustries.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/128.avif",
+  "kind": "Logo candidate",
+  "source": "https://cdn.prod.website-files.com/67e3380a2d4685a700c58367/67e448fd9712922ee98cfc7b_mac-logomark.avif",
+  "evidence": "https://machindustries.com",
+  "stable_id": "machindustries",
+  "location": "Huntington Beach, CA",
+  "sources": [
+    "https://techcrunch.com/2026/09/10/defense-tech-mach-industries-doubles-valuation-to-3-7b-in-3-months/"
+  ],
+  "concept": "black wolf plant mechanic swinging large spanner",
+  "art_stage": "draft",
+  "world": "queued"
+}

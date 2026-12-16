@@ -1,0 +1,28 @@
+{
+  "page": "https://cloudnc.com",
+  "homepage_available": true,
+  "title": "CAM Assist by CloudNC - AI CAM Programming",
+  "candidates": {
+    "people": [
+      "https://cloudnc.com/about-us",
+      "https://www.facebook.com/TeamCloudNC",
+      "https://www.instagram.com/team_cloudnc/",
+      "https://twitter.com/TeamCloudNC",
+      "https://www.youtube.com/@TeamCloudNC"
+    ],
+    "news": [
+      "https://www.cloudnc.com/blog/maki-precision-machining-applying-cam-assist",
+      "https://cloudnc.com/blog",
+      "https://cloudnc.com/newsroom"
+    ],
+    "social": [
+      "https://twitter.com/TeamCloudNC",
+      "https://www.linkedin.com/company/10273467",
+      "https://www.youtube.com/@TeamCloudNC"
+    ],
+    "careers": [
+      "https://cloudnc.com/careers"
+    ]
+  },
+  "review": "pending"
+}

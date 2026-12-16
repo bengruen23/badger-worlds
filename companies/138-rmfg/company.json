@@ -1,0 +1,22 @@
+{
+  "index": 138,
+  "company": "RMFG",
+  "file": "mascots/138.png",
+  "mascot": "Bend",
+  "website": "https://www.rmfg.com",
+  "focus": "Software-defined contract manufacturing (sheet metal, assemblies)",
+  "sector": "Manufacturing",
+  "logo": "marks/138.ico",
+  "kind": "Site icon",
+  "source": "https://www.rmfg.com/favicon.ico?favicon.2m9ai1nouppt-.ico",
+  "evidence": "https://www.rmfg.com",
+  "stable_id": "rmfg",
+  "location": "Texas",
+  "sources": [
+    "https://www.ycombinator.com/companies/rmfg",
+    "https://www.ycombinator.com/companies/rmfg"
+  ],
+  "concept": "gorilla bending sheet metal",
+  "art_stage": "draft",
+  "world": "queued"
+}

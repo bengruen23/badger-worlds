@@ -1,0 +1,22 @@
+{
+  "index": 70,
+  "company": "Tractian",
+  "sector": "Industrial software",
+  "focus": "Machine monitoring",
+  "website": "https://tractian.com",
+  "mascot": "Vibe",
+  "file": "mascots/070-tractian.png",
+  "logo": "marks/070-tractian.svg",
+  "kind": "Brand mark",
+  "source": "https://tractian.com",
+  "evidence": "https://tractian.com",
+  "stable_id": "tractian",
+  "location": "Atlanta, GA, USA",
+  "sources": [
+    "https://www.ycombinator.com/companies/tractian",
+    "https://www.tractian.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/070-tractian.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

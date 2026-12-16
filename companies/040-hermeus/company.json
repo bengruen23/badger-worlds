@@ -1,0 +1,22 @@
+{
+  "index": 40,
+  "company": "Hermeus",
+  "sector": "Aviation",
+  "focus": "High-Mach uncrewed aircraft (Quarterhorse)",
+  "website": "https://hermeus.com",
+  "mascot": "Mach",
+  "file": "mascots/040-hermeus.png",
+  "logo": "marks/040-hermeus.svg",
+  "kind": "Brand mark",
+  "source": "https://hermeus.com",
+  "evidence": "https://hermeus.com",
+  "stable_id": "hermeus",
+  "location": "Atlanta, GA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Hermeus",
+    "https://www.hermeus.com/article/hermeus-scales-diu-contract-to-219m-to-demonstrate-high-mach-flight-for-department-of-war"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/040-hermeus.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

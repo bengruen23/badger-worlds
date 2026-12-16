@@ -1,0 +1,28 @@
+{
+  "page": "https://picklerobot.com",
+  "homepage_available": true,
+  "title": "Pickle Robot | Physical AI For Supply Chain Automation",
+  "candidates": {
+    "product": [
+      "https://picklerobot.com/products/truck-unloading",
+      "https://picklerobot.com/technology",
+      "https://picklerobot.com/technology/autonomy",
+      "https://picklerobot.com/technology/generative-ai-for-logistics",
+      "https://picklerobot.com/technology/machine-vision"
+    ],
+    "careers": [
+      "https://picklerobot.com/careers"
+    ],
+    "news": [
+      "https://picklerobot.com/news",
+      "https://picklerobot.com/news/press-release-ambi-robotics-and-pickle-robot-deliver-integrated-physical-ai-solution-to-fully-automate-inbound-logistics",
+      "https://picklerobot.com/news/pickle-robot-using-celonis-to-teach-robots-the-language-of-customer-kpis",
+      "https://picklerobot.com/news/pickle-robot-named-fast-companys-2026-most-innovative-companies-list"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/pickle-robot-company",
+      "https://www.youtube.com/@picklerobotcompany8471/"
+    ]
+  },
+  "review": "pending"
+}

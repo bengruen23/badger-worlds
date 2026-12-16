@@ -1,0 +1,23 @@
+{
+  "index": 24,
+  "company": "Atomic Industries",
+  "sector": "Manufacturing",
+  "focus": "AI-driven injection-mold making and plastic-part production",
+  "website": "https://www.atomic.industries",
+  "mascot": "Cavity",
+  "file": "mascots/024-atomicindustries.png",
+  "logo": "marks/024-atomicindustries.png",
+  "kind": "Site icon",
+  "source": "https://atomic.industries/apple-touch-icon.png",
+  "evidence": "https://www.atomic.industries",
+  "stable_id": "atomicindustries",
+  "location": "Detroit, MI",
+  "sources": [
+    "https://r14now.com/companies?page=4#:~:text=Atomic%20Industries",
+    "https://www.ycombinator.com/companies/atomic-industries",
+    "https://www.tbpndigest.com/story/2025-09-19/aaron-slodovs-atomic-industries-raises-25m-series-a-to-automate-injection-mold-manufacturing-in-detroit"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/024-atomicindustries.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

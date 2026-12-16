@@ -1,0 +1,34 @@
+{
+  "page": "https://deepfission.com",
+  "homepage_available": true,
+  "title": "Advanced nuclear energy deployment :: Deep Fission, Inc. (FISN)",
+  "candidates": {
+    "people": [
+      "https://deepfission.com/about-us",
+      "https://deepfission.com/about-us/executive-leadership",
+      "https://deepfission.com/about-us/senior-nuclear-experts",
+      "https://deepfission.com/about-us/senior-drilling-experts",
+      "https://deepfission.com/about-us/world-class-team"
+    ],
+    "product": [
+      "https://deepfission.com/technology"
+    ],
+    "news": [
+      "https://deepfission.com/newsroom",
+      "https://deepfission.com/newsroom/press-releases",
+      "https://deepfission.com/newsroom/featured-stories",
+      "https://deepfission.com/newsroom/media-assets",
+      "https://deepfission.com/newsroom/events"
+    ],
+    "careers": [
+      "https://deepfission.com/careers",
+      "https://deepfission.com/careers/internship-program"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/deep-fission/",
+      "https://x.com/DeepFission",
+      "https://www.youtube.com/@DeepFission"
+    ]
+  },
+  "review": "pending"
+}

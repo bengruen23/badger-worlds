@@ -1,0 +1,23 @@
+{
+  "index": 19,
+  "company": "Dusty Robotics",
+  "sector": "Construction",
+  "focus": "FieldPrinter robots that print BIM layouts onto jobsite floors",
+  "website": "https://dustyrobotics.com",
+  "mascot": "Chalk",
+  "file": "mascots/019-dustyrobotics.png",
+  "logo": "marks/019-dustyrobotics.svg",
+  "kind": "Brand mark",
+  "source": "https://framerusercontent.com/images/s45V3ppXflXBQ3bRhDTfy8uxj4.svg?width=1047&height=341",
+  "evidence": "https://dustyrobotics.com",
+  "stable_id": "dustyrobotics",
+  "location": "Mountain View, CA",
+  "sources": [
+    "https://r14now.com/companies?page=8#:~:text=Dusty%20Robotics",
+    "https://techcrunch.com/2022/05/16/dustys-construction-robots-raise-another-45m/",
+    "https://www.dustyrobotics.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/019-dustyrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

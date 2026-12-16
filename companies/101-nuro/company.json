@@ -1,0 +1,22 @@
+{
+  "index": 101,
+  "company": "Nuro",
+  "file": "mascots/101.png",
+  "mascot": "Lane",
+  "website": "https://nuro.ai",
+  "focus": "Autonomous vehicle technology",
+  "sector": "Mobility",
+  "logo": "marks/101.png",
+  "kind": "Site icon",
+  "source": "https://www.nuro.ai/_nuxt/icons/icon_512x512.bccc78.png",
+  "evidence": "https://nuro.ai",
+  "stable_id": "nuro",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Nuro",
+    "https://www.nuro.ai"
+  ],
+  "concept": "badger courier clutching a small wheeled delivery pod",
+  "art_stage": "draft",
+  "world": "queued"
+}

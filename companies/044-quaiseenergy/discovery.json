@@ -1,0 +1,14 @@
+{
+  "page": "https://www.quaise.energy",
+  "homepage_available": true,
+  "title": "Quaise Energy",
+  "candidates": {
+    "news": [
+      "https://www.quaise.com/news",
+      "https://www.quaise.energy/news/major-demo-keeps-quaise-energy-on-track-to-power-the-world-with-clean-renewable-geothermal-energy",
+      "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "https://www.quaise.com/news/category/press-releases"
+    ]
+  },
+  "review": "pending"
+}

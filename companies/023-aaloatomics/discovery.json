@@ -1,0 +1,30 @@
+{
+  "page": "https://aalo.com",
+  "homepage_available": true,
+  "title": "Aalo - Welcome to the dawn of a Second Atomic Age",
+  "candidates": {
+    "product": [
+      "https://aalo.com/technology",
+      "https://www.technologyreview.com/2026/07/09/1140235/nuclear-reactor-milestone-criticality/"
+    ],
+    "facility": [
+      "https://aalo.com/factory",
+      "https://aalo.com/post/powering-the-ai-boom-inside-the-factory-building-cybertruck-sized-nuclear-reactors-forbes",
+      "https://aalo.com/post/texas-awards-aalo-7-87m-for-factory-expansion",
+      "https://capacityglobal.com/news/can-nuclear-power-the-ai-factory-crusoe-and-aalo-find-out/"
+    ],
+    "news": [
+      "https://aalo.com/news",
+      "https://capacityglobal.com/news/can-nuclear-power-the-ai-factory-crusoe-and-aalo-find-out/",
+      "https://aalo.com/updates"
+    ],
+    "careers": [
+      "https://aalo.com/careers"
+    ],
+    "social": [
+      "https://twitter.com/AaloAtomics",
+      "https://www.linkedin.com/company/aalo-atomics/"
+    ]
+  },
+  "review": "pending"
+}

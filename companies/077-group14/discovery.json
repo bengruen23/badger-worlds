@@ -1,0 +1,37 @@
+{
+  "page": "https://group14.technology",
+  "homepage_available": true,
+  "title": "Group14 | Silicon Battery Technology & Anode Materials",
+  "candidates": {
+    "product": [
+      "https://group14.technology",
+      "https://group14.technology/our-technology/",
+      "https://group14.technology/manufacturing/",
+      "https://group14.technology/patent-strategy/",
+      "https://group14.technology/energy-density/"
+    ],
+    "facility": [
+      "https://group14.technology/manufacturing/silane-factory/",
+      "https://techcrunch.com/2026/03/12/group14-opens-factory-to-produce-battery-materials-for-flash-charging-evs/"
+    ],
+    "people": [
+      "https://group14.technology/about-us/"
+    ],
+    "careers": [
+      "https://group14.technology/careers/"
+    ],
+    "news": [
+      "https://group14.technology/resources/company-news/cell-charging-soc-080-in-1-min-100-in-1-5-mins/",
+      "https://group14.technology/resources/press-releases/sionic-energy-uses-scc55-for-100-silicon-battery/",
+      "https://group14.technology/resources/press-releases/scc55-resets-benchmark-for-silicon-battery-performance/",
+      "https://group14.technology/resources/blog/silicon-batteries-the-key-to-unlocking-ev-confidence/",
+      "https://group14.technology/resources/press-releases/group14s-scc55-powers-honor-magic7-pro-smartphone/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/group14-technologies/",
+      "https://www.youtube.com/@group14technologies47",
+      "https://twitter.com/group14tech"
+    ]
+  },
+  "review": "pending"
+}

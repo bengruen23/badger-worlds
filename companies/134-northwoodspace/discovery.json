@@ -1,0 +1,21 @@
+{
+  "page": "https://www.northwoodspace.io",
+  "homepage_available": true,
+  "title": "Northwood",
+  "candidates": {
+    "product": [
+      "https://www.northwoodspace.io/technology"
+    ],
+    "careers": [
+      "https://www.northwoodspace.io/careers"
+    ],
+    "people": [
+      "https://www.northwoodspace.io/about-us"
+    ],
+    "news": [
+      "https://www.northwoodspace.io/blog",
+      "https://www.northwoodspace.io/press"
+    ]
+  },
+  "review": "pending"
+}

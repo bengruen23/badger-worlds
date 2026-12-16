@@ -1,0 +1,24 @@
+{
+  "page": "https://apptronik.com",
+  "homepage_available": true,
+  "title": "Apptronik - Home",
+  "candidates": {
+    "careers": [
+      "https://apptronik.com/careers/job-listings",
+      "https://apptronik.com/careers/culture"
+    ],
+    "news": [
+      "https://apptronik.com/company/in-the-news",
+      "https://apptronik.com/company/press-releases"
+    ],
+    "people": [
+      "https://apptronik.com/company/leadership"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/apptronik-inc.",
+      "https://x.com/Apptronik",
+      "https://www.youtube.com/@apptronikofficial"
+    ]
+  },
+  "review": "pending"
+}

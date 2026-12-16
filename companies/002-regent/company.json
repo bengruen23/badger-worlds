@@ -1,0 +1,24 @@
+{
+  "index": 2,
+  "company": "REGENT",
+  "sector": "Maritime",
+  "focus": "Electric wing-in-ground-effect seagliders",
+  "website": "https://regentcraft.com",
+  "mascot": "Skim",
+  "file": "mascots/002-regent.png",
+  "logo": "marks/002-regent.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/602ad05d28b6c66eb7baa871/664e67855164bd364afa2f89_REGENT-RGB-FullLogo-ColorLight.svg",
+  "evidence": "https://regentcraft.com",
+  "stable_id": "regent",
+  "location": "North Kingstown, RI",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=REGENT",
+    "https://www.ycombinator.com/companies/regent",
+    "https://www.regentcraft.com/news/regent-secures-240-million-series-b-funding-to-scale-seaglider-manufacturing-and-transform-maritime-mobility",
+    "https://www.dcvc.com/companies/#:~:text=REGENT"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/002-regent.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

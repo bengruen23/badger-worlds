@@ -1,0 +1,20 @@
+{
+  "page": "https://dexterity.ai",
+  "homepage_available": true,
+  "title": "Dexterity - Physical AI",
+  "candidates": {
+    "product": [
+      "https://dexterity.ai/platform"
+    ],
+    "news": [
+      "https://dexterity.ai/blog",
+      "https://dexterity.ai/blog/foresight"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/dexterityinc/",
+      "https://x.com/DexterityRobots",
+      "https://www.youtube.com/@DexterityRobotics"
+    ]
+  },
+  "review": "pending"
+}

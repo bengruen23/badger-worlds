@@ -1,0 +1,21 @@
+{
+  "index": 87,
+  "company": "Athanor",
+  "sector": "Materials",
+  "focus": "Onshored specialty nitrogen chemistry (cyanamide platform, creatine)",
+  "website": "https://athanor.inc",
+  "mascot": "Catalyst",
+  "file": "mascots/087-athanor.png",
+  "logo": "marks/087-athanor.png",
+  "kind": "Site icon",
+  "source": "https://athanor.inc/athanor-favicon-8ea51d3a-180.png",
+  "evidence": "https://athanor.inc/",
+  "stable_id": "athanor",
+  "location": "Texas",
+  "sources": [
+    "https://athanor.inc/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/087-athanor.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

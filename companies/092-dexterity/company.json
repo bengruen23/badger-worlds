@@ -1,0 +1,21 @@
+{
+  "index": 92,
+  "company": "Dexterity",
+  "sector": "Robotics",
+  "focus": "Physical-AI robots (Mech) for truck loading and parcel handling",
+  "website": "https://dexterity.ai",
+  "mascot": "Gripshift",
+  "file": "mascots/092-dexterity.png",
+  "logo": "marks/092-dexterity.svg",
+  "kind": "Brand mark",
+  "source": "https://dexterity.ai/images/DexterityLogo_FullName.svg",
+  "evidence": "https://dexterity.ai",
+  "stable_id": "dexterity",
+  "location": "Redwood City, CA",
+  "sources": [
+    "https://techcrunch.com/2025/03/11/yet-another-ai-robotics-firm-lands-major-funding-as-dexterity-closes-latest-round/"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/092-dexterity.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

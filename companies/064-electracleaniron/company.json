@@ -1,0 +1,23 @@
+{
+  "index": 64,
+  "company": "Electra (clean iron)",
+  "sector": "Materials",
+  "focus": "Low-temperature electrochemical iron from ore",
+  "website": "https://electra.earth",
+  "mascot": "Ferrum",
+  "file": "mascots/064-electracleaniron.png",
+  "logo": "marks/064-electracleaniron.svg",
+  "kind": "Brand mark",
+  "source": "https://electra.earth",
+  "evidence": "https://electra.earth",
+  "stable_id": "electracleaniron",
+  "location": "Boulder, CO",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Electra",
+    "https://greentown.org/members/electra",
+    "https://www.globenewswire.com/news-release/2026/03/10/3252582/0/en/electra-secures-30m-in-new-capital-to-accelerate-commercial-production.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/064-electracleaniron.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

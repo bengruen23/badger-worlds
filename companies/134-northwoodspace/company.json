@@ -1,0 +1,21 @@
+{
+  "index": 134,
+  "company": "Northwood Space",
+  "file": "mascots/134.png",
+  "mascot": "Dish",
+  "website": "https://www.northwoodspace.io",
+  "focus": "Mass-produced phased-array ground stations (Portal)",
+  "sector": "Space",
+  "logo": "marks/134.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.northwoodspace.io/",
+  "evidence": "https://www.northwoodspace.io/press",
+  "stable_id": "northwoodspace",
+  "location": "El Segundo, CA",
+  "sources": [
+    "https://techcrunch.com/2026/01/27/northwood-space-secures-a-100m-series-b-and-a-50m-space-force-contract/"
+  ],
+  "concept": "raccoon communications worker carrying satellite dish",
+  "art_stage": "draft",
+  "world": "queued"
+}

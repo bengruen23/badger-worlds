@@ -1,0 +1,23 @@
+{
+  "index": 71,
+  "company": "Vast",
+  "sector": "Space",
+  "focus": "Commercial space stations",
+  "website": "https://vastspace.com",
+  "mascot": "Haven",
+  "file": "mascots/071-vast.png",
+  "logo": "marks/071-vast.svg",
+  "kind": "Brand mark",
+  "source": "https://vastspace.com",
+  "evidence": "https://vastspace.com",
+  "stable_id": "vast",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Vast",
+    "https://www.vastspace.com",
+    "https://www.spacecapital.com/portfolio#:~:text=Vast"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/071-vast.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

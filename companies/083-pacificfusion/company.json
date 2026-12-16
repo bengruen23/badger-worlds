@@ -1,0 +1,23 @@
+{
+  "index": 83,
+  "company": "Pacific Fusion",
+  "sector": "Nuclear",
+  "focus": "Pulsed fusion",
+  "website": "https://pacificfusion.com",
+  "mascot": "Surge",
+  "file": "mascots/083-pacificfusion.png",
+  "logo": "marks/083-pacificfusion.svg",
+  "kind": "Brand mark",
+  "source": "https://www.pacificfusion.com",
+  "evidence": "https://pacificfusion.com",
+  "stable_id": "pacificfusion",
+  "location": "",
+  "sources": [
+    "https://www.pacificfusion.com/",
+    "https://lowercarboncapital.com/companies/#:~:text=Pacific%20Fusion",
+    "https://www.dcvc.com/companies/#:~:text=Pacific%20Fusion"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/083-pacificfusion.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

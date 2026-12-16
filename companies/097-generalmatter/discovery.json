@@ -1,0 +1,20 @@
+{
+  "page": "https://generalmatter.com",
+  "homepage_available": true,
+  "title": "General Matter – Fueling American Power",
+  "candidates": {
+    "product": [
+      "https://generalmatter.com/technology"
+    ],
+    "careers": [
+      "https://generalmatter.com/careers"
+    ],
+    "news": [
+      "https://generalmatter.com/news"
+    ],
+    "social": [
+      "https://x.com/generalmatter"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,34 @@
+{
+  "page": "https://tulip.co",
+  "homepage_available": true,
+  "title": "Tulip | The Industry's Leading Frontline Operations Platform | Tulip",
+  "candidates": {
+    "product": [
+      "https://tulip.co/platform/app-editor/",
+      "https://tulip.co/platform/tulip-ai/",
+      "https://tulip.co/platform/edge-connectivity/",
+      "https://tulip.co/platform/scalability-governance-insights/",
+      "https://tulip.co/platform/security-and-compliance/"
+    ],
+    "careers": [
+      "https://tulip.co/groundbreakers/greenhouse-spotlight-astrazeneca-dco/",
+      "https://tulip.co/_careers/"
+    ],
+    "facility": [
+      "https://tulip.co/factory-playback/"
+    ],
+    "news": [
+      "https://tulip.co/blog/",
+      "https://tulip.co/press/"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/tulip-interfaces/",
+      "https://www.youtube.com/@TulipInterfaces",
+      "https://twitter.com/tulipinterfaces"
+    ],
+    "people": [
+      "https://tulip.co/about-us/"
+    ]
+  },
+  "review": "pending"
+}

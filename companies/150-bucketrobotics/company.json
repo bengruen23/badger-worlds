@@ -1,0 +1,23 @@
+{
+  "index": 150,
+  "company": "Bucket Robotics",
+  "file": "mascots/150.png",
+  "mascot": "Loupe",
+  "website": "https://bucket.bot",
+  "focus": "Machine vision",
+  "sector": "Robotics",
+  "logo": "marks/150.png",
+  "kind": "Site icon",
+  "source": "https://www.bucket.bot/favicon.png",
+  "evidence": "https://bucket.bot",
+  "stable_id": "bucketrobotics",
+  "location": "San Francisco",
+  "sources": [
+    "https://r14now.com/companies?page=7#:~:text=Bucket%20Robotics",
+    "https://www.ycombinator.com/companies/bucket-robotics",
+    "https://bucketrobotics.com"
+  ],
+  "concept": "owl inspector looking through industrial camera lens",
+  "art_stage": "draft",
+  "world": "queued"
+}

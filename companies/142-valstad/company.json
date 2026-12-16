@@ -1,0 +1,22 @@
+{
+  "index": 142,
+  "company": "Valstad",
+  "file": "mascots/142.png",
+  "mascot": "Vise",
+  "website": "https://valstad.com",
+  "focus": "American shipbuilding",
+  "sector": "Defense",
+  "logo": "marks/142.svg",
+  "kind": "Logo candidate",
+  "source": "https://valstad.com/assets/branding/logo-valstad-ondark.svg",
+  "evidence": "https://valstad.com",
+  "stable_id": "valstad",
+  "location": "US (shipyard design stage)",
+  "sources": [
+    "https://r14now.com/companies?page=6#:~:text=Valstad%20Shipworks",
+    "https://valstad.com/article/preseed-raise/"
+  ],
+  "concept": "lynx fabrication worker with vise grips",
+  "art_stage": "draft",
+  "world": "queued"
+}

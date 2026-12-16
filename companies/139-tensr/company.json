@@ -1,0 +1,22 @@
+{
+  "index": 139,
+  "company": "Tensr",
+  "file": "mascots/139.png",
+  "mascot": "Axis",
+  "website": "https://tensr.com",
+  "focus": "Robotic factories that build robots",
+  "sector": "Robotics",
+  "logo": "marks/139.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.tensr.com/brand/logo08.svg",
+  "evidence": "https://tensr.com",
+  "stable_id": "tensr",
+  "location": "US",
+  "sources": [
+    "https://www.ycombinator.com/companies/tensr",
+    "https://www.ycombinator.com/companies/tensr"
+  ],
+  "concept": "lemur assembling robot gripper",
+  "art_stage": "draft",
+  "world": "queued"
+}

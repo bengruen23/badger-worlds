@@ -1,0 +1,21 @@
+{
+  "page": "https://veir.com",
+  "homepage_available": true,
+  "title": "VEIR | Superconducting Data Centers",
+  "candidates": {
+    "news": [
+      "https://veir.com/news/fundraising-announcement-series-c",
+      "https://veir.com/news/veir-successfully-demonstratees-superconducting-powering",
+      "https://veir.com/news/growing-ai-energy-demand-is-not-only-forcing-data-",
+      "https://veir.com/news/can-high-temperature-superconductors-transform-the-power-infrastructure-of-datacenters"
+    ],
+    "careers": [
+      "https://veir.com/careers"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/veir-energy/",
+      "https://www.youtube.com/@VEIRSuperconductivity"
+    ]
+  },
+  "review": "pending"
+}

@@ -1,0 +1,24 @@
+{
+  "page": "https://bedrockrobotics.com",
+  "homepage_available": true,
+  "title": "Bedrock Robotics | Advanced Autonomy for the Built World",
+  "candidates": {
+    "product": [
+      "https://bedrockrobotics.com/technology"
+    ],
+    "careers": [
+      "https://bedrockrobotics.com/careers",
+      "https://bedrockrobotics.com/careers/life-at-bedrock"
+    ],
+    "news": [
+      "https://bedrockrobotics.com/news",
+      "https://bedrockrobotics.com/media-and-press"
+    ],
+    "social": [
+      "https://www.linkedin.com/company/bedrock-robotics/",
+      "https://x.com/bedrockrobotics",
+      "https://www.youtube.com/@BedrockRobotics"
+    ]
+  },
+  "review": "pending"
+}

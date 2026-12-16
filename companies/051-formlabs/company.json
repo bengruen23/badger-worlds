@@ -1,0 +1,23 @@
+{
+  "index": 51,
+  "company": "Formlabs",
+  "sector": "Manufacturing",
+  "focus": "Industrial 3D printers",
+  "website": "https://formlabs.com",
+  "mascot": "Cure",
+  "file": "mascots/051-formlabs.png",
+  "logo": "marks/051-formlabs.png",
+  "kind": "Brand mark",
+  "source": "https://formlabs.com/assets/logo.png",
+  "evidence": "https://formlabs.com",
+  "stable_id": "formlabs",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Formlabs",
+    "https://formlabs.com",
+    "https://www.formlabs.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/051-formlabs.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

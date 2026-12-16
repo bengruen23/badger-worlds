@@ -1,0 +1,22 @@
+{
+  "index": 86,
+  "company": "Electra.aero",
+  "sector": "Aviation",
+  "focus": "EL9 hybrid-electric ultra-short takeoff aircraft",
+  "website": "https://electra.aero",
+  "mascot": "Strip",
+  "file": "mascots/086-electraaero.png",
+  "logo": "marks/086-electraaero.svg",
+  "kind": "Brand mark",
+  "source": "https://d2v1ff7au5mtjm.cloudfront.net/electra-logo.svg",
+  "evidence": "https://electra.aero",
+  "stable_id": "electraaero",
+  "location": "Manassas, VA",
+  "sources": [
+    "https://thenextweb.com/news/electra-850m-ohio-factory-el9-estol",
+    "https://www.electra.aero"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/086-electraaero.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

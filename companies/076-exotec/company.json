@@ -1,0 +1,21 @@
+{
+  "index": 76,
+  "company": "Exotec",
+  "sector": "Robotics",
+  "focus": "Warehouse robots",
+  "website": "https://exotec.com",
+  "mascot": "Lift",
+  "file": "mascots/076-exotec.png",
+  "logo": "marks/076-exotec.svg",
+  "kind": "Brand mark",
+  "source": "https://exotec.com",
+  "evidence": "https://exotec.com",
+  "stable_id": "exotec",
+  "location": "",
+  "sources": [
+    "https://www.exotec.com"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/076-exotec.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

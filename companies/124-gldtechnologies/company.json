@@ -1,0 +1,21 @@
+{
+  "index": 124,
+  "company": "Glīd Technologies",
+  "file": "mascots/124.png",
+  "mascot": "Siding",
+  "website": "https://glidtech.us",
+  "focus": "Autonomous road-to-rail freight vehicles",
+  "sector": "Logistics",
+  "logo": "marks/124.svg",
+  "kind": "Logo candidate",
+  "source": "https://www.glidtech.us/_next/image?url=%2Fapi%2Fimage%3Furl%3Dhttps%253A%252F%252Fcdn.sanity.io%252Fimages%252Fmqgzg28r%252Fproduction%252F87590ad7f5dc856d966c30778dc820a5fd757da5-172x40.svg&w=1920&q=80",
+  "evidence": "https://glidtech.us",
+  "stable_id": "gldtechnologies",
+  "location": "Los Angeles, CA",
+  "sources": [
+    "https://www.glidtech.us/news/seed-round"
+  ],
+  "concept": "rhinoceros rail worker swinging signal lantern",
+  "art_stage": "draft",
+  "world": "queued"
+}

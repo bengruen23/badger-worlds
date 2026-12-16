@@ -1,0 +1,21 @@
+{
+  "index": 119,
+  "company": "Castelion",
+  "file": "mascots/119.png",
+  "mascot": "Cast",
+  "website": "https://www.castelion.com",
+  "focus": "Defense industrial base",
+  "sector": "Defense",
+  "logo": "marks/119.jpeg",
+  "kind": "Site icon",
+  "source": "https://www.castelion.com/wp-content/uploads/2026/01/Favicon-300x300.jpg",
+  "evidence": "https://www.castelion.com/about-us/",
+  "stable_id": "castelion",
+  "location": "Torrance, CA",
+  "sources": [
+    "https://www.castelion.com/news/series-c/"
+  ],
+  "concept": "kestrel plant foreman with folded blueprints",
+  "art_stage": "draft",
+  "world": "queued"
+}

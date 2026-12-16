@@ -1,0 +1,22 @@
+{
+  "index": 127,
+  "company": "JetZero",
+  "file": "mascots/127.png",
+  "mascot": "Sweep",
+  "website": "https://www.jetzero.aero",
+  "focus": "Blended-wing-body airliner (Z4)",
+  "sector": "Aviation",
+  "logo": "marks/127.png",
+  "kind": "Logo candidate",
+  "source": "https://www.jetzero.aero/hs-fs/hubfs/Logos/jetzero-logo-reverse.png?width=117&height=26&name=jetzero-logo-reverse.png",
+  "evidence": "https://www.jetzero.aero/newsroom",
+  "stable_id": "jetzero",
+  "location": "Long Beach, CA",
+  "sources": [
+    "https://www.trucks.vc/portfolio#:~:text=JetZero",
+    "https://www.jetzero.aero/jetzero-breaks-ground-on-greensboro-factory"
+  ],
+  "concept": "albatross flight engineer cradling wide wing airliner model",
+  "art_stage": "draft",
+  "world": "queued"
+}

@@ -1,0 +1,21 @@
+{
+  "index": 45,
+  "company": "Sage Geosystems",
+  "sector": "Energy",
+  "focus": "Pressure geothermal that also stores energy underground",
+  "website": "https://www.sagegeosystems.com",
+  "mascot": "Seam",
+  "file": "mascots/045-sagegeosystems.png",
+  "logo": "marks/045-sagegeosystems.svg",
+  "kind": "Brand mark",
+  "source": "https://cdn.prod.website-files.com/67c84ff5859691041733b20c/67c8817e9dcf86bf0bcc4d1f_footer-brand-logo.svg",
+  "evidence": "https://www.sagegeosystems.com/",
+  "stable_id": "sagegeosystems",
+  "location": "Houston, TX",
+  "sources": [
+    "https://www.businesswire.com/news/home/20260121330914/en/Sage-Geosystems-Raises-Over-%2497-Million-To-Deploy-Worlds-First-Commercial-Pressure-Geothermal-Power-Generation-Facility"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/045-sagegeosystems.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

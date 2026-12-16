@@ -1,0 +1,22 @@
+{
+  "index": 69,
+  "company": "Terra CO2",
+  "sector": "Materials",
+  "focus": "Supplementary cementitious material from common rock",
+  "website": "https://www.terraco2.com",
+  "mascot": "Clinker",
+  "file": "mascots/069-terraco2.png",
+  "logo": "marks/069-terraco2.png",
+  "kind": "Site icon",
+  "source": "https://www.google.com/s2/favicons?domain=terraco2.com&sz=128",
+  "evidence": "https://terraco2.com",
+  "stable_id": "terraco2",
+  "location": "Golden, CO",
+  "sources": [
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=TerraCO2",
+    "https://www.globenewswire.com/news-release/2026/05/06/3288884/0/en/terra-extends-momentum-across-production-technology-and-deployment-of-sustainable-cement.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/069-terraco2.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

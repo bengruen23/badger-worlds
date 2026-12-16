@@ -1,0 +1,22 @@
+{
+  "index": 149,
+  "company": "Crusoe",
+  "file": "mascots/149.png",
+  "mascot": "Watt",
+  "website": "https://crusoe.ai",
+  "focus": "AI infrastructure",
+  "sector": "Energy",
+  "logo": "marks/149.png",
+  "kind": "Site icon",
+  "source": "https://cdn.prod.website-files.com/6855c1aa175582ee23e0aa19/687fc08be763a844e55c26ca_32.png",
+  "evidence": "https://crusoe.ai",
+  "stable_id": "crusoe",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=1#:~:text=Crusoe",
+    "https://lowercarboncapital.com/companies/#:~:text=Crusoe"
+  ],
+  "concept": "bison electrician carrying server tray",
+  "art_stage": "draft",
+  "world": "queued"
+}

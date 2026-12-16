@@ -1,0 +1,23 @@
+{
+  "index": 12,
+  "company": "Heron Power",
+  "sector": "Power grid",
+  "focus": "Solid-state transformers (Heron Link) for data centers, solar and storage",
+  "website": "https://heronpower.com",
+  "mascot": "Link",
+  "file": "mascots/012-heronpower.png",
+  "logo": "marks/012-heronpower.svg",
+  "kind": "Brand mark",
+  "source": "https://heronpower.com",
+  "evidence": "https://heronpower.com",
+  "stable_id": "heronpower",
+  "location": "Scotts Valley, CA",
+  "sources": [
+    "https://r14now.com/companies?page=2#:~:text=Heron%20Power%20Electronics",
+    "https://www.breakthroughenergy.org/portfolio/#:~:text=Heron%20Power",
+    "https://www.globenewswire.com/news-release/2026/02/18/3240170/0/en/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures.html"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/012-heronpower.png",
+  "art_stage": "existing",
+  "world": "queued"
+}

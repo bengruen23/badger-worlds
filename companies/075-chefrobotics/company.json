@@ -1,0 +1,22 @@
+{
+  "index": 75,
+  "company": "Chef Robotics",
+  "sector": "Robotics",
+  "focus": "Automated food assembly",
+  "website": "https://chefrobotics.ai",
+  "mascot": "Ladle",
+  "file": "mascots/075-chefrobotics.png",
+  "logo": "marks/075-chefrobotics.svg",
+  "kind": "Site icon",
+  "source": "https://cdn.prod.website-files.com/64b77d8a4c7f046a3e2e5feb/64b933dc321d617372fdb707_Favicon%20Chef.svg",
+  "evidence": "https://chefrobotics.ai",
+  "stable_id": "chefrobotics",
+  "location": "",
+  "sources": [
+    "https://r14now.com/companies?page=7#:~:text=Chef%20Robotics",
+    "https://www.chefrobotics.ai"
+  ],
+  "concept": "Retain the existing silhouette, expression, tools and clothing shown in mascots/075-chefrobotics.png",
+  "art_stage": "existing",
+  "world": "queued"
+}
