@@ -7,7 +7,7 @@ for(const dir of ['mascots','marks'])cpSync('art/'+dir,'public/'+dir,{recursive:
 const rows=readdirSync('companies').sort().map(dir=>{
  const a=JSON.parse(read('companies/'+dir+'/company.json'))
  for(const key of ['file','logo'])if(a[key]&&!existsSync('public/'+a[key]))throw Error(a[key])
- return Object.fromEntries(['index','company','sector','focus','website','mascot','file','logo','kind','source'].map(k=>[k,a[k]]))
+ return Object.fromEntries(['location','sources','index','company','sector','focus','website','mascot','file','logo','kind','source'].map(k=>[k,a[k]]))
 })
 const css=read('templates/halo.css').replace('FONT',readFileSync('site/stoke/BarlowCondensed_700Bold.ttf').toString('base64'))
 const base=read('templates/base.html').replace('COUNT',rows.length).replace('</style>',css+
@@ -30,5 +30,8 @@ const logic=read('templates/halo.js')
  const profile={...a,file:await embed(a.file),logo:await embed(a.logo)}`)
  .replace('JSON.stringify([a])','JSON.stringify([profile])')
  .replace("+'-Profile.html')}","+'-Profile.html')}catch{btn.textContent='Retry profile ↓'}finally{btn.disabled=false}}")
-writeFileSync('public/index.html',base+logic)
+writeFileSync('public/classic.html',base+logic)
+writeFileSync('public/gallery.json', JSON.stringify(rows))
+cpSync('shift/index.html','public/index.html')
 console.log('Built',rows.length,'cards')
+
